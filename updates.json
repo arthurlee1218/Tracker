@@ -588,6 +588,40 @@
     "added": "2026-11-26T07:36:14.059Z"
   },
   {
+    "d": "2026-12-07",
+    "j": "SC",
+    "w": "Colleton County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Colleton County sets Dec. 7 final vote on tax deal for Lighthouse DC data center campus",
+    "b": "Council needs a third reading of a fee-in-lieu-of-tax agreement for a 315-acre campus near I-95 with at least $400 million in investment. The county says its moratorium does not cover the site; some residents oppose.",
+    "s": [
+      [
+        "WCSC Live 5 News",
+        "https://www.live5news.com/2026/11/25/proposed-colleton-county-data-center-raises-questions-amid-moratorium/"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tax incentive for one named campus, final reading pending",
+    "pl": [
+      [
+        "Colleton County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-28T19:49:41.974Z"
+  },
+  {
     "d": "2026-12-03",
     "j": "CT",
     "w": "Cromwell Planning and Zoning",
@@ -931,6 +965,74 @@
     ],
     "auto": true,
     "added": "2026-11-27T20:58:17.423Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "MS",
+    "w": "Horn Lake Board of Aldermen",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Horn Lake sets hearing on one-year pause for data centers over 5 MW",
+    "b": "The mayor proposed a one-year pause on new or expanded data centers above 5 MW, citing turbine noise from the nearby Southaven power plant. A public hearing is set for Nov. 30; aldermen could vote Dec. 1.",
+    "s": [
+      [
+        "DeSoto County News",
+        "https://desotocountynews.com/desoto-county-news/horn-lake-data-center-moratorium-vote"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed one-year city pause, vote scheduled",
+    "pl": [
+      [
+        "Horn Lake",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-28T19:49:41.715Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "GA",
+    "w": "Bulloch County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Bulloch commissioners to vote Dec. 1 on six-month extension of data center moratorium",
+    "b": "A resolution would renew the county's ban on data center permits in unincorporated areas into mid-2027. The county's data center committee asked for more time to finish its work; the current pause expires Dec. 31.",
+    "s": [
+      [
+        "Statesboro Herald",
+        "https://www.statesboroherald.com/local/bulloch-commissioners-poised-to-extend-data-center-moratorium-another-6-months/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed six-month county extension, vote scheduled",
+    "pl": [
+      [
+        "Bulloch County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-28T19:49:42.170Z"
   },
   {
     "d": "2026-11-30",
@@ -1616,6 +1718,36 @@
     ],
     "auto": true,
     "added": "2026-11-28T07:01:07.474Z"
+  },
+  {
+    "d": "2026-11-24",
+    "j": "PA",
+    "w": "Lehigh University Opinion Observatory",
+    "lv": "state",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting",
+      "cost"
+    ],
+    "t": "Lehigh pollster says Pennsylvanians highly concerned about data centers and want action",
+    "b": "Pollster Chris Borick previewed an unreleased Lehigh poll, saying residents are highly concerned about data center growth and want lawmakers to act. Full numbers are due by mid-December, as Democrats take over Harrisburg in January.",
+    "s": [
+      [
+        "Newsline Local (Center Square)",
+        "https://www.newslinelocal.com/2026/11/24/pennsylvanians-want-action-in-harrisburg-on-data-centers-pollster-says/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll preview shows public pressure for limits; no numbers yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-11-28T19:49:40.890Z"
   },
   {
     "d": "2026-11-23",
@@ -4587,6 +4719,75 @@
     "added": "2026-11-28T07:01:06.398Z"
   },
   {
+    "d": "2026-11-19",
+    "j": "WI",
+    "w": "Wisconsin PSC",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost",
+      "siting"
+    ],
+    "t": "Wisconsin regulators approve energy assessment tying most peak-demand growth to three data center projects",
+    "b": "The Public Service Commission approved its 2026-2032 strategic energy assessment. It projects peak demand up over 40 percent by 2032, with more than 70 percent of growth tied to data centers in Mount Pleasant, Port Washington and Beaver Dam.",
+    "s": [
+      [
+        "Wisconsin Public Radio via Urban Milwaukee",
+        "https://urbanmilwaukee.com/2026/11/23/3-data-centers-driving-40-hike-in-projected-wisconsin-peak-electricity/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 3,
+    "rc": 5,
+    "du": "p",
+    "rl": "i",
+    "iw": "Planning assessment of demand growth; no binding rule on developers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-11-28T19:49:39.897Z"
+  },
+  {
+    "d": "2026-11-19",
+    "j": "KS",
+    "w": "De Soto City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "De Soto council delays vote on $7.5 billion Digital Realty campus and tax district",
+    "b": "Council members tabled approval of the Astra North development plan and a special taxing district for Digital Realty's campus near the Panasonic plant, saying they needed more time with the 150-page development agreement and incentives. No vote was taken.",
+    "s": [
+      [
+        "The Mirror (Tonganoxie)",
+        "https://www.tonganoxiemirror.com/news/local/2026/nov/23/de-soto-city-council-postpones-step-toward-7-5-billion-data-center-campus-near-panasonic-plant/"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Pending approval and tax district for one campus; delayed, no vote.",
+    "pl": [
+      [
+        "De Soto",
+        "city"
+      ],
+      [
+        "Johnson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-28T19:49:40.585Z"
+  },
+  {
     "d": "2026-11-18",
     "j": "TN",
     "w": "Shelby County Commission",
@@ -5443,6 +5644,41 @@
     ],
     "auto": true,
     "added": "2026-11-25T07:47:18.968Z"
+  },
+  {
+    "d": "2026-11-18",
+    "j": "NY",
+    "w": "Putnam Valley Town Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Putnam Valley holds moratorium hearing, defers data center vote to December",
+    "b": "The town board heard public comment on a temporary data center moratorium, along with battery storage and wind pauses, but did not vote. A decision is expected at its December meeting after county review of the language.",
+    "s": [
+      [
+        "Watching Putnam Valley",
+        "https://www.watchingputnamvalley.com/town-board-november-highlights/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed temporary moratorium, hearing held, vote deferred",
+    "pl": [
+      [
+        "Putnam Valley",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-28T19:49:40.645Z"
   },
   {
     "d": "2026-11-17",
