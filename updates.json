@@ -1139,6 +1139,104 @@
     "added": "2026-11-26T21:14:16.689Z"
   },
   {
+    "d": "2026-11-29",
+    "j": "US",
+    "w": "Governors-elect in nine states",
+    "lv": "state",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Nine incoming governors, plus New Hampshire's Ayotte, back data center pauses",
+    "b": "A Nov. 29 roundup lists governors-elect in Texas, Georgia, Alaska, New Mexico, Ohio, Michigan, Wisconsin, Maine and Kansas who back pauses, with Texas's Hinojosa taking office Jan. 19. It adds that re-elected New Hampshire Gov. Ayotte also supports a pause. Abbott's Texas freeze ended Nov. 13.",
+    "s": [
+      [
+        "The Daily Caller",
+        "https://dailycaller.com/2026/11/29/governors-data-center-pause-moratorium-hinojosa-bottoms-haaland-abbott/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 6,
+    "du": "m",
+    "rl": "d",
+    "iw": "Pledged pauses from incoming governors; none in force yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-11-29T20:14:02.088Z"
+  },
+  {
+    "d": "2026-11-28",
+    "j": "NM",
+    "w": "NM Democratic lawmakers",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "cost",
+      "disclosure"
+    ],
+    "t": "New Mexico lawmakers draft statewide data center moratorium and guardrails bills for 2027 session",
+    "b": "Senate and House Democrats are drafting a statewide pause (18 months floated, length unsettled), a guardrails bill on energy costs, water disclosure and community benefits, and industrial revenue bond changes. Governor-elect Haaland pledged a pause; bills not yet filed.",
+    "s": [
+      [
+        "Santa Fe New Mexican",
+        "https://www.santafenewmexican.com/news/local_news/new-mexico-lawmakers-draft-data-center-ground-rules-for-2027-session/article_dedace49-fa9d-41de-9b7d-cf0a5aa62e05.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed statewide pause of unsettled length, not yet filed",
+    "pl": [],
+    "auto": true,
+    "added": "2026-11-29T20:14:07.766Z"
+  },
+  {
+    "d": "2026-11-27",
+    "j": "MS",
+    "w": "Walls aldermen",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Walls, Mississippi, aldermen push 1,000-acre industrial rezoning vote to 2027 amid data center fears",
+    "b": "Two aldermen say no final vote on rezoning over 1,000 acres of farmland is expected until next year. The planning commission recommended against it in September, residents oppose it, and the State Auditor opened an investigation involving the town on Oct. 28.",
+    "s": [
+      [
+        "DeSoto County News",
+        "https://desotocountynews.com/desoto-county-news/walls-rezoning-vote-delayed-2027"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "i",
+    "iw": "Delayed rezoning that could allow data centers; no project named",
+    "pl": [
+      [
+        "Walls",
+        "city"
+      ],
+      [
+        "DeSoto County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-29T20:14:07.411Z"
+  },
+  {
     "d": "2026-11-25",
     "j": "SD",
     "w": "Rapid City Planning Commission",
@@ -1783,6 +1881,45 @@
     "pl": [],
     "auto": true,
     "added": "2026-11-28T19:49:40.890Z"
+  },
+  {
+    "d": "2026-11-24",
+    "j": "IL",
+    "w": "Alton City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Alton reintroduces six-month data center moratorium as TerraWatt seeks rezoning of former steel site",
+    "b": "After the committee rejected a resolution version over legal form, the council reintroduced the pause as a zoning amendment. Alton Steel and TerraWatt filed to rezone their site for a data center campus. The Plan Commission takes up both in January.",
+    "s": [
+      [
+        "First Alert 4",
+        "https://www.firstalert4.com/2026/11/25/moratorium-data-centers-alton-introduced-developer-takes-first-step/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed six-month pause on applications, not yet adopted",
+    "pl": [
+      [
+        "Alton",
+        "city"
+      ],
+      [
+        "Madison County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-29T20:14:06.418Z"
   },
   {
     "d": "2026-11-23",
@@ -3179,6 +3316,45 @@
     "added": "2026-11-29T06:27:55.440Z"
   },
   {
+    "d": "2026-11-23",
+    "j": "IL",
+    "w": "Rockford council committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Rockford council committee delays vote on data center rules, 3-2, as Microsoft site awaits proposal",
+    "b": "The Code and Regulation Committee put off the draft rules after the zoning board advanced them 6-1. Staff would double the home setback to 300 feet and require a decommissioning bond. A special meeting is set for Nov. 30.",
+    "s": [
+      [
+        "Rock River Current",
+        "https://www.rockrivercurrent.com/2026/11/rockford-city-council-panel-delays-data-center-talks/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding setbacks, monitoring and bond rules, still pending",
+    "pl": [
+      [
+        "Rockford",
+        "city"
+      ],
+      [
+        "Winnebago County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-29T20:14:03.210Z"
+  },
+  {
     "d": "2026-11-21",
     "j": "NC",
     "w": "NC Senate District 24 race",
@@ -3682,6 +3858,114 @@
     "pl": [],
     "auto": true,
     "added": "2026-11-27T07:32:18.005Z"
+  },
+  {
+    "d": "2026-11-20",
+    "j": "US",
+    "w": "Southwest Power Pool",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "SPP files its response to FERC's large-load show-cause order, the last of six grid operators",
+    "b": "Southwest Power Pool filed its answer to FERC's June order on large-load interconnection rules, after ISO-NE, PJM, CAISO, MISO and NYISO. FERC has not yet accepted any of the six proposals. The RTO Insider story does not give the exact filing date; Nov. 20 was the deadline.",
+    "s": [
+      [
+        "RTO Insider",
+        "https://www.rtoinsider.com/152026-spp-files-show-cause-docs-board-briefs/"
+      ],
+      [
+        "Utility Dive",
+        "https://www.utilitydive.com/news/pjm-rto-large-load-interconnection-ferc-show-cause/874872/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Pending filing on large-load cost and service rules; FERC has not ruled",
+    "pl": [],
+    "auto": true,
+    "added": "2026-11-29T20:14:01.225Z"
+  },
+  {
+    "d": "2026-11-20",
+    "j": "MI",
+    "w": "Wayne County Public Services",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "water"
+    ],
+    "t": "Wayne County halts work on Google's Van Buren Township data center site over missing permit",
+    "b": "The county ordered the developer to stop work on the 282-acre, up-to-1-gigawatt site, citing unpermitted work in drain easements and a road right-of-way and flooding risk. Work cannot resume without a county permit and drainage agreements.",
+    "s": [
+      [
+        "Michigan Public",
+        "https://www.michiganpublic.org/politics-government/2026-11-24/work-stops-on-google-data-center-project-after-wayne-county-says-it-lacks-permit"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 1,
+    "du": "s",
+    "rl": "d",
+    "iw": "Stop-work order on one project until permits and drainage deals are in place",
+    "pl": [
+      [
+        "Van Buren Township",
+        "township"
+      ],
+      [
+        "Wayne County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-29T20:14:02.255Z"
+  },
+  {
+    "d": "2026-11-20",
+    "j": "PA",
+    "w": "Hanover Township commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Hanover Township cancels Dec. 9 hearing on data center overlay district",
+    "b": "The township board called off its scheduled hearing on a proposed Data Center Overlay District to review resident and neighbor feedback. The ordinance will not be taken up at the Dec. 9 meeting. Officials say no data center applications have been filed.",
+    "s": [
+      [
+        "Times Leader",
+        "https://www.timesleader.com/news/1766134/hanover-township-cancels-dec-9-public-hearing-on-proposed-data-center-overlay-district"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed overlay would set siting rules; hearing delayed, so still a proposal",
+    "pl": [
+      [
+        "Hanover Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-29T20:14:06.780Z"
   },
   {
     "d": "2026-11-19",
