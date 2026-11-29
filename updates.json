@@ -765,6 +765,41 @@
     "added": "2026-11-26T07:36:14.532Z"
   },
   {
+    "d": "2026-12-02",
+    "j": "OK",
+    "w": "Tulsa City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Tulsa councilors expected to extend hyperscale data center construction pause to March 31",
+    "b": "Councilors have agreed in principle to extend the city's pause on new hyperscale data centers from the end of December to March 31, or until new zoning rules pass. A public hearing is set for Dec. 2; zoning changes could follow in January.",
+    "s": [
+      [
+        "Public Radio Tulsa",
+        "https://www.publicradiotulsa.org/local-regional/2026-11-19/tulsa-councilors-likely-to-pass-data-center-moratorium-extension"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed extension of a city construction pause, not yet adopted.",
+    "pl": [
+      [
+        "Tulsa",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-29T06:27:55.582Z"
+  },
+  {
     "d": "2026-12-01",
     "j": "TX",
     "w": "Denton City Council",
@@ -3107,6 +3142,41 @@
     ],
     "auto": true,
     "added": "2026-11-28T07:01:07.707Z"
+  },
+  {
+    "d": "2026-11-23",
+    "j": "RI",
+    "w": "Providence mayor",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Providence mayor signs order reaffirming citywide data center ban under zoning",
+    "b": "Mayor Smiley signed an executive order saying current zoning already bars data centers citywide. It directs planners to draft a full policy on scale, definitions and impacts, and asks the state for rules. Critics call it a moratorium in name only; incoming mayor Morales opposes large facilities.",
+    "s": [
+      [
+        "WLNE ABC6",
+        "https://turnto10.com/news/local/providence-mayor-to-sign-executive-order-addressing-impacts-of-data-centers-environmental-community-policies-develop-november-23-2026"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Reaffirms existing bar and orders policy work; no new enforceable rule",
+    "pl": [
+      [
+        "Providence",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-29T06:27:55.440Z"
   },
   {
     "d": "2026-11-21",
