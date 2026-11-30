@@ -1070,6 +1070,36 @@
     "added": "2026-11-28T19:49:42.170Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "US",
+    "w": "U.S. House leadership",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "Johnson plans House vote on Senate permitting bill; Democratic opposition grows",
+    "b": "Speaker Johnson is expected to bring the Senate-passed permitting bill, with its data center grid-cost language, to the floor after recess, likely by rule. Progressive Caucus, Huffman and others oppose it; a two-thirds suspension vote looks hard.",
+    "s": [
+      [
+        "Roll Call",
+        "https://rollcall.com/2026/11/25/johnson-banks-on-gop-unity-as-permitting-bill-vote-nears"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Bill makes large data centers pay grid costs; still pending in House",
+    "pl": [],
+    "auto": true,
+    "added": "2026-11-30T07:07:11.643Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -1166,6 +1196,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-11-29T20:14:02.088Z"
+  },
+  {
+    "d": "2026-11-29",
+    "j": "GA",
+    "w": "Augusta mayor-elect Kendrick",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "cost"
+    ],
+    "t": "Augusta mayor-elect asks commission to delay vote on 383-acre data center rezoning",
+    "b": "Mayor-elect Steven Kendrick asked commissioners to postpone the Dec. 1 vote on the Nixon Technology Campus rezoning until protections on infrastructure costs, utility bills and bonding are set, a week after planners recommended denial.",
+    "s": [
+      [
+        "WRDW",
+        "https://www.wrdw.com/2026/11/29/augusta-mayor-elect-asks-commission-delay-vote-proposed-technology-campus/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Official seeks binding cost and bonding conditions before approval",
+    "pl": [
+      [
+        "Augusta-Richmond County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-30T07:07:11.916Z"
   },
   {
     "d": "2026-11-28",
@@ -25654,6 +25719,41 @@
     ],
     "auto": false,
     "by": "Claude research, Oct 22"
+  },
+  {
+    "d": "2026-10-17",
+    "j": "MA",
+    "w": "Plymouth Town Meeting",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Plymouth Town Meeting backs one-year pause on standalone data centers, 149-0",
+    "b": "Plymouth's fall Town Meeting approved a one-year moratorium on standalone commercial data centers without debate. The pause runs to fall 2027 and still needs state approval. Planners have not said what zoning rules will follow.",
+    "s": [
+      [
+        "Plymouth Independent",
+        "https://www.plymouthindependent.org/plymouth-hits-pause-on-data-centers-but-the-clock-is-still-ticking/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted town-wide one-year pause, awaiting state approval",
+    "pl": [
+      [
+        "Plymouth",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-11-30T07:07:11.837Z"
   },
   {
     "d": "2026-10-16",
