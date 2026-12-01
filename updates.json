@@ -484,6 +484,40 @@
     "added": "2026-11-24T22:11:34.668Z"
   },
   {
+    "d": "2026-12-08",
+    "j": "TX",
+    "w": "Georgetown City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Georgetown council to decide rezoning for northeast data center after panel urges denial",
+    "b": "Georgetown's planning commission unanimously advised denying a rezoning for a roughly 28-acre data center site near East University Avenue. Council takes it up Dec. 8 and needs a 6-1 supermajority to approve over the recommendation.",
+    "s": [
+      [
+        "CBS Austin",
+        "https://cbsaustin.com/news/local/georgetown-panel-recommends-denial-of-rezoning-for-northeast-data-center-after-outcry"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Single-project rezoning vote with denial recommended by planners",
+    "pl": [
+      [
+        "Georgetown",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-01T01:33:02.024Z"
+  },
+  {
     "d": "2026-12-07",
     "j": "NC",
     "w": "Fayetteville City Council",
@@ -1167,6 +1201,101 @@
     ],
     "auto": true,
     "added": "2026-11-26T21:14:16.689Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "US",
+    "w": "State consumer advocates at FERC",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "Five state consumer advocates ask FERC to delay PJM's December capacity auction over data center load",
+    "b": "Advocates from Delaware, Illinois, Maryland, Ohio and Pennsylvania filed at FERC to hold back PJM's 2029/30 auction, set to begin Dec. 9. They say its load forecast wrongly counts gigawatts of data center demand.",
+    "s": [
+      [
+        "RTO Insider",
+        "https://www.rtoinsider.com/152431-consumer-advocates-ask-ferc-delay-pjm-capacity-auction/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "s",
+    "rl": "i",
+    "iw": "Complaint seeks to trim data center demand from capacity auction; FERC has not ruled",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-01T01:33:00.879Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "OR",
+    "w": "Washington County election officials",
+    "lv": "local",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Fai certified winner of Washington County, Oregon chair race by 745 votes; Treece concedes",
+    "b": "Commissioner Nafisa Fai, who sought a countywide data center moratorium that fellow commissioners declined to back, beat Commissioner Pam Treece by 745 votes after certification. The margin avoided an automatic recount, ending the thread on the Hillsboro-area chair race.",
+    "s": [
+      [
+        "OPB",
+        "https://www.opb.org/article/2026/11/30/nafisa-fai-elected-washington-county-chair-race/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Winner backs a county moratorium, but commissioners previously declined it; talk only",
+    "pl": [
+      [
+        "Washington County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-01T01:33:02.630Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "WA",
+    "w": "Gov. Ferguson",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax",
+      "disclosure",
+      "cost",
+      "water"
+    ],
+    "t": "Ferguson proposes ending Washington's last data center tax break and barring local NDAs",
+    "b": "At a Seattle launch, the governor said he will seek to repeal the state's remaining data center tax break, worth about $25 million a year, ban local-agency NDAs, make developers pay their own power costs and report water and energy use. Reps. Doglio and Hunt will carry bills.",
+    "s": [
+      [
+        "GeekWire",
+        "https://www.geekwire.com/2026/wash-gov-ferguson-vows-most-comprehensive-data-center-regulations-in-the-country/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed tax-break repeal, cost-shifting limits and reporting for 2027 session",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-01T01:33:02.801Z"
   },
   {
     "d": "2026-11-29",
@@ -1985,6 +2114,35 @@
     ],
     "auto": true,
     "added": "2026-11-29T20:14:06.418Z"
+  },
+  {
+    "d": "2026-11-24",
+    "j": "WV",
+    "w": "Gov. Morrisey",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "cost"
+    ],
+    "t": "Morrisey vows data centers will not raise West Virginia power bills",
+    "b": "Previewing the 2027 session, the governor said data centers must not add to electric bills and he would fight any that try. He said communities should be engaged but did not say whether counties will get a vote on siting.",
+    "s": [
+      [
+        "WDTV",
+        "https://www.wdtv.com/2026/11/24/morrisey-promises-data-centers-wont-raise-power-bills-he-previews-2027-session/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Pledge on ratepayer protection, no binding rule yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-01T01:33:02.137Z"
   },
   {
     "d": "2026-11-23",
@@ -3418,6 +3576,75 @@
     ],
     "auto": true,
     "added": "2026-11-29T20:14:03.210Z"
+  },
+  {
+    "d": "2026-11-23",
+    "j": "IA",
+    "w": "Marshalltown City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Marshalltown council kills proposed data center overlay district 4-3 on third reading",
+    "b": "Council voted 4-3 against the overlay for Edgewood Industrial Park and South 18th Avenue, which would have allowed projects under 40 acres by right. Other zoning amendments passed. The council then took up a possible outright ban or long-term moratorium.",
+    "s": [
+      [
+        "Times Republican",
+        "https://www.timesrepublican.com/news/todays-news/2026/11/council-narrowly-votes-to-eliminate-data-center-overlay-zoning-district/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Failed overlay removes a by-right siting path; lean toward limits but outcome unclear",
+    "pl": [
+      [
+        "Marshalltown",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-01T01:33:01.774Z"
+  },
+  {
+    "d": "2026-11-23",
+    "j": "CT",
+    "w": "Ellington Planning and Zoning",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Ellington zoning commission unanimously approves one-year pause on data center and battery storage applications",
+    "b": "Ellington's Planning and Zoning Commission voted unanimously to stop accepting, reviewing or processing data center and battery energy storage applications for 12 months while it studies electricity, water, noise and safety effects.",
+    "s": [
+      [
+        "Ellington Patch",
+        "https://patch.com/connecticut/ellington-somers/ellington-approves-one-year-pause-data-center-applications"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted 12-month freeze on applications in one town",
+    "pl": [
+      [
+        "Ellington",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-01T01:33:01.883Z"
   },
   {
     "d": "2026-11-21",
