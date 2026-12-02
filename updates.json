@@ -760,6 +760,35 @@
     "added": "2026-11-26T07:36:13.584Z"
   },
   {
+    "d": "2026-12-03",
+    "j": "WY",
+    "w": "State Board of Land Commissioners",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Wyoming land board to vote on 70-year trust-land lease for Cheyenne power hub",
+    "b": "The State Board of Land Commissioners takes up a special-use lease for nearly 1,700 acres of state trust land south of Cheyenne, tied to Tallgrass's power hub for data center load. Staff recommend approval; the lease could close the land to the public.",
+    "s": [
+      [
+        "GSM Global",
+        "https://gsmglobalnews.com/article/d20261201-sub9357-wylandlease1.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "l",
+    "rl": "i",
+    "iw": "Lease for power hub serving data centers; vote scheduled, staff back approval",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-02T10:30:19.782Z"
+  },
+  {
     "d": "2026-12-02",
     "j": "HI",
     "w": "Hawaii County Council",
@@ -1134,6 +1163,390 @@
     "added": "2026-11-30T07:07:11.643Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "US",
+    "w": "U.S. House",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "House passes Senate permitting bill making data centers pay grid costs; sent to Trump",
+    "b": "The House voted 249-176 to accept the Senate's amended permitting overhaul, completing congressional passage. Large data centers would bear their own grid-upgrade costs. The bill now goes to President Trump for signature.",
+    "s": [
+      [
+        "PBS NewsHour",
+        "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Passed Congress, awaits signature; assigns grid costs to data centers nationwide",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-02T10:30:13.167Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "ND",
+    "w": "Williams County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Williams County approves permit for 250 MW gas-powered data center campus, 4-1",
+    "b": "Commissioners approved the first phase of Western Dakota Infrastructure's Dublin Township campus despite the township's 2-1 recommendation to deny. Conditions: groundbreaking in 18 months and water board approval; an environmental study and community benefit agreement were dropped.",
+    "s": [
+      [
+        "KFYR",
+        "https://www.kfyrtv.com/2026/12/01/williams-county-approves-permit-data-center-northeast-williston/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one specific project's conditional use permit",
+    "pl": [
+      [
+        "Williams County",
+        "county"
+      ],
+      [
+        "Dublin Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:14.992Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "MO",
+    "w": "Callaway County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Callaway County approves up to $85 billion bond plan for Crusoe data center",
+    "b": "Commissioners unanimously approved a Chapter 100 plan for Crusoe's two-building campus near Kingdom City, with up to $85 billion in industrial revenue bonds, about $19.3 million in one-time payments and 55 jobs required. Final development and road agreements are still pending.",
+    "s": [
+      [
+        "KOMU",
+        "https://www.komu.com/news/callaway/callaway-county-commission-approves-tax-incentives-for-proposed-data-center/article_b8c5de53-1d00-4fef-bcc5-38062faec114.html"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 2,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Tax-incentive bonds for one named project, adopted but contingent on agreements",
+    "pl": [
+      [
+        "Callaway County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:15.895Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "AR",
+    "w": "Clarksville voters",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Clarksville voters keep $55 billion in bonds for Serverfarm data center, about 65% yes",
+    "b": "Voters upheld two ordinances authorizing up to $55 billion in industrial revenue bonds, with a 65% property tax abatement, for the Serverfarm campus. The measures came to a vote after a resident petition. Serverfarm said it would finish construction either way.",
+    "s": [
+      [
+        "Talk Business & Politics",
+        "https://talkbusiness.net/2026/12/clarksville-voters-keep-data-center-bond-ordinances"
+      ],
+      [
+        "5NEWS",
+        "https://www.5newsonline.com/article/news/politics/elections/clarksville-data-center-bond-pass/527-1f62a2cc-1694-4a25-ad4f-814d8d24c819"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "Voters confirm bonds and long tax abatement for one named campus.",
+    "pl": [
+      [
+        "Clarksville",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:16.546Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "TX",
+    "w": "Denton City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Denton council passes 90-day pause on new data center applications, 6-0",
+    "b": "The council voted unanimously, with six sitting members because one seat is vacant, to pause new commercial data center applications, permits and utility agreements. Two approved hyperscale sites on city land are exempt. The pause ends March 1 unless extended once, to May 31.",
+    "s": [
+      [
+        "Community Impact",
+        "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Adopted 90-day citywide pause on new data center applications.",
+    "pl": [
+      [
+        "Denton",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:17.102Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "TN",
+    "w": "Nashville Metro",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Nashville's data center permit pause expires; mayor declines extension as council advances decommissioning bill",
+    "b": "The pause ended Dec. 1 with no extension, though a Metro report listed 13 open issues. Zoning rules passed in July remain. Council passed first reading of a bill on closing or selling data centers. Groups rallied for more rules.",
+    "s": [
+      [
+        "WSMV",
+        "https://www.wsmv.com/2026/12/02/nashville-data-center-permit-pause-ends-group-calls-more-rules/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent campus limits stay in force while the temporary pause lapses",
+    "pl": [
+      [
+        "Nashville-Davidson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:17.604Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "GA",
+    "w": "Bulloch County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Bulloch commissioners unanimously extend data center permit moratorium to July 2027",
+    "b": "Commissioners extended the pause about seven months from Dec. 1, ending July 1, 2027 or sooner if an ordinance is adopted. The chairman said an outright ban could invite lawsuits. Residents urged reconsidering a ban rejected in September.",
+    "s": [
+      [
+        "WJCL",
+        "https://www.wjcl.com/article/bulloch-county-data-center-ban-debate-georgia/74583670"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Unanimous extension of a county-wide permit pause",
+    "pl": [
+      [
+        "Bulloch County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:18.094Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "GA",
+    "w": "Augusta Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Augusta commission postpones Nixon Technology Campus data center rezoning vote to Jan. 5",
+    "b": "Commissioners voted to delay the rezoning until a new mayor and commissioners take office. Planners had recommended denial 6-4 on Nov. 23, and the mayor-elect had asked for a delay. Residents raised transparency concerns.",
+    "s": [
+      [
+        "WFXG",
+        "https://www.wfxg.com/news/augusta-commission-delays-data-center-rezoning-vote-until-2027/article_07df8831-a2e4-4926-9cc2-f7b766a0be97.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Rezoning for one campus delayed after planners urged denial",
+    "pl": [
+      [
+        "Augusta-Richmond County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:18.651Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "MS",
+    "w": "Horn Lake aldermen",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Horn Lake aldermen table one-year data center moratorium until January, 6-0",
+    "b": "The board sent the proposed 12-month pause back to the planning commission to make sure the process is legal. The mayor said he expects approval and no data center applications will be approved meanwhile.",
+    "s": [
+      [
+        "Action News 5",
+        "https://www.actionnews5.com/2026/12/02/horn-lake-pushes-back-data-center-moratorium-vote/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed one-year pause delayed but expected to pass",
+    "pl": [
+      [
+        "Horn Lake",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:18.916Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "FL",
+    "w": "Orange County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Orange County, Florida, approves temporary data center moratorium with 20 MW threshold",
+    "b": "Commissioners approved a temporary pause on applications for data centers above 20 megawatts, a limit staff said matches what other Central Florida governments are weighing. The article gives no length or vote count.",
+    "s": [
+      [
+        "WESH",
+        "https://www.wesh.com/article/orange-county-approves-temporary-moratorium-on-data-centers/74583759"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County-wide temporary pause for large data centers; length unstated",
+    "pl": [
+      [
+        "Orange County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:19.406Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "SC",
+    "w": "Greenville County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Greenville County Council introduces one-year data center moratorium on first reading",
+    "b": "A pause proposed by Councilman Curt McGahhey covers facilities of 1 MW or more countywide, including unzoned areas, and exempts projects approved before first reading. It heads to Committee of the Whole and needs more votes and a hearing.",
+    "s": [
+      [
+        "Fox Carolina",
+        "https://www.foxcarolina.com/2026/12/02/greenville-county-council-introduces-1-year-pause-new-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "One-year countywide pause introduced, not yet adopted",
+    "pl": [
+      [
+        "Greenville County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:19.540Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -1296,6 +1709,154 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-01T01:33:02.801Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "OH",
+    "w": "Sprigg Township trustees",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Sprigg Township trustees adjourn without voting on moratorium sought over Amazon data center",
+    "b": "Dozens of Adams County residents asked trustees for a one-year moratorium and stop-work order on Amazon's data center under construction. Trustees declined to make a motion and adjourned mid-comment. No vote date is set.",
+    "s": [
+      [
+        "FOX19",
+        "https://www.fox19.com/2026/12/01/spriggs-twp-adjourns-meeting-amid-push-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Requested pause not adopted; proposal-stage",
+    "pl": [
+      [
+        "Sprigg Township",
+        "township"
+      ],
+      [
+        "Adams County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:14.068Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "IL",
+    "w": "Rockford City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Rockford council delays data center zoning rules two weeks, waiting on state POWER Act",
+    "b": "Council rejected a 60-day delay and instead laid the text amendment over two weeks. Aldermen said state action on the POWER Act could make local rules moot. The zoning board had advanced the draft 6-1.",
+    "s": [
+      [
+        "Rockford News First",
+        "https://www.rockfordnewsfirst.com/2026/12/01/rockford-city-council-lays-over-data-center-regulations-capital-improvement-plan-2027-budget/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding siting rules, vote postponed",
+    "pl": [
+      [
+        "Rockford",
+        "city"
+      ],
+      [
+        "Winnebago County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:14.551Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "MO",
+    "w": "Springfield City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Springfield council delays vote on data center size definitions to Dec. 14",
+    "b": "The council postponed a bill defining data centers by power tiers (large over 25 MW, medium 5 to 25, micro under 5) after tech groups worried telecom facilities would be swept in. Councilman Derek Lee dissented.",
+    "s": [
+      [
+        "KSMU",
+        "https://www.ksmu.org/news/2026-12-01/springfield-city-council-postpones-vote-on-bill-providing-definitions-for-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed land-code definitions that set siting categories, still postponed",
+    "pl": [
+      [
+        "Springfield",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:15.519Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "MA",
+    "w": "Athol Special Town Meeting",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Athol voters approve one-year data center moratorium, 156 to 5",
+    "b": "A special town meeting passed Article 9 by far more than the two-thirds needed. It pauses data center siting through Dec. 31, 2027, or until bylaws are adopted. The meeting was postponed from Nov. 9 because postcard notices were not mailed.",
+    "s": [
+      [
+        "Athol Daily News",
+        "https://atholdailynews.com/2026/12/01/athol-voters-approve-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted town pause on data center siting for about a year",
+    "pl": [
+      [
+        "Athol",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-02T10:30:16.369Z"
   },
   {
     "d": "2026-11-29",
