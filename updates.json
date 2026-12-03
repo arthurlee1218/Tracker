@@ -134,6 +134,41 @@
     "added": "2026-11-25T21:26:18.469Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "NC",
+    "w": "Greensboro City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "water"
+    ],
+    "t": "Greensboro to vote Dec. 15 on widening data center pause to all sizes",
+    "b": "Officials proposed extending the city's data center moratorium, now limited to projects above 10 MW, to every data center for six more months. A council member cited water capacity during drought. The council votes Dec. 15.",
+    "s": [
+      [
+        "WUNC",
+        "https://www.wunc.org/2026-12-02/greensboro-considers-expanding-data-center-moratorium"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed six-month pause on all data centers, scheduled vote.",
+    "pl": [
+      [
+        "Greensboro",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:41.433Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -863,6 +898,139 @@
     "added": "2026-11-29T06:27:55.582Z"
   },
   {
+    "d": "2026-12-02",
+    "j": "IL",
+    "w": "Illinois General Assembly",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "cost",
+      "disclosure"
+    ],
+    "t": "Illinois veto session ends without POWER Act deal; talks aim for lame-duck action",
+    "b": "Negotiations on the POWER Act's data center water, energy and transparency rules broke down in veto session. A 48-page Senate alternative focused on community benefit agreements could not advance in time. Stakeholders now target new language by Dec. 18, for lame-duck action.",
+    "s": [
+      [
+        "Capitol News Illinois",
+        "https://capitolnewsillinois.com/news/data-center-inaction-power-act-negotiations-to-continue-after-veto-session/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Statewide data center rules proposed but stalled; not yet adopted",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-03T14:49:40.218Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "SD",
+    "w": "Rapid City Legal and Finance Committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting",
+      "water"
+    ],
+    "t": "Rapid City committee rejects data center pause, advances interim ban on hyperscale projects",
+    "b": "The committee voted 3-2 against a six-month permit pause, then 4-1 to advance interim rules barring hyperscale data centers (50 MW or 10,000 gallons a day) and evaporative cooling, with a 3,000-foot residential buffer. Council first reading is Dec. 7.",
+    "s": [
+      [
+        "KOTA",
+        "https://www.kotatv.com/2026/12/03/rapid-city-committee-rejects-data-center-pause-advances-interim-safeguards/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed interim ordinance bans hyperscale and limits siting and cooling water",
+    "pl": [
+      [
+        "Rapid City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:40.361Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "OK",
+    "w": "Tulsa City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Tulsa council unanimously extends hyperscale data center pause to March 31",
+    "b": "Tulsa councilors voted unanimously to extend the pause on new hyperscale data centers, first adopted in March, to March 31. Planning staff say they need more months to finish zoning rules. Coverage does not state the year; 2027 is implied.",
+    "s": [
+      [
+        "KJRH",
+        "https://www.kjrh.com/news/local-news/council-extends-data-center-moratorium-oks-ordinance-that-would-effectively-close-tulsa-petland"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "City pause extended in force for about four months",
+    "pl": [
+      [
+        "Tulsa",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:40.587Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "LA",
+    "w": "Landowner and citizen groups",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "cost"
+    ],
+    "t": "Groups seek injunction to block Louisiana regulators' Dec. 16 vote on Meta gas plants",
+    "b": "Landowner and citizen groups asked a Baton Rouge court to bar the Public Service Commission from applying its fast-track directive, ahead of the Dec. 16 vote on Entergy's seven gas plants for Meta's Hyperion data center. They requested a hearing Dec. 10, 11 or 14.",
+    "s": [
+      [
+        "WWNO",
+        "https://www.wwno.org/law/2026-12-02/groups-ask-judge-to-halt-louisiana-psc-vote-on-entergys-meta-gas-plants"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Lawsuit could delay power plants for a data center campus",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-03T14:49:41.069Z"
+  },
+  {
     "d": "2026-12-01",
     "j": "TX",
     "w": "Denton City Council",
@@ -1547,6 +1715,209 @@
     "added": "2026-12-02T10:30:19.540Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "IL",
+    "w": "Rep. Laura Faver Dias",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Illinois House bill filed to impose statewide data center moratorium",
+    "b": "Rep. Laura Faver Dias introduced a moratorium bill during veto session, backed by the Illinois Clean Jobs Coalition until comprehensive rules pass. Industry and organized labor oppose it, and passage looks unlikely on the current timeline.",
+    "s": [
+      [
+        "Capitol News Illinois",
+        "https://capitolnewsillinois.com/news/data-center-inaction-power-act-negotiations-to-continue-after-veto-session/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed statewide pause; unlikely to pass soon",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-03T14:49:40.327Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "TX",
+    "w": "Lubbock City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Lubbock council postpones data center restrictions vote to Jan. 26, 6-1",
+    "b": "Lubbock's council voted 6-1 to delay action on planning commission data center rules, which include setbacks and a noise cap, until Jan. 26 so changes can be made. A second public hearing on the moratorium is set for Dec. 10.",
+    "s": [
+      [
+        "KCBD",
+        "https://www.kcbd.com/2026/12/02/lubbock-city-council-postpones-vote-data-center-restrictions/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed siting rules delayed, still only proposed",
+    "pl": [
+      [
+        "Lubbock",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:40.637Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "AZ",
+    "w": "Cochise County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Cochise supervisors rebuff AG's request to delay SpaceX data center vote",
+    "b": "Supervisors sent the attorney general a Dec. 1 letter refusing her call to delay. The planning commission still votes Dec. 9 on a 6-gigawatt campus; approval would cover land use only, with state and federal permits still needed.",
+    "s": [
+      [
+        "KJZZ",
+        "https://www.kjzz.org/politics/2026-12-02/cochise-county-supervisors-reject-ag-mayes-request-to-delay-spacex-data-center-vote"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "County resists delay of a vote on one large project",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:41.871Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "UT",
+    "w": "Tooele County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Tooele County adopts zoning ordinance barring mega data centers, capping power at 300 MW",
+    "b": "The council confined data centers to set zones, banned mega facilities and capped complexes at 300 MW, or 900 MW if powered by low-emission sources. Its June moratorium is near expiry and state law bars another.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/02/data-center-rules-tooele-county/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent binding size and zoning limits replace expiring moratorium",
+    "pl": [
+      [
+        "Tooele County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:42.516Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "NM",
+    "w": "Doña Ana County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "water"
+    ],
+    "t": "Oracle pitches $600 million benefits deal for Project Jupiter; can't say ratepayer impact",
+    "b": "At a Dec. 1 commission meeting Oracle outlined $540 million in El Paso Electric bill credits and water-rights or funding offers. Executives could not say how the grid hookup would affect ratepayers. No vote was reported.",
+    "s": [
+      [
+        "KVIA",
+        "https://kvia.com/news/2026/12/01/project-jupiter-fails-to-answer-how-plugging-into-el-paso-electric-could-affect-ratepayers/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed community benefits and ratepayer credits, not yet adopted",
+    "pl": [
+      [
+        "Doña Ana County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:42.951Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "CA",
+    "w": "Dublin City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Dublin, California council unanimously adopts 45-day data center moratorium",
+    "b": "Dublin's council approved an urgency moratorium on new data centers citywide, following its Nov. 17 direction to staff. Urgency measures need four-fifths approval; the vote was unanimous. The pause lasts 45 days unless extended.",
+    "s": [
+      [
+        "Pleasanton Weekly",
+        "https://www.pleasantonweekly.com/city-government/2026/12/02/dublin-city-council-approves-45-day-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Citywide pause of 45 days on new data centers, in force",
+    "pl": [
+      [
+        "Dublin",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:43.072Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -1857,6 +2228,45 @@
     ],
     "auto": true,
     "added": "2026-12-02T10:30:16.369Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "KS",
+    "w": "Osawatomie planning commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Osawatomie planners back rezoning and site plan for Project Catalyst data center campus",
+    "b": "The planning commission recommended rezoning about 280 acres from residential to industrial, new data center code language and the site plan, after capping buildings at 50 feet. The eight-building campus, drawing strong resident opposition, now goes to the city council for final approval.",
+    "s": [
+      [
+        "KSHB",
+        "https://www.kshb.com/news/local-news/kansas/johnson-county/data-center-proposal-moves-forward-in-osawatomie-kansas-despite-neighbor-pushback"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Recommends approval of one specific campus; council vote still pending",
+    "pl": [
+      [
+        "Osawatomie",
+        "city"
+      ],
+      [
+        "Miami County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:40.558Z"
   },
   {
     "d": "2026-11-29",
@@ -2704,6 +3114,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-01T01:33:02.137Z"
+  },
+  {
+    "d": "2026-11-24",
+    "j": "VA",
+    "w": "Botetourt Circuit Court judge",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "disclosure",
+      "siting"
+    ],
+    "t": "Judge voids Botetourt's Google data center agreement over open-meetings violations, halts work",
+    "b": "A judge found the supervisors violated the state open-records law in approving the Google performance agreement, declared it void and ordered the county to rescind actions and stop construction. The board may re-vote at a compliant public hearing; the county is weighing options.",
+    "s": [
+      [
+        "WFXR via Yahoo News",
+        "https://www.yahoo.com/news/us/articles/judge-rules-boco-supervisors-violated-125315282.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Court voids one project's agreement and orders work stopped, pending a re-vote.",
+    "pl": [
+      [
+        "Botetourt County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-03T14:49:41.134Z"
   },
   {
     "d": "2026-11-23",
