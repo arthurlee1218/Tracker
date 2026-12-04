@@ -824,6 +824,247 @@
     "added": "2026-12-02T10:30:19.782Z"
   },
   {
+    "d": "2026-12-03",
+    "j": "US",
+    "w": "President Trump",
+    "lv": "federal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "Trump signs permitting law requiring data centers to cover grid costs",
+    "b": "Trump signed the Bipartisan American Affordability and Jobs Act at Interior after the House passed it 249-176. It directs FERC to set rules making large data centers pay their share of power delivery costs, and also speeds energy project permitting.",
+    "s": [
+      [
+        "White House",
+        "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/"
+      ],
+      [
+        "CBS News",
+        "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Law shifts grid upgrade costs to data centers, though it also eases permitting.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-04T13:19:22.674Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "IA",
+    "w": "Iowa Economic Development head",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Iowa economic development chief says state should never have data center moratoriums",
+    "b": "Debi Durham told an Iowa Taxpayers Association event that governments should not impose moratoriums on data centers. Governor-elect Rob Sand, at the same event, said data centers should pay their fair share of taxes to help close a deficit over $1 billion.",
+    "s": [
+      [
+        "KCRG",
+        "https://www.kcrg.com/2026/12/03/state-economic-development-head-iowa-shouldnt-have-data-center-moratoriums/"
+      ]
+    ],
+    "im": 1,
+    "ef": "fast",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "State official opposes local moratoriums; talk only, no action",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-04T13:19:24.754Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "CT",
+    "w": "Cromwell Planning and Zoning",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Cromwell zoning commission unanimously adopts six-month pause on data center applications",
+    "b": "After rejecting a one-year pause earlier, the commission voted unanimously at a special meeting for six months, on the town attorney's advice. It takes effect 15 days after notice. A developer's site plan near the middle school could otherwise proceed by right.",
+    "s": [
+      [
+        "WFSB",
+        "https://www.wfsb.com/2026/12/03/cromwell-hold-public-hearing-proposed-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month local pause adopted, not yet in effect",
+    "pl": [
+      [
+        "Cromwell",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:24.899Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "TX",
+    "w": "Austin City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting",
+      "moratorium"
+    ],
+    "t": "Austin adopts first phase of large data center licensing rules with moratorium until summer",
+    "b": "Council approved licensing for data centers with 100,000+ sq ft of data halls: public hearing and council approval, noise limits, water and lighting rules, misdemeanor penalties. Pause on facilities until next summer; Project Cosmos exempt. Zoning and location rules to follow.",
+    "s": [
+      [
+        "Austin Current",
+        "https://austincurrent.org/2026/12/03/austin-approves-regulations-for-large-scale-data-centers-sets-no-negative-impact-standard/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Binding licensing and noise limits plus pause in one city",
+    "pl": [
+      [
+        "Austin",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:25.053Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "OK",
+    "w": "Piedmont City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Piedmont council approves rezoning for two data center projects over resident objections",
+    "b": "After months of delays, the council approved second readings rezoning more than 1,270 acres for Cloverleaf's Project Open Sky and Beltline Energy. The rezoning does not authorize construction; more studies and development agreements remain, and the city may hire outside counsel.",
+    "s": [
+      [
+        "News 9",
+        "https://www.news9.com/data-centers-in-oklahoma/piedmont-city-council-approves-rezoning-for-two-proposed-data-centers"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Rezoning approves two specific data center projects",
+    "pl": [
+      [
+        "Piedmont",
+        "city"
+      ],
+      [
+        "Canadian County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:25.308Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "TX",
+    "w": "Georgetown rezoning applicants",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Georgetown data center rezoning hearing pushed from Dec. 8 to March 9, 2027",
+    "b": "Developers of the 68 MW Inner Loop Exchange paused their request after the planning commission unanimously urged denial Nov. 17. Council hearing moves to March 9, 2027 while they decide whether to proceed.",
+    "s": [
+      [
+        "Community Impact",
+        "https://communityimpact.com/georgetown/development/data-center-proposal-paused-for-reconsideration-in-georgetown/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Project stalled amid local opposition and denial recommendation",
+    "pl": [
+      [
+        "Georgetown",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:25.717Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "WY",
+    "w": "Wyoming Board of Land Commissioners",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Wyoming land board tables 70-year leases for Google and Tallgrass Cheyenne power hub",
+    "b": "The state land board postponed leases covering roughly 1,700 acres south of Cheyenne after members cited short notice and low land valuation. Next regular meeting is February 2027, after three seats turn over; a special meeting is possible. Tallgrass says construction continues regardless.",
+    "s": [
+      [
+        "WyoFile",
+        "https://wyofile.com/wyoming-delays-decision-on-google-tallgrass-data-center-lease-that-would-block-public-access-to-1700-acres/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Lease decision delayed, not denied; project says it proceeds anyway.",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:26.524Z"
+  },
+  {
     "d": "2026-12-02",
     "j": "HI",
     "w": "Hawaii County Council",
@@ -1029,6 +1270,109 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-03T14:49:41.069Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "KS",
+    "w": "Sedgwick County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Sedgwick County extends its pause on data center applications",
+    "b": "Commissioners voted to extend the county's moratorium on data center applications. The report gives conflicting end dates (Feb. 26 in the text, April 22 in an update). No data center applications have been filed.",
+    "s": [
+      [
+        "KWCH",
+        "https://www.kwch.com/2026/12/02/sedgwick-county-commission-considers-extending-application-pauses-data-centers-large-scale-solar-projects/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County moratorium on data center applications extended; length unclear",
+    "pl": [
+      [
+        "Sedgwick County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:22.803Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "KS",
+    "w": "Leavenworth County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Leavenworth County adopts data center zoning district with sound and decommissioning rules",
+    "b": "Commissioners approved a data center zoning district, decommissioning requirements, sound limits and extra rules for on-site power plants. The rules are not retroactive for Cloverleaf's Project Bluestem, though it may comply voluntarily. A planning hearing on the site follows.",
+    "s": [
+      [
+        "Lawrence Times / Kansas Reflector",
+        "https://lawrencekstimes.com/2026/12/03/kr-livestock-lvco-movement-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding county siting, noise and decommissioning rules for data centers",
+    "pl": [
+      [
+        "Leavenworth County",
+        "county"
+      ],
+      [
+        "Tonganoxie",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:22.971Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "WA",
+    "w": "Legislative audit committee (JLARC)",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Washington audit finds urban data center tax break built no new facilities",
+    "b": "The state's legislative auditors found the Puget Sound sales tax exemption cost about $42.4 million over four years and only funded equipment upgrades at existing sites. They recommend letting it expire in 2028.",
+    "s": [
+      [
+        "KUOW",
+        "https://www.kuow.org/topics/business/2026-12-03/42-million-tax-break-attracts-zero-data-centers-to-puget-sound-audit-finds"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Audit recommends ending a tax break; non-binding, adds to repeal momentum",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-04T13:19:26.682Z"
   },
   {
     "d": "2026-12-01",
@@ -1916,6 +2260,111 @@
     ],
     "auto": true,
     "added": "2026-12-03T14:49:43.072Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "GA",
+    "w": "Columbia County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Columbia County, Georgia commissioners direct staff to rewrite data center zoning; pause idea not voted",
+    "b": "Commissioners told staff to draft changes to the data center zoning ordinance, due in January. Chair-elect Allison Couch's proposed one-year pause on new data center rezoning applications did not come up for a vote, so no moratorium was adopted.",
+    "s": [
+      [
+        "WJBF via Yahoo News",
+        "https://www.yahoo.com/news/us/articles/columbia-county-commissioners-vote-direct-041257453.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Staff drafting stricter zoning rules; no binding pause adopted yet",
+    "pl": [
+      [
+        "Columbia County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:26.090Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "MS",
+    "w": "Southaven mayor",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Southaven mayor announces 64-foot noise wall and fewer turbines at SpaceXSI data center site",
+    "b": "Mayor Darren Musselwhite said a 64-foot wall would go up around the SpaceXSI (formerly xAI) data center complex and that the number of temporary gas turbines would be cut, answering noise complaints that also fed a push for a pause in neighboring Horn Lake.",
+    "s": [
+      [
+        "Yahoo News (local TV report)",
+        "https://www.yahoo.com/news/us/articles/64-foot-wall-planned-spacexsi-160759452.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Noise mitigation promised for one project; not yet a binding condition",
+    "pl": [
+      [
+        "Southaven",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:26.352Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "AZ",
+    "w": "Marana Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Marana council tie delays data center zoning waiver tied to $350 million lawsuit",
+    "b": "Marana's council split 3-3 on an agreement letting a Tortolita-area landowner skip rezoning for a data center in exchange for dropping a $350 million Prop 207 claim, then postponed the discussion to its Dec. 15 meeting.",
+    "s": [
+      [
+        "Arizona Daily Star",
+        "https://tucson.com/news/local/government-politics/article_e6528e2a-24a7-436e-a8a7-b92c8f63b62b.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed waiver would ease one site's path; vote delayed.",
+    "pl": [
+      [
+        "Marana",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T13:19:26.578Z"
   },
   {
     "d": "2026-11-30",
