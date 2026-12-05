@@ -35,6 +35,75 @@
     "added": "2026-11-27T07:32:19.708Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "MN",
+    "w": "St. Cloud council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "St. Cloud to hold hearing and final vote Dec. 21 on one-year data center moratorium",
+    "b": "The moratorium, up to a year citywide, is introduced Dec. 7 and set for a public hearing and vote Dec. 21. It would bar data center permits and zoning requests. It follows the council's Nov. 16 rejection of staff rules.",
+    "s": [
+      [
+        "Wisevoter",
+        "https://wisevoter.com/world/us/mn/saint-cloud/2026/12/04/st-cloud-data-center-moratorium-council"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed citywide pause scheduled for a final vote",
+    "pl": [
+      [
+        "St. Cloud",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:56.170Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "MN",
+    "w": "Minneapolis council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Minneapolis council set for Dec. 17 final vote on new data center rules",
+    "b": "After the council failed to override the mayor's veto and the moratorium lapsed Nov. 21, the planning commission holds a hearing Dec. 14. The council takes a final vote on the next set of regulations Dec. 17.",
+    "s": [
+      [
+        "MPR News",
+        "https://www.mprnews.org/story/2026/11/20/data-center-regulations-will-go-before-minneapolis-city-council-again-next-month"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed city data center rules scheduled for council vote",
+    "pl": [
+      [
+        "Minneapolis",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:56.486Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -553,6 +622,41 @@
     "added": "2026-12-01T01:33:02.024Z"
   },
   {
+    "d": "2026-12-08",
+    "j": "MA",
+    "w": "Sutton Select Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Sutton Select Board set to propose 12-month data center moratorium as alternative to ban",
+    "b": "Sutton's Select Board plans to introduce a 12-month moratorium at a Tuesday meeting, a compromise to the resident petition for a ban on the Jan. 4 special town meeting. Both need two-thirds approval. It is unclear whether a pause would stop Kraft's proposed campus.",
+    "s": [
+      [
+        "The Boston Globe",
+        "https://www.bostonglobe.com/2026/12/04/business/sutton-data-center-kraft-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed 12-month pause tied to Kraft campus, pending town vote",
+    "pl": [
+      [
+        "Sutton",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:58.036Z"
+  },
+  {
     "d": "2026-12-07",
     "j": "NC",
     "w": "Fayetteville City Council",
@@ -724,6 +828,234 @@
     ],
     "auto": true,
     "added": "2026-12-05T06:51:30.365Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "IN",
+    "w": "Elkhart County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Elkhart County commissioners may vote Dec. 7 on data center rules with home and school setbacks",
+    "b": "Proposed rules set setbacks from homes and schools, limit noise to 7 a.m.-7 p.m. and address environmental effects. The plan commission backed them unanimously. A final vote is possible but not confirmed.",
+    "s": [
+      [
+        "WNDU",
+        "https://www.wndu.com/2026/12/05/elkhart-county-commissioners-could-vote-new-data-center-rules-monday/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed county siting and noise rules awaiting commissioners' vote",
+    "pl": [
+      [
+        "Elkhart County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:56.948Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "MA",
+    "w": "Orange special town meeting",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Orange voters to decide ban on large data centers at Dec. 7 town meeting",
+    "b": "Orange's Dec. 7 special town meeting will vote on defining data centers and prohibiting those over 350 square feet while allowing small ones in the industrial zone. Both zoning articles need a two-thirds majority. The town manager says it is not an outright ban.",
+    "s": [
+      [
+        "Athol Daily News",
+        "https://atholdailynews.com/2026/12/04/orange-data-center-voter-articles/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Zoning ban on large data centers on a town meeting warrant",
+    "pl": [
+      [
+        "Orange",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:57.960Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "SC",
+    "w": "Spartanburg County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Spartanburg County calls Dec. 7 special meeting on three more Tyger River data center deals",
+    "b": "Council scheduled a special meeting with public hearings on three AIB data center agreements at Tyger River Industrial Park, plus a 300 Jones Road agreement, before new members are seated in January. Final votes could come Dec. 14.",
+    "s": [
+      [
+        "Post and Courier (via Yahoo)",
+        "https://www.yahoo.com/news/us/articles/called-meeting-spartanburg-county-poised-100000520.html"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Scheduled votes on incentive agreements for data center projects",
+    "pl": [
+      [
+        "Spartanburg County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:10:00.515Z"
+  },
+  {
+    "d": "2026-12-05",
+    "j": "UT",
+    "w": "Google, Meta political giving",
+    "lv": "state",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Google and Meta gave nearly $350,000 to Utah legislative candidates in 2026",
+    "b": "Google gave about $95,500 to 31 lawmakers and Meta over $250,000 through a PAC, almost all to Republicans. Republicans lost their supermajority, and lawmakers are drafting a bill trimming incentives and adding local control; neither bill sponsor got the money.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/politics/2026/12/05/utah-elections-drew-nearly-350k/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Industry political spending to protect incentives; no binding policy yet.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T20:10:00.827Z"
+  },
+  {
+    "d": "2026-12-04",
+    "j": "ME",
+    "w": "Maine Data Center Advisory Council",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "siting",
+      "disclosure",
+      "water"
+    ],
+    "t": "Maine advisory council drafts 39 data center rules, including clean-power plans above 20 MW",
+    "b": "The council's draft would make data centers over 20 MW show a clean-power plan, pay full grid and utility connection costs, forgo tax breaks and meet water-use reporting. Comments close Dec. 11; the final report goes to the governor-elect and lawmakers by Jan. 29.",
+    "s": [
+      [
+        "Bangor Daily News",
+        "https://www.bangordailynews.com/2026/12/05/politics/state-politics/maines-proposed-data-center-rules-joam40zk0w/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Draft statewide rules adding costs and conditions, not yet law",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T20:09:59.440Z"
+  },
+  {
+    "d": "2026-12-04",
+    "j": "NY",
+    "w": "Gov. Hochul",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "cost",
+      "tax",
+      "siting",
+      "permitting"
+    ],
+    "t": "Hochul proposes data centers bring own power or pay premium, lose sales tax breaks",
+    "b": "In an op-ed, Hochul backed an Energize NY plan: large data centers would supply their own power or pay extra, hold hearings and sign binding community benefit agreements before state permits, and lose sales tax exemptions. She aims to enact it before the pause ends July 2027.",
+    "s": [
+      [
+        "Governor Hochul's office (USA Today Network op-ed)",
+        "https://www.governor.ny.gov/news/icymi-governor-hochuls-op-ed-usa-today-network-ny-halted-data-centers-how-well-build-them"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Governor's proposal adds costs and conditions; not yet law",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T20:09:59.789Z"
+  },
+  {
+    "d": "2026-12-04",
+    "j": "AK",
+    "w": "Governor-elect Kreiss-Tomkins",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Alaska governor-elect to replace all five public AIDEA board members before Dec. 9 meeting",
+    "b": "Kreiss-Tomkins, who backs a data center moratorium, named five new public members for the state development authority's board, which approved data center-related spending this fall. He takes office Dec. 7; the new board meets Dec. 9. The report does not mention data centers directly.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaskanews.com/c/alaska-news/kreiss-tomkins-plans-to-replace-all-five-public-members-of-aideas-board"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Board change could halt AIDEA data center work, fitting his moratorium pledge",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T20:10:01.843Z"
   },
   {
     "d": "2026-12-03",
@@ -1263,6 +1595,71 @@
     "added": "2026-12-05T06:51:30.003Z"
   },
   {
+    "d": "2026-12-03",
+    "j": "US",
+    "w": "President Trump",
+    "lv": "federal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "Trump signs permitting law requiring new data centers to cover their grid power costs",
+    "b": "Trump signed the Bipartisan American Affordability and Jobs Act at Interior after the House passed it Dec. 1. Federal regulators will require new data centers to show plans to pay for added power demand or build their own supply.",
+    "s": [
+      [
+        "The Gazette",
+        "https://gazette.com/2026/12/03/120426-news-infrastructure/"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Law makes large data centers pay for added grid demand nationwide",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T20:09:55.389Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "MT",
+    "w": "Yellowstone County District Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Judge hears challenge to Yellowstone County data center voter initiative",
+    "b": "A district judge heard the county's and developer Quantica's bid to block an initiative requiring two-thirds voter approval and interim zoning for data centers. The judge promised a written ruling soon. If upheld, organizers need 27,600 signatures for a May election.",
+    "s": [
+      [
+        "Montana Free Press",
+        "https://montanafreepress.org/2026/12/04/data-center-ballot-initiative-gets-its-day-in-court/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Initiative would add voter approval and interim zoning; still contested in court.",
+    "pl": [
+      [
+        "Yellowstone County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:10:00.754Z"
+  },
+  {
     "d": "2026-12-02",
     "j": "HI",
     "w": "Hawaii County Council",
@@ -1677,6 +2074,76 @@
     ],
     "auto": true,
     "added": "2026-12-05T06:51:29.099Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "MO",
+    "w": "Hazelwood City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Hazelwood council delays one-year data center moratorium, refers it to plan commission",
+    "b": "After residents urged a one-year pause, Hazelwood's council did not vote and sent the proposal to the City Plan Commission. It will return later. The council also advanced a permit for outdoor storage at a Crusoe-linked site on first reading.",
+    "s": [
+      [
+        "Yahoo News (FOX 2)",
+        "https://www.yahoo.com/news/articles/hazelwood-city-council-delays-data-141902685.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed city pause, referred for review and not adopted",
+    "pl": [
+      [
+        "Hazelwood",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:57.757Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "CT",
+    "w": "Colchester Planning and Zoning",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Colchester zoning panel to draft data center moratorium as developer files zone change",
+    "b": "After selectmen asked for a 12-month pause, Colchester's commission voted to keep considering one and have staff draft language for a public forum. A developer filed a zone change for Old Amston Road days earlier, so a moratorium would not affect it.",
+    "s": [
+      [
+        "WFSB",
+        "https://www.wfsb.com/2026/12/03/developers-making-new-push-data-center-colchester/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Moratorium drafting begun; not yet adopted, and a project is filed",
+    "pl": [
+      [
+        "Colchester",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:10:00.012Z"
   },
   {
     "d": "2026-12-01",
@@ -2735,6 +3202,112 @@
     "added": "2026-12-05T06:51:28.246Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "MN",
+    "w": "Eagan council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Eagan approves Cologix data center despite city's partial moratorium",
+    "b": "The council approved a 10 MW data center at the former Thomson Reuters campus. It falls outside the pause, which covers facilities over 20 MW or within 500 feet of homes. Conditions drew on moratorium-period study.",
+    "s": [
+      [
+        "Blandin on Broadband (summarizing South Metro Scoop)",
+        "https://blandinonbroadband.org/2026/12/04/eagan-approves-cologix-data-center-while-a-partial-moratorium-is-in-place-dakota-county/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one small project, with conditions, outside the pause",
+    "pl": [
+      [
+        "Eagan",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:55.528Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "OH",
+    "w": "Warren County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Warren County, Ohio, keeps data center moratorium after 60-day review",
+    "b": "Commissioners adopted no new rules and left the pause in place in the five townships under county zoning. It covers hyperscale sites of 10,000 square feet or more. No data center is currently proposed.",
+    "s": [
+      [
+        "NewsForce247",
+        "https://newsforce247.com/warren-county-keeps-data-center-moratorium-in-place-after-60-day-review/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 4,
+    "du": "s",
+    "rl": "d",
+    "iw": "Temporary pause in county-zoned townships, continued after review",
+    "pl": [
+      [
+        "Warren County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:09:55.996Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "CA",
+    "w": "Tracy City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "water",
+      "siting"
+    ],
+    "t": "Tracy extends data center freeze from 45 days to about 22 months",
+    "b": "Tracy's council unanimously turned its 45-day urgency pause on data center approvals into an interim emergency ordinance running 22 months and 15 days. Members cited water, energy and emergency-response study needs. The council can end it early once permanent rules pass.",
+    "s": [
+      [
+        "Wisevoter",
+        "https://wisevoter.com/world/us/ca/tracy/2026/12/04/tracy-extends-data-center-moratorium-two-years"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Citywide freeze on data center entitlements, in force about 22 months",
+    "pl": [
+      [
+        "Tracy",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:10:01.478Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -3113,6 +3686,38 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-05T06:51:26.689Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "MO",
+    "w": "Gov. Kehoe",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "water",
+      "disclosure",
+      "cost",
+      "tax"
+    ],
+    "t": "Kehoe makes data center standards, NDA ban and ratepayer protection a 2027 priority",
+    "b": "Missouri's governor lists strict standards for large data centers among his 2027 legislative priorities: water, cooling and noise reporting, ratepayer protection, public disclosure of requests and incentives, a ban on developer nondisclosure agreements, and county tax receipts directed to property tax relief.",
+    "s": [
+      [
+        "KOMU",
+        "https://www.komu.com/news/state/tax-relief-data-center-regulation-alpr-safeguards-among-kehoes-2027-priorities/article_35312778-1641-4d04-84bf-82bddaf7694f.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Governor's proposal for binding standards, not yet legislation",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T20:09:57.343Z"
   },
   {
     "d": "2026-11-29",
