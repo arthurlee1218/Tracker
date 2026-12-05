@@ -691,6 +691,41 @@
     "added": "2026-11-28T19:49:41.974Z"
   },
   {
+    "d": "2026-12-07",
+    "j": "OR",
+    "w": "Salem City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Salem council to vote on extending data center moratorium about six months",
+    "b": "Council considers a roughly six-month extension of its data center moratorium, which took effect Sept. 21 and expires Jan. 19. It will also hear its data center task force's recommended approach to regulating AI and hyperscale facilities.",
+    "s": [
+      [
+        "Salem Reporter",
+        "https://www.salemreporter.com/2026/12/04/city-meeting-salem-city-council-will-consider-extending-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Scheduled vote to extend a temporary city moratorium",
+    "pl": [
+      [
+        "Salem",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T06:51:30.365Z"
+  },
+  {
     "d": "2026-12-03",
     "j": "CT",
     "w": "Cromwell Planning and Zoning",
@@ -1065,6 +1100,169 @@
     "added": "2026-12-04T13:19:26.524Z"
   },
   {
+    "d": "2026-12-03",
+    "j": "NH",
+    "w": "Bow Planning Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Bow planning board hears 30 speakers on one-year pause, defers decision to revise threshold",
+    "b": "After a hearing on a petitioned one-year pause covering large power and water users, the board made no decision. It will raise the size threshold, discuss revisions Dec. 17, hold another hearing Jan. 7, and likely send it to March voters.",
+    "s": [
+      [
+        "Concord Monitor",
+        "https://www.concordmonitor.com/2026/12/04/bow-data-center-moratorium-public-hearing/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed town pause on large-load uses, still at hearing stage",
+    "pl": [
+      [
+        "Bow",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T06:51:28.064Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "KY",
+    "w": "Gov. Beshear",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "cost",
+      "siting"
+    ],
+    "t": "Beshear says data centers on federal land must still follow his ratepayer order",
+    "b": "At his weekly update the governor said any project, including a possible one at Blue Grass Army Depot in Richmond, needs state and local permits and proof of no family impact. His August order bars shifting data center costs to other ratepayers.",
+    "s": [
+      [
+        "WBKO",
+        "https://www.wbko.com/2026/12/04/kentucky-gov-andy-beshear-says-data-centers-built-federal-land-must-follow-executive-order/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Governor restates cost-protection conditions and claims state say over federal-land sites.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T06:51:28.590Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "CO",
+    "w": "Colorado Democratic lawmakers",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "cost",
+      "permitting"
+    ],
+    "t": "Colorado lawmakers draft 2027 data center bills, including pause on hyperscale sites",
+    "b": "A Boulder representative is drafting a pause on new hyperscale data centers until rules exist. Other Democrats revise a renewable-energy and reporting bill. Governor-elect Weiser wants a regulation bill among his first signings; Republicans prefer local control. Session opens Jan. 11.",
+    "s": [
+      [
+        "Colorado Sun",
+        "https://coloradosun.com/2026/12/03/colorado-lawmakers-will-try-again-to-regulate-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Draft statewide hyperscale pause is talk only; session starts Jan. 11.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T06:51:28.940Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "AZ",
+    "w": "Cochise residents, Attorney General Mayes",
+    "lv": "local",
+    "k": "politics",
+    "st": "protest",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Over 200 attend AG town hall on SpaceX data center before Cochise vote",
+    "b": "More than 200 people came to an elementary school gym in Cochise, with over two dozen signing up to speak. Most speakers raised concerns about wildlife, noise, heat and water; at least one backed the project for jobs. The county vote is set for Dec. 9.",
+    "s": [
+      [
+        "KJZZ",
+        "https://www.kjzz.org/fronteras-desk/2026-12-04/dozens-pack-into-cochise-county-town-hall-event-about-proposed-spacex-data-center"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Opposition at a town hall to one project ahead of a county vote.",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T06:51:29.257Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "OR",
+    "w": "Kotek's Data Center Advisory Committee",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "tax",
+      "cost",
+      "disclosure",
+      "permitting"
+    ],
+    "t": "Oregon governor's advisers urge farmland ban, 1,500-foot setbacks and halved tax waivers, no moratorium",
+    "b": "The seven-member committee told legislators Dec. 3 to end local NDAs, bar data centers on top farmland, require setbacks, halve property tax waivers, add a school fee, and fund grid upgrades. It did not recommend a moratorium.",
+    "s": [
+      [
+        "Oregon Capital Chronicle (via News From The States)",
+        "https://www.newsfromthestates.com/article/oregon-governors-advisers-recommend-more-regulations-smaller-tax-breaks-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding siting limits and tax cuts for 2027 session; not yet law",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T06:51:30.003Z"
+  },
+  {
     "d": "2026-12-02",
     "j": "HI",
     "w": "Hawaii County Council",
@@ -1373,6 +1571,112 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-04T13:19:26.682Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "IN",
+    "w": "DC Blox",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "tax"
+    ],
+    "t": "DC Blox withdraws $113 million Indianapolis tax abatement request after committee rejection",
+    "b": "The developer pulled its request for 10-year property and equipment tax breaks for an east-side campus, calling it moot, weeks after a council committee voted 11-2 against. It did not say whether the $1.8 billion project will be built.",
+    "s": [
+      [
+        "WFYI",
+        "https://www.wfyi.org/wfyi-news/2026-12-02/dc-blox-withdraws-tax-abatement-indianapolis-data-center"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Abatement for one project withdrawn after committee opposition",
+    "pl": [
+      [
+        "Indianapolis",
+        "city"
+      ],
+      [
+        "Marion County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T06:51:27.254Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "AR",
+    "w": "Sen. Jim Petty (R)",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "Arkansas Senate Bill 11 would make data centers pay their own power costs",
+    "b": "Sen. Jim Petty filed SB 11, barring utilities from passing data centers' electricity generation costs to other customers and requiring financial assurances before utilities build plants or lines for them. The session opens Jan. 11, 2027.",
+    "s": [
+      [
+        "Arkansas Times",
+        "https://arktimes.com/arkansas-blog/2026/12/02/bill-would-make-data-centers-responsible-for-electricity-needs"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed ratepayer protection; cost shifted to data centers; not yet law",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T06:51:28.184Z"
+  },
+  {
+    "d": "2026-12-02",
+    "j": "WY",
+    "w": "Campbell County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Campbell County picks Peabody's $13 million bid for ranch to host data centers",
+    "b": "Commissioners sold the 5,289-acre Spaeth Ranch near Gillette to Peabody Energy over a higher $15 million bid. Plans include data centers and a power plant. Zoning, state permits and more hearings are still needed. Nearby residents raised water, power and noise concerns.",
+    "s": [
+      [
+        "Cowboy State Daily",
+        "https://cowboystatedaily.com/2026/12/02/campbell-county-picks-13m-peabody-data-center-bid-over-higher-15m-offer/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Land sale for a data center and power plant site; zoning still pending.",
+    "pl": [
+      [
+        "Campbell County",
+        "county"
+      ],
+      [
+        "Gillette",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T06:51:29.099Z"
   },
   {
     "d": "2026-12-01",
@@ -2367,6 +2671,70 @@
     "added": "2026-12-04T13:19:26.578Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "US",
+    "w": "FERC",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "cost"
+    ],
+    "t": "FERC sends MISO deficiency letters on large-load study and reliability filings",
+    "b": "On Nov. 30 and Dec. 1 FERC issued deficiency letters on two MISO large-load filings, with detailed questions; MISO answers are due in January. FERC has not yet ruled on any of the six grid operators' large-load proposals, with comment deadlines running through Dec. 17.",
+    "s": [
+      [
+        "Foley & Lardner",
+        "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Pending grid rules on connecting large loads; FERC still seeking information.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T06:51:26.995Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "VA",
+    "w": "Stafford County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting"
+    ],
+    "t": "Stafford supervisors deny Potomac Creek data center on land holding 109 graves",
+    "b": "Five supervisors voted against the rezoning and related approvals for the 99-acre Potomac Creek campus, cut to 850,000 square feet. A radar survey found 109 graves. The board also moved to drop data centers from county incentives and end by-right siting in heavy industrial zones.",
+    "s": [
+      [
+        "Fredericksburg Free Press",
+        "https://www.fredericksburgfreepress.com/2026/12/02/stafford-supervisors-vote-to-deny-data-centers-on-land-that-also-contains-a-cemetery/"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final denial of one named project; follow-up rules would tighten siting county-wide.",
+    "pl": [
+      [
+        "Stafford County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T06:51:28.246Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -2716,6 +3084,35 @@
     ],
     "auto": true,
     "added": "2026-12-03T14:49:40.558Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "US",
+    "w": "PJM board",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "PJM asks FERC to reject advocates' bid to delay capacity auction over data center load",
+    "b": "PJM told FERC on Nov. 30 to deny the five-state consumer advocates' complaint, saying removing data center demand would mean buying too little capacity. Advocates replied Dec. 3 and asked for a ruling by Dec. 8; the auction opens Dec. 9. FERC had not ruled as of Dec. 4.",
+    "s": [
+      [
+        "WTAP",
+        "https://www.wtap.com/2026/12/04/consumer-groups-ask-ferc-delay-pjm-power-auction-over-data-center-demand-forecast/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "m",
+    "rl": "i",
+    "iw": "Complaint would pull data center load from PJM forecast; pending at FERC, no ruling.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-05T06:51:26.689Z"
   },
   {
     "d": "2026-11-29",
