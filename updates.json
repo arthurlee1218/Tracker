@@ -104,6 +104,35 @@
     "added": "2026-12-05T20:09:56.486Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "AZ",
+    "w": "Arizona Corporation Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "Arizona regulators set Dec. 17 vote on APS rate case, with data center class facing bigger increase",
+    "b": "The all-Republican commission votes Dec. 17 on APS base rates before two Democrats take seats in January. APS seeks about 45% more from its extra-large customer class, which includes data centers, versus about 14% for households.",
+    "s": [
+      [
+        "The Inference",
+        "https://theinference.org/article/arizona-votes-dec-17-on-aps-s-45-data-center-rate-hike-before-democrats-take-their-seats"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Rate design could shift costs onto data center customers; pending vote",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-06T06:36:44.279Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -236,6 +265,41 @@
     ],
     "auto": true,
     "added": "2026-12-03T14:49:41.433Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "NJ",
+    "w": "Middlesex Borough Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Middlesex Borough weighs ordinance banning data centers in every zoning district",
+    "b": "Middlesex Borough's council took up Ordinance 2186-26 on Dec. 2, which defines data centers broadly and would prohibit them in all zones. The council's next regular meeting is Dec. 15. The article does not say whether the ordinance was formally introduced.",
+    "s": [
+      [
+        "Magic 98.3",
+        "https://magic983.com/2026/12/03/middlesex-borough-to-consider-ban-on-data-centers-in-all-zoning-districts/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent borough-wide ban, not yet adopted",
+    "pl": [
+      [
+        "Middlesex Borough",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:43.728Z"
   },
   {
     "d": "2026-12-14",
@@ -407,6 +471,41 @@
     ],
     "auto": true,
     "added": "2026-11-24T22:11:35.771Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "NJ",
+    "w": "Lacey Township Committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Lacey Township committee advances townwide data center ban to Dec. 10 second reading",
+    "b": "Lacey's Township Committee gave first reading to an ordinance banning data centers across the township. A second reading and public hearing is set for Dec. 10. The mayor said he doubted a ban should cover the Holtec property.",
+    "s": [
+      [
+        "Lacey Patch",
+        "https://patch.com/new-jersey/lacey/data-center-ban-advances-lacey"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent townwide ban, scheduled for final reading",
+    "pl": [
+      [
+        "Lacey Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:43.520Z"
   },
   {
     "d": "2026-12-09",
@@ -655,6 +754,114 @@
     ],
     "auto": true,
     "added": "2026-12-05T20:09:58.036Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "OH",
+    "w": "Butler County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Butler County, Ohio, commissioners poised to extend data center ban six months",
+    "b": "Commissioners plan to vote Dec. 8 on extending the moratorium, first adopted in June, in six townships under county zoning: Hanover, Lemon, Madison, Milford, Oxford and Ross. All three are reported to support it.",
+    "s": [
+      [
+        "Journal-News",
+        "https://www.journal-news.com/local/butler-county-poised-to-extend-data-center-moratorium-another-6-months/article_668ef33e-4b55-5365-82d4-fe8cd38adb64.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Scheduled vote to extend an existing six-month pause",
+    "pl": [
+      [
+        "Butler County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:43.089Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "MI",
+    "w": "Augusta Township planners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Augusta Township, Michigan, weighs six-month data center pause as Google developer scouts site",
+    "b": "Panattoni, behind Google's Van Buren site, is exploring an industrially zoned Augusta Township parcel it says needs no rezoning. The planning commission is weighing a six-month pause; the supervisor opposes one. Board meets Dec. 8, planners Dec. 16.",
+    "s": [
+      [
+        "Planet Detroit",
+        "https://planetdetroit.org/2026/12/google-data-center-developer-augusta-township-project/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed township pause, not yet adopted",
+    "pl": [
+      [
+        "Augusta Township",
+        "township"
+      ],
+      [
+        "Washtenaw County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:43.296Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "NM",
+    "w": "Doña Ana County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "Doña Ana commissioners to vote Dec. 8 on Project Jupiter's El Paso Electric grid tie-in",
+    "b": "Oracle's revised community benefits offer adds about $600 million, including bill credits, tied to county approval of the El Paso Electric connection. Commissioners voted earlier to send breach notices; the vote is set for the Dec. 8 meeting.",
+    "s": [
+      [
+        "KRWG Public Media",
+        "https://www.krwg.org/krwg-news/2026-12-01/oracle-presents-new-project-jupiter-community-benefits-agreement"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Vote could approve one project's grid connection; pending",
+    "pl": [
+      [
+        "Doña Ana County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:44.573Z"
   },
   {
     "d": "2026-12-07",
@@ -932,6 +1139,79 @@
     ],
     "auto": true,
     "added": "2026-12-05T20:10:00.515Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "OH",
+    "w": "St. Clair Township trustees",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "St. Clair Township, Ohio, trustees expected to vote Dec. 7 to bar data centers",
+    "b": "Butler County's St. Clair Township controls its own zoning, and trustees are expected to approve a data center ban. The township is one of two whose land Trenton sought to annex for a proposed Amazon campus before withdrawing.",
+    "s": [
+      [
+        "Journal-News",
+        "https://www.journal-news.com/local/butler-county-poised-to-extend-data-center-moratorium-another-6-months/article_668ef33e-4b55-5365-82d4-fe8cd38adb64.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed township zoning ban, vote scheduled",
+    "pl": [
+      [
+        "St. Clair Township",
+        "township"
+      ],
+      [
+        "Butler County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:42.818Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "OK",
+    "w": "Osage Nation Congress",
+    "lv": "tribal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Osage Nation Congress members to introduce bill pausing data center development on tribal land",
+    "b": "Three Osage Nation Congress members, led by Angela Pratt, filed notice on Dec. 2 of a bill to be introduced Dec. 7 that would pause data center development on tribal land until impacts are studied. Length of the pause is not stated.",
+    "s": [
+      [
+        "KTUL",
+        "https://ktul.com/news/local/osage-nation-bill-proposal-would-pause-data-center-development-on-tribal-land-12-05-2026"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed tribal moratorium, only introduced; length unstated so m",
+    "pl": [
+      [
+        "Osage Nation",
+        "tribal"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:43.873Z"
   },
   {
     "d": "2026-12-05",
@@ -1658,6 +1938,139 @@
     ],
     "auto": true,
     "added": "2026-12-05T20:10:00.754Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "US",
+    "w": "Trump, Congress (BAAJA)",
+    "lv": "federal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "Permitting law limits NEPA court challenges, easing data center approvals on federal land",
+    "b": "Beyond its grid-cost rules, the new permitting law bars courts from halting projects over NEPA violations, only remanding them, and raises stream-fill limits. Critics say this speeds approvals for projects on public land, such as a proposed campus in Carbon County, Utah.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/environment/2026/12/04/what-mike-lees-federal-permitting/"
+      ]
+    ],
+    "im": 2,
+    "ef": "fast",
+    "fo": 3,
+    "rc": 6,
+    "du": "p",
+    "rl": "i",
+    "iw": "Faster permitting and narrower court review for energy and federal-land projects tied to data center demand",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-06T06:36:42.371Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "US",
+    "w": "UVA National Security Institute",
+    "lv": "federal",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting"
+    ],
+    "t": "UVA opinion monitor: 66% oppose a data center in their community",
+    "b": "The University of Virginia's Data Center Opinion Monitor, with over 7,300 responses since June, finds two-thirds opposed locally, more than for a nuclear plant. Cash payments to households were the only community-benefit offer with more supporters than opponents.",
+    "s": [
+      [
+        "The Cavalier Daily",
+        "https://www.cavalierdaily.com/article/2026/12/uvas-data-center-opinion-monitor-examines-widespread-opposition-to-data-center-development"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll shows majority opposition to nearby data centers, a limit-leaning signal",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-06T06:36:42.647Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "TN",
+    "w": "Nashville zoning appeals board",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Nashville zoning board rules DC Blox has no vested right to zoo-adjacent data center",
+    "b": "The Metro Board of Zoning Appeals sided with the Nashville Zoo, overturning the zoning administrator's finding that DC Blox could build under pre-July rules. The project must meet the new regulations, which don't allow it there. DC Blox hasn't decided whether to appeal.",
+    "s": [
+      [
+        "Nashville Banner",
+        "https://nashvillebanner.com/2026/12/03/nashville-data-center-zoo-ruling/"
+      ],
+      [
+        "WSMV",
+        "https://www.wsmv.com/2026/12/02/nashville-data-center-permit-pause-ends-group-calls-more-rules/"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final board ruling blocks one specific project under new rules",
+    "pl": [
+      [
+        "Nashville-Davidson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:44.009Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "AK",
+    "w": "Interior legislators",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Alaska legislators question Fairbanks borough request to pause data centers on public land",
+    "b": "At a hearing, Interior legislators pressed Fairbanks North Star Borough leaders on an Assembly request for a statewide pause on commercial data centers on state and municipal land, one of 25 2027 priorities. A legislator questioned one municipality seeking power over others.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaskanews.com/c/alaska-news/legislators-question-fairbanks-borough-asks-on-homeschool-testing-and-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Request for a land pause drew skeptical questions from legislators, not action",
+    "pl": [
+      [
+        "Fairbanks North Star Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T06:36:44.983Z"
   },
   {
     "d": "2026-12-02",
