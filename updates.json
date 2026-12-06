@@ -2073,6 +2073,42 @@
     "added": "2026-12-06T06:36:44.983Z"
   },
   {
+    "d": "2026-12-03",
+    "j": "TX",
+    "w": "Austin City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting",
+      "water"
+    ],
+    "t": "Austin adopts first licensing rules for large data centers, with noise and water limits",
+    "b": "Council approved phase one rules for data centers with 100,000+ sq ft of data halls: city license after public hearing, noise caps of 55 dBA day and 45 overnight, light and water limits. A second phase on location is expected in spring.",
+    "s": [
+      [
+        "KUT",
+        "https://www.kut.org/austin/2026-12-04/austin-approves-regulations-for-large-scale-data-centers-sets-no-negative-impact-standard"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding licensing, noise, light and water conditions on large data centers in one city.",
+    "pl": [
+      [
+        "Austin",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T20:07:33.760Z"
+  },
+  {
     "d": "2026-12-02",
     "j": "HI",
     "w": "Hawaii County Council",
@@ -3721,6 +3757,106 @@
     "added": "2026-12-05T20:10:01.478Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "IN",
+    "w": "Indiana Finance Authority",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "water",
+      "disclosure"
+    ],
+    "t": "Indiana report finds $825 million in data center tax breaks, flags water use",
+    "b": "A state report required by law counts $825 million in sales tax exemptions since 2019, nearly three-fourths to Amazon, and warns evaporative cooling could use far more water than planned. It recommends cooling-technology reporting; a Democrat plans rewrite legislation.",
+    "s": [
+      [
+        "Indiana Public Media",
+        "https://www.ipm.org/news/2026-12-02/indiana-report-details-825-million-in-data-center-tax-breaks-raises-questions-about-water-use"
+      ]
+    ],
+    "im": -1,
+    "ef": "info",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Disclosure report with reporting recommendations; no binding rule yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-06T20:07:32.735Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "AR",
+    "w": "Clarksville voters",
+    "lv": "local",
+    "k": "action",
+    "st": "ballot",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Clarksville voters approve two bond measures financing Serverfarm data center, about 65% to 35%",
+    "b": "Voters passed up to $50 billion and $5 billion in industrial development bonds for one Serverfarm project. The votes covered financing and leasing, not whether it can be built. They were Arkansas's first data center ballot measures, forced by a petition.",
+    "s": [
+      [
+        "Ballotpedia News",
+        "https://news.ballotpedia.org/2026/12/03/clarksville-arkansas-voters-approve-two-data-center-financing-referendums/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Voters approved bond financing and leases for one specific data center project.",
+    "pl": [
+      [
+        "Clarksville",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T20:07:33.430Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "TX",
+    "w": "Denton City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Denton confirms 90-day data center pause, renewable in March",
+    "b": "Reporting adds that the council can renew the 90-day pause for another 90 days in March, and that it does not affect two previously approved large projects.",
+    "s": [
+      [
+        "CBS Texas",
+        "https://www.cbsnews.com/texas/news/denton-data-center-moratorium-12-2-2026/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Temporary pause on new applications, with exemptions for approved projects.",
+    "pl": [
+      [
+        "Denton",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-06T20:07:34.436Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -4131,6 +4267,35 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-05T20:09:57.343Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "WY",
+    "w": "Joint Revenue Committee",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Wyoming committee advances bill taxing data centers as industrial property",
+    "b": "The Joint Revenue Committee voted 13-1 to send the full Legislature a bill reclassifying data centers of an acre or more from commercial to industrial property, raising their rate from 9.5% to 11.5% from tax year 2028. It rejected a broader industrial rate cut.",
+    "s": [
+      [
+        "Cap City News",
+        "https://capcity.news/legislature-community/2026/11/30/wyoming-joint-revenue-committee-supports-higher-tax-rate-for-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Higher property tax rate on data centers, still only a committee proposal",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-06T20:07:34.922Z"
   },
   {
     "d": "2026-11-29",
