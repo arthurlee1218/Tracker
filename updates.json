@@ -1249,6 +1249,184 @@
     "added": "2026-12-07T07:06:11.165Z"
   },
   {
+    "d": "2026-12-07",
+    "j": "OH",
+    "w": "St. Clair Township trustees",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "St. Clair Township trustees ban data centers 3-0, ending Amazon's $5 billion plan",
+    "b": "Trustees voted unanimously at a special meeting to amend zoning to prohibit data centers. The move blocks Amazon's proposed 18-building campus spanning St. Clair and Madison townships; Amazon said the site was not the right fit.",
+    "s": [
+      [
+        "WCPO",
+        "https://www.wcpo.com/news/local-news/butler-county/st-clair-township/st-clair-township-trustees-vote-to-ban-data-centers"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Zoning amendment bans data centers outright in the township",
+    "pl": [
+      [
+        "St. Clair Township",
+        "township"
+      ],
+      [
+        "Butler County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T01:39:34.236Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "IN",
+    "w": "Elkhart County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Elkhart County adopts data center rules with 250-foot setbacks, noise and water caps",
+    "b": "Commissioners unanimously approved the plan commission's ordinance for unincorporated areas: 250-foot setbacks from homes and schools, daytime noise limits and a cap of 250 gallons of water per day per megawatt. Some residents wanted a moratorium instead.",
+    "s": [
+      [
+        "WNDU",
+        "https://www.wndu.com/2026/12/07/what-know-about-approved-data-center-regulations-elkhart-county/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding setback, noise and water limits for future projects county-wide",
+    "pl": [
+      [
+        "Elkhart County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T01:39:35.009Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "WI",
+    "w": "Wisconsin Democratic leaders",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax",
+      "disclosure"
+    ],
+    "t": "Wisconsin's incoming Democratic leaders weigh data center NDA ban and tax break repeal",
+    "b": "Governor-elect Crowley backs banning data center NDAs and now full repeal of the sales tax exemption, worth over $2 billion. Incoming Senate and Assembly leaders are noncommittal or open to review, with talks expected when the Legislature convenes in January.",
+    "s": [
+      [
+        "Wisconsin Watch",
+        "https://wisconsinwatch.org/2026/12/wisconsin-data-center-regulations-new-democratic-leadership-nondisclosure-agreements-tax-break/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Planned repeal of tax break and NDA ban would add costs and disclosure",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-08T01:39:36.724Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "IA",
+    "w": "Winnebago Tribe council members",
+    "lv": "tribal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "water",
+      "siting"
+    ],
+    "t": "Winnebago tribal leaders say Sioux City data center rules are too weak on water",
+    "b": "As Sioux City's council took up zoning that would allow stand-alone data centers, Winnebago Tribe of Nebraska council members argued the rules do too little to protect shared aquifers. The tribe has also opposed a possible data center near Salix.",
+    "s": [
+      [
+        "Radio Iowa",
+        "https://www.radioiowa.com/2026/12/07/data-center-zoning-debate-goes-before-sioux-city-leaders/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tribal opposition seeks tighter water limits; talk only, no binding action",
+    "pl": [
+      [
+        "Winnebago Tribe of Nebraska",
+        "tribal"
+      ],
+      [
+        "Sioux City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T01:39:39.234Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "AR",
+    "w": "Federal judge Rudofsky",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Federal judge refuses to block Pulaski County data center rules for AVAIO",
+    "b": "Judge Lee Rudofsky denied the developer's request for a preliminary injunction, saying money damages could cover its compliance costs. The case is fast-tracked toward a mid-2027 trial, and AVAIO may seek relief again if the county interferes with its project.",
+    "s": [
+      [
+        "Arkansas Times",
+        "https://arktimes.com/arkansas-blog/2026/12/07/judge-rudofsky-says-no-to-injunction-request-from-avaio"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "County rules stay enforceable while lawsuit proceeds; trial not before mid-2027",
+    "pl": [
+      [
+        "Pulaski County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T01:39:39.886Z"
+  },
+  {
     "d": "2026-12-06",
     "j": "US",
     "w": "Trump administration",
@@ -2725,6 +2903,36 @@
     "added": "2026-12-05T20:10:00.012Z"
   },
   {
+    "d": "2026-12-02",
+    "j": "VA",
+    "w": "Sen. Michael Jones",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Virginia senator files one-year moratorium on data centers of 20 MW or more",
+    "b": "Sen. Michael Jones filed SB850 for the 2027 session. It would bar large data centers from July 2027 to July 2028, require local hearings on projects and set prevailing wages for construction workers.",
+    "s": [
+      [
+        "Virginia Dogwood",
+        "https://vadogwood.com/local/local-news/virginia-data-center-moratorium-bill/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Introduced statewide one-year pause on large data centers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-08T01:39:40.363Z"
+  },
+  {
     "d": "2026-12-01",
     "j": "TX",
     "w": "Denton City Council",
@@ -3987,6 +4195,45 @@
     "added": "2026-12-06T20:07:34.436Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "PA",
+    "w": "Union County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Union County commissioners conditionally approve substation for PNK data center near Allenwood, 2-1",
+    "b": "After halting work in October over deed covenants, commissioners voted 2-1 to approve PNK's land use plan for a substation serving a retrofitted 478,000 sq ft warehouse data center, requiring screening and sharing its PPL contract. Gregg Township still must approve a land development plan.",
+    "s": [
+      [
+        "Williamsport Sun-Gazette",
+        "https://www.sungazette.com/news/top-news/2026/12/union-county-commissioners-take-next-step-toward-data-center-near-allenwood/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves substation for one named data center, with conditions.",
+    "pl": [
+      [
+        "Union County",
+        "county"
+      ],
+      [
+        "Gregg Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T01:39:39.547Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -4787,6 +5034,42 @@
     "pl": [],
     "auto": true,
     "added": "2026-11-28T07:01:06.192Z"
+  },
+  {
+    "d": "2026-11-25",
+    "j": "MO",
+    "w": "Shrewsbury Board of Aldermen",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Shrewsbury, Missouri, gives initial approval to two-year data center moratorium",
+    "b": "The St. Louis County suburb's board approved a two-year pause on data center applications on first action in late November. A final vote is expected in December. Officials want time to finish a comprehensive plan and write zoning rules the code now lacks.",
+    "s": [
+      [
+        "Webster-Kirkwood Times",
+        "https://www.timesnewspapers.com/webster-kirkwoodtimes/city-enacts-2-year-data-center-moratorium/article_e000762d-3f50-4abc-80b3-9f47883d34c5.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Two-year city pause on applications, initial approval only, final vote pending",
+    "pl": [
+      [
+        "Shrewsbury",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T01:39:38.384Z",
+    "linkCheck": "blocked-by-site"
   },
   {
     "d": "2026-11-24",
@@ -13118,6 +13401,45 @@
     ],
     "auto": true,
     "added": "2026-11-27T07:32:19.886Z"
+  },
+  {
+    "d": "2026-11-16",
+    "j": "CO",
+    "w": "Weld County opponents, Broe affiliates",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "Weld County opponents drop petitions and landowner lawsuit against Global AI data center",
+    "b": "Citizen group POWER dropped two petition drives and Broe-linked landowners' suit against the county's Global AI approval was dropped. Entities tied to GlobalAI then bought 431 acres nearby for $62 million, leaving the September approval standing.",
+    "s": [
+      [
+        "BizWest",
+        "https://bizwest.com/2026/12/01/globalai-buys-windsor-land-for-62m-as-broe-ends-data-center-opposition/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Challenges withdrawn, so approval of one project stands",
+    "pl": [
+      [
+        "Weld County",
+        "county"
+      ],
+      [
+        "Windsor",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T01:39:41.345Z",
+    "linkCheck": "blocked-by-site"
   },
   {
     "d": "2026-11-15",
