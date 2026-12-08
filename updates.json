@@ -133,6 +133,41 @@
     "added": "2026-12-06T06:36:44.279Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "CA",
+    "w": "Fresno City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Fresno council to hear proposed 10-year citywide data center ban Dec. 17",
+    "b": "After the planning commission took up the text amendment on Dec. 2, Fresno's council hearing is set for Dec. 17. The ban would mark data centers not permitted in all five employment districts and annexed land, then become permanent unless changed.",
+    "s": [
+      [
+        "The Business Journal",
+        "https://thebusinessjournal.com/fresno-data-center-ban-planning-commission/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "Proposed 10-year citywide ban, scheduled for council hearing",
+    "pl": [
+      [
+        "Fresno",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:31.311Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -302,6 +337,41 @@
     "added": "2026-12-06T06:36:43.728Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "IL",
+    "w": "Champaign City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Champaign council to vote Dec. 15 on moratorium for data centers of 10 MW or more",
+    "b": "After approving a small IAG Investments project 7-2 on Dec. 1 (solar, two small data centers, warehouses, battery storage), Champaign's council said it will vote Dec. 15 on a pause covering data centers of 10 megawatts or larger.",
+    "s": [
+      [
+        "Illinois Public Media",
+        "https://ipmnewsroom.org/champaign-city-council-approves-small-data-center-project-ahead-of-moratorium-vote/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Scheduled city vote on a pause for larger data centers",
+    "pl": [
+      [
+        "Champaign",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:23.754Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -373,6 +443,41 @@
     ],
     "auto": true,
     "added": "2026-11-20T19:51:55.422Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "IL",
+    "w": "Jacksonville City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Jacksonville, Illinois, council takes up 12-month data center moratorium, first reading",
+    "b": "The special studies committee voted unanimously to recommend a 12-month data center moratorium. The full council takes it up Monday as a first reading, with final reading expected in January.",
+    "s": [
+      [
+        "WLDS",
+        "https://wlds.com/jacksonville-aldermen-will-vote-on-data-center-moratorium-monday-night/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed 12-month city pause advancing through readings",
+    "pl": [
+      [
+        "Jacksonville",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:24.494Z"
   },
   {
     "d": "2026-12-10",
@@ -862,6 +967,79 @@
     ],
     "auto": true,
     "added": "2026-12-06T06:36:44.573Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "KY",
+    "w": "Louisville Metro Council committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Louisville committee advances permanent data center zoning class, 7-1",
+    "b": "The Planning and Zoning committee voted 7-1 to create a separate DC zoning classification, so data centers could only be built on land so designated. After 3,600 comments, generator, water and distance rules were tightened. The full council is next; the pause stays until then.",
+    "s": [
+      [
+        "WDRB",
+        "https://www.wdrbwave.com/2026/12/08/louisville-committee-advances-proposal-requiring-data-centers-have-their-own-zoning-designation/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Committee-stage permanent siting rules, not yet adopted",
+    "pl": [
+      [
+        "Louisville",
+        "city"
+      ],
+      [
+        "Jefferson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:29.952Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "FL",
+    "w": "Broward County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Broward commissioners unanimously approve temporary data center moratorium in unincorporated areas",
+    "b": "Broward County's commission voted 9-0 for a temporary moratorium on building data centers in unincorporated areas, mostly in the western Everglades. Cities within the county are not covered. Length and size threshold were not stated in the cited report.",
+    "s": [
+      [
+        "WLRN",
+        "https://www.wlrn.org/government-politics/2026-12-08/broward-county-ai-data-center-moratorium-florida"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted county pause, no stated length",
+    "pl": [
+      [
+        "Broward County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:30.123Z"
   },
   {
     "d": "2026-12-07",
@@ -1425,6 +1603,347 @@
     ],
     "auto": true,
     "added": "2026-12-08T01:39:39.886Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "SD",
+    "w": "Rapid City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "moratorium"
+    ],
+    "t": "Rapid City council rejects data center moratorium 7-3, advances interim limits 10-0",
+    "b": "The council voted down a six-month pause on data center permits, then approved first reading of interim rules: under 50 MW, 10,000 gallons of water a day, no evaporative cooling, 3,000 feet from homes. Second reading is Dec. 21.",
+    "s": [
+      [
+        "KOTA TV",
+        "https://www.kotatv.com/2026/12/08/rapid-city-council-rejects-data-center-moratorium-advances-reading-interim-rules/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding size, water and setback limits advanced, not yet adopted",
+    "pl": [
+      [
+        "Rapid City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:24.712Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "IA",
+    "w": "Sioux City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Sioux City council advances data center and crypto mining ordinance 5-0 despite moratorium calls",
+    "b": "The council advanced rules setting where data centers and crypto mining can locate, with standards for noise, lighting, water and on-site power. Winnebago and Omaha tribal speakers asked for a one-year moratorium; the mayor said changes remain possible.",
+    "s": [
+      [
+        "KTIV",
+        "https://www.ktiv.com/2026/12/08/sioux-city-advances-data-center-ordinance-residents-call-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting and water standards advanced, not yet adopted",
+    "pl": [
+      [
+        "Sioux City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:25.264Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "MA",
+    "w": "Orange Special Town Meeting",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Orange voters bar large data centers in every zoning district",
+    "b": "Voters approved a bylaw defining data centers and prohibiting any above 350 square feet, 89 to 12. Small ones need a special permit in the industrial zone. The change takes effect after state Attorney General approval. No proposal has reached the town.",
+    "s": [
+      [
+        "Greenfield Recorder",
+        "https://recorder.com/2026/12/08/orange-voters-limit-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 2,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent zoning ban on large data centers, awaiting AG approval",
+    "pl": [
+      [
+        "Orange",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:25.816Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "NC",
+    "w": "Fayetteville City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Fayetteville council adopts 180-day data center moratorium, 7-3",
+    "b": "After a hearing where 14 people spoke in favor and none against, Fayetteville's council voted 7-3 to stop accepting, reviewing or approving new or expanded data center applications for up to 180 days while standards are written.",
+    "s": [
+      [
+        "BizFayetteville",
+        "https://bizfayetteville.com/government/2026/12/8/fayetteville-city-council-votes-yes-to-data-center-moratorium/6153"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Adopted 180-day city pause on data center approvals",
+    "pl": [
+      [
+        "Fayetteville",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:28.811Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "SC",
+    "w": "Colleton County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Colleton County approves tax agreement for Lighthouse DC data center campus",
+    "b": "Colleton County Council unanimously approved a fee-in-lieu-of-tax deal for Lighthouse DC's campus on about 315 acres. The first 20 MW phase is estimated at over $600 million, with projected school district revenue above $288 million.",
+    "s": [
+      [
+        "WTOC",
+        "https://www.wtoc.com/2026/12/08/colleton-county-approves-tax-agreement-600-million-data-center-project/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final approval of tax deal for one named project",
+    "pl": [
+      [
+        "Colleton County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:29.462Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "SC",
+    "w": "Pickens County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Pickens County passes second reading of six-month data center moratorium",
+    "b": "Pickens County Council passed second reading of Ordinance 694, a six-month pause on new data center development narrowed from one year. A third and final reading is expected in January, and council could extend the pause.",
+    "s": [
+      [
+        "FOX Carolina",
+        "https://www.foxcarolina.com/2026/12/08/pickens-county-council-rejects-speedway-deal-approves-hotel-ordinance/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Pause advanced but not yet final",
+    "pl": [
+      [
+        "Pickens County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:30.399Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "CO",
+    "w": "Johnstown Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Johnstown council fails to extend data center moratorium on first reading",
+    "b": "A motion to approve a 12-month extension of the town's data center pause failed for lack of a fourth vote. Members disagreed over who should request more time. Staff say the advisory committee can still ask for an extension before the current pause expires.",
+    "s": [
+      [
+        "NoCo Herald",
+        "https://nocoherald.com/2026/12/08/johnstown-data-center-moratorium-extension-fails"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Failed extension of a temporary pause; direction stays pause but nothing adopted",
+    "pl": [
+      [
+        "Johnstown",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:30.915Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "CO",
+    "w": "Aurora City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Aurora unanimously adopts data center size definitions, setbacks and noise rules",
+    "b": "Council set large (over 30 MW) and small data center classes. Large sites need 750-foot setbacks from residential zones, screen walls for generators and chillers, and a third-party noise study. Sites within a half mile of homes need a public hearing.",
+    "s": [
+      [
+        "Denver Gazette",
+        "https://www.denvergazette.com/2026/12/08/aurora-council-passes-data-center-setbacks-noise-requirements/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding setback, noise and hearing conditions on large data centers in Aurora",
+    "pl": [
+      [
+        "Aurora",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:31.041Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "OR",
+    "w": "Salem City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Salem council delays vote on extending data center moratorium to Jan. 11",
+    "b": "Salem's council voted unanimously to postpone its decision on extending the citywide data center moratorium, after the city received hundreds of pages of public testimony. The vote moved to Jan. 11, 2027; the current pause runs through mid-January.",
+    "s": [
+      [
+        "Salem Reporter",
+        "https://www.salemreporter.com/2026/12/07/city-meeting-salem-council-postpones-vote-to-extend-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Extension of a city pause is proposed but postponed",
+    "pl": [
+      [
+        "Salem",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:31.119Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "AK",
+    "w": "Gov. Kreiss-Tomkins",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Kreiss-Tomkins sworn in as Alaska governor after pledging data center moratorium",
+    "b": "Jonathan Kreiss-Tomkins took office in Sitka. He has pledged a moratorium on data center development until legislators create a regulatory framework. Coverage of the inauguration reported no executive order on data centers.",
+    "s": [
+      [
+        "Alaska Public Media",
+        "https://alaskapublic.org/news/politics/2026-12-07/gov-jonathan-kreiss-tomkins-takes-office-promising-today-we-are-changing-course"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Governor's pledged moratorium awaits legislative framework; no order signed yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-08T23:24:31.204Z"
   },
   {
     "d": "2026-12-06",
@@ -2415,6 +2934,71 @@
     ],
     "auto": true,
     "added": "2026-12-07T07:06:11.746Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "US",
+    "w": "U.S. Senate",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "Senate passes by consent a follow-up fix to the new permitting law, revising its data center grid rules",
+    "b": "Days after the permitting law was signed, the Senate approved a fix restoring some tribal and historic reviews and revising which facilities count as data centers under the grid-cost provisions. The House must act; its last planned voting day is Dec. 17.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaskanews.com/c/alaska-news/senate-passes-a-fix-to-restore-tribal-site-reviews-for-some-grant-funded-projects"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Amends law making data centers pay grid costs; awaits House",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-08T23:24:23.451Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "VA",
+    "w": "Google affiliate Helio Capital",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "Google developer tells judge Botetourt site work can continue despite stop order",
+    "b": "In a Dec. 3 letter, Helio Capital's lawyer argued site work is not done under the voided performance agreement and that data centers are allowed by right. The county has not appealed or scheduled the public hearing the judge ordered.",
+    "s": [
+      [
+        "Cardinal News",
+        "https://cardinalnews.org/2026/12/07/google-tells-judge-it-should-continue-work-at-botetourt-data-center-site-despite-his-ruling-against-it/"
+      ]
+    ],
+    "im": 0,
+    "ef": "fast",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Developer contests a court-ordered halt on one project",
+    "pl": [
+      [
+        "Botetourt County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:30.827Z"
   },
   {
     "d": "2026-12-02",
@@ -4234,6 +4818,77 @@
     "added": "2026-12-08T01:39:39.547Z"
   },
   {
+    "d": "2026-12-01",
+    "j": "TX",
+    "w": "Deer Park City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Deer Park limits data centers to industrial zones and bars local water for cooling",
+    "b": "Council amended its zoning rules so data centers need a council-approved specific use permit in M-1 industrial districts, may not use drinking, surface or groundwater for cooling, and must fund a dedicated substation.",
+    "s": [
+      [
+        "KPRC Click2Houston",
+        "https://www.click2houston.com/news/local/2026/12/01/deer-park-could-vote-on-where-data-centers-can-go-and-what-water-they-can-use/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, water and substation conditions in one city",
+    "pl": [
+      [
+        "Deer Park",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:25.934Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "WV",
+    "w": "Wheeling City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Wheeling council enacts data center rules covering noise, power, air and water",
+    "b": "Wheeling's council approved an ordinance requiring a special-use permit with a public hearing for data centers, closed-loop water systems, and compliance with noise, air and wastewater rules. It applies to the planned Centre Foundry site in Warwood.",
+    "s": [
+      [
+        "WV MetroNews",
+        "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding city siting, noise and water conditions",
+    "pl": [
+      [
+        "Wheeling",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:30.194Z"
+  },
+  {
     "d": "2026-11-30",
     "j": "OK",
     "w": "Nowata County commissioners",
@@ -4710,6 +5365,36 @@
     "added": "2026-12-07T07:06:10.420Z"
   },
   {
+    "d": "2026-11-30",
+    "j": "NC",
+    "w": "U.S. Army",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Army seeks private builders for data centers or power on 385 acres at Fort Bragg",
+    "b": "The Army's request for proposals, open into January, covers three Fort Bragg parcels for power plants or data centers with net-neutral water use. As a federal installation, local rules may not apply, so one could proceed despite Cumberland County's pause.",
+    "s": [
+      [
+        "WRAL",
+        "https://www.wral.com/news/local/fort-bragg-army-data-center-construction-plan-fayetteville-cumberland-ban-moratorium-december-2026/"
+      ]
+    ],
+    "im": 1,
+    "ef": "fast",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Federal land solicitation outside local pauses",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-08T23:24:30.350Z"
+  },
+  {
     "d": "2026-11-29",
     "j": "US",
     "w": "Governors-elect in nine states",
@@ -5070,6 +5755,40 @@
     "auto": true,
     "added": "2026-12-08T01:39:38.384Z",
     "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-11-25",
+    "j": "HI",
+    "w": "Maui County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Maui council sends two-year data center permit moratorium bill to planning commissions",
+    "b": "Maui County Council voted 9-0 to refer a draft bill barring county approvals for data centers for two years, lengthened from one, to three planning commissions. The vote itself imposes no moratorium; the bill returns to council after their review.",
+    "s": [
+      [
+        "Maui Now",
+        "https://mauinow.com/2026/11/30/maui-county-council-refers-two-year-data-center-moratorium-bill-to-planning-commissions/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed two-year county permit bar, only referred for review",
+    "pl": [
+      [
+        "Maui County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-08T23:24:31.243Z"
   },
   {
     "d": "2026-11-24",
