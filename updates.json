@@ -441,6 +441,40 @@
     "added": "2026-12-09T10:27:16.335Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "KY",
+    "w": "Barren County Fiscal Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Barren County fiscal court to decide Dec. 15 on closing road under Cave Point data center site",
+    "b": "Residents opposed closing Hughes Road, which the Cave Point Commerce data center would be built over, at a Dec. 1 hearing. The developer's attorney says the project proceeds either way. Opponents want the court to wait for two pending lawsuits.",
+    "s": [
+      [
+        "WBKO",
+        "https://www.wbko.com/2026/12/02/barren-county-residents-speak-out-hughes-road-closure-proposed-data-center/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Scheduled vote on road closure that clears land for one specific data center.",
+    "pl": [
+      [
+        "Barren County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:09.429Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -547,6 +581,41 @@
     ],
     "auto": true,
     "added": "2026-12-08T23:24:24.494Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "MO",
+    "w": "St. Louis Board of Aldermen",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "cost"
+    ],
+    "t": "St. Louis aldermen to vote on revised 3% data center license fee for April ballot",
+    "b": "Board President Megan Green rewrote her data center fee as a 3% tax on gross receipts after legal concerns about an energy-based charge. Most would fund resident solar and batteries. If aldermen pass it Friday, voters would decide in April 2027.",
+    "s": [
+      [
+        "St. Louis Public Radio",
+        "https://www.stlpr.org/government-politics-issues/2026-12-07/st-louis-voters-data-center-fee-solar-panels"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed gross-receipts tax on data centers; needs aldermen and voter approval",
+    "pl": [
+      [
+        "St. Louis",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:07.007Z"
   },
   {
     "d": "2026-12-10",
@@ -789,6 +858,37 @@
     ],
     "auto": true,
     "added": "2026-11-25T07:47:20.712Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "US",
+    "w": "Sen. Hawley",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "cost",
+      "disclosure"
+    ],
+    "t": "Hawley introduces bill for one-year federal pause on new AI data centers",
+    "b": "Missouri Republican Josh Hawley filed the Moratorium on AI Data Centers Act, the first GOP-sponsored moratorium bill. Projects could proceed only if they cover their utility costs, disclose incentives, allow community input, avoid NDAs and pay 150% for eminent domain land.",
+    "s": [
+      [
+        "TechCrunch",
+        "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 6,
+    "du": "m",
+    "rl": "d",
+    "iw": "Introduced bill, one-year nationwide freeze unless conditions met",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-10T02:45:05.329Z"
   },
   {
     "d": "2026-12-08",
@@ -1422,6 +1522,287 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-09T10:27:17.458Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "IN",
+    "w": "St. Joseph County Council committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "St. Joseph County committee tables data center definition tied to proposed hyperscale ban",
+    "b": "A council committee tabled the text amendment defining data centers on Dec. 8. The council president said the ordinance is not ready, so the proposed ban on new hyperscale centers over 1 million square feet stays stalled with no timeline.",
+    "s": [
+      [
+        "WNDU",
+        "https://www.wndu.com/2026/12/09/st-joseph-county-committee-tables-data-center-definition-amendment/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed hyperscale ban delayed, still only a proposal",
+    "pl": [
+      [
+        "St. Joseph County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:06.459Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "ME",
+    "w": "Hollis voters",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Hollis, Maine voters approve six-month moratorium on data centers over 2,500 square feet, 98-1",
+    "b": "Hollis voters at a special town meeting passed a six-month pause on data centers larger than 2,500 square feet. No project has been proposed. A committee is to draft permanent zoning rules, which would need a later public vote.",
+    "s": [
+      [
+        "Bangor Daily News",
+        "https://www.bangordailynews.com/2026/12/09/york/york-government/hollis-maine-data-center-ban/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Adopted six-month town pause on data centers, in force",
+    "pl": [
+      [
+        "Hollis",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:08.089Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "FL",
+    "w": "Okaloosa County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Okaloosa commissioners unanimously adopt 12-month pause on data centers of 10 MW or more",
+    "b": "Okaloosa County stopped accepting and processing applications for large data centers for a year, following the November vote to draft the stay. Small in-house server rooms, defense and aerospace facilities and high-tech campuses are exempt.",
+    "s": [
+      [
+        "WUWF",
+        "https://www.wuwf.org/local-news/2026-12-09/okaloosa-commissioners-approve-12-month-moratorium-on-large-data-centers"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County-wide one-year application freeze on 10 MW+ data centers, adopted.",
+    "pl": [
+      [
+        "Okaloosa County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:08.566Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "WY",
+    "w": "Natrona County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Natrona County planners back rezoning for 1.25 GW off-grid data center near Casper",
+    "b": "The planning commission voted 3-1 to support a planned unit development rezoning of 1,275 acres of Falls Ranch for Western Power Development's gas-powered campus. The county commissioners hold a hearing on Jan. 5; further permits are still needed.",
+    "s": [
+      [
+        "News USA Today (citing Oil City News)",
+        "https://news-usa.today/natrona-county-commission-backs-1-25-gw-off-grid-data-center-rezoning-near-casper/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory recommendation to approve one project's rezoning; final vote pending",
+    "pl": [
+      [
+        "Natrona County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:09.806Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "AZ",
+    "w": "Pima County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Pima County supervisors seek public legal opinion on banning data centers, continue zoning vote to Dec. 15",
+    "b": "Supervisors voted 5-0 to ask the county attorney whether state law lets the county ban data centers, and 5-0 to continue the hearing on new zoning rules. Proposed amendments include an evaporative cooling ban; the moratorium ends in January.",
+    "s": [
+      [
+        "AZ Luminaria",
+        "https://azluminaria.org/2026/12/09/pima-county-board-of-supervisors-explores-path-to-banning-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding zoning limits and ban inquiry; not yet adopted",
+    "pl": [
+      [
+        "Pima County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:09.990Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "WY",
+    "w": "Cheyenne Public Services Committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Cheyenne committee advances data center rules with advisory group and restored noise limits",
+    "b": "On a split vote with the tie broken by Councilor Emmons, a committee added a technical advisory committee and baseline noise limits of 70 dB day and 65 dB night to the ordinance. The full council takes it up Dec. 14.",
+    "s": [
+      [
+        "Cap City News",
+        "https://capcity.news/community/city/2026/12/08/advancing-cheyenne-ordinance-recommends-creating-city-data-center-tech-advisory-group/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding noise and review rules, committee stage only",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:10.148Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "NM",
+    "w": "Doña Ana County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "disclosure",
+      "siting"
+    ],
+    "t": "Doña Ana postpones changes to Project Jupiter oversight panel; two members resign",
+    "b": "Commissioners put off amending the resolution that governs the Project Jupiter monitoring committee after critics said changes would cap its budget and limit site visits. Chair Lynn Moorer and another member resigned afterward, saying the panel cannot function.",
+    "s": [
+      [
+        "Albuquerque Journal",
+        "https://www.abqjournal.com/news/project-jupiter-monitoring-committee-county-at-odds/3178063"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Oversight dispute over one project; no direct siting effect",
+    "pl": [
+      [
+        "Doña Ana County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:10.287Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "CA",
+    "w": "San Jose City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "cost",
+      "permitting"
+    ],
+    "t": "San Jose adopts strict data center rules 10-1, rejects 45-day moratorium",
+    "b": "Council approved standards for data centers of 10 MW or more: recycled water only, no sewer hookup, 55 dB noise cap, diesel backup limits, renewable power and new fees. A proposed 45-day moratorium was rejected, with Councilmember Campos the lone no vote.",
+    "s": [
+      [
+        "San Jose Inside",
+        "https://www.sanjoseinside.com/news/san-jose-oks-strict-rules-on-new-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, water, noise and fee rules for large data centers in one city",
+    "pl": [
+      [
+        "San Jose",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:10.413Z"
   },
   {
     "d": "2026-12-07",
@@ -2628,6 +3009,174 @@
     "added": "2026-12-09T10:27:17.638Z"
   },
   {
+    "d": "2026-12-07",
+    "j": "MN",
+    "w": "Duluth City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Duluth council orders data center code changes and weighs a moratorium",
+    "b": "The council unanimously passed a resolution giving administration six months to define data centers, limit where they can be zoned and consider added permitting. Two councilors plan to propose a moratorium, with no timeline yet.",
+    "s": [
+      [
+        "Northern News Now",
+        "https://www.northernnewsnow.com/2026/12/08/duluth-city-council-passes-resolution-data-center-guardrails-discusses-moratorium-amid-public-pushback/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Directs drafting of zoning limits; a moratorium is only floated",
+    "pl": [
+      [
+        "Duluth",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:05.926Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "IA",
+    "w": "Marshalltown City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Marshalltown extends data center moratorium to May 2027 and sends ban language to planners",
+    "b": "Council voted 4-3 to add 120 days to its pause, running to May 22, 2027 unless rules or a ban take effect sooner. A separate 4-3 vote sent ban text to planning and zoning; the regulations ordinance was shelved.",
+    "s": [
+      [
+        "Times Republican",
+        "https://www.timesrepublican.com/news/todays-news/2026/12/council-refers-data-center-ban-to-pz-proceeds-with-new-120-day-moratorium-into-may-2027/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted extension of a city pause; ban still only proposed",
+    "pl": [
+      [
+        "Marshalltown",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:07.553Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "ND",
+    "w": "Wahpeton City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Wahpeton council votes 6-1 to negotiate sale of city land for 10 MW data center",
+    "b": "Council backed talks with Outlaw Ventures over about 16 acres of industrial land at $350,000. The non-binding letter of intent gives 180 days of study; any sale needs a special ordinance. Noise and water questions remain open.",
+    "s": [
+      [
+        "Valley News Live",
+        "https://www.valleynewslive.com/2026/12/08/wahpeton-city-council-votes-6-1-begin-negotiations-data-center-land-sale/"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Non-binding step toward selling city land to one project",
+    "pl": [
+      [
+        "Wahpeton",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:07.654Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "AL",
+    "w": "Walker County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Walker County, Alabama, unanimously approves tax abatements for $6 billion Project Flicker data center campus",
+    "b": "Commissioners approved the project and tax abatement agreements for a planned six-building campus on about 200 acres at Heritage Industrial Park near Dora. The developer is Headwaters Site Development, no operator is named, and the unzoned site needed no public hearing.",
+    "s": [
+      [
+        "Birmingham Free Press",
+        "https://birminghamfreepress.com/2026/12/09/walker-county-clears-way-for-6b-data-center/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "County approves abatements and agreements for one specific data center project.",
+    "pl": [
+      [
+        "Walker County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:08.815Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "WA",
+    "w": "Sen. Drew Hansen",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Washington senator prefiles bill ending remaining data center tax incentives next July",
+    "b": "Sen. Hansen prefiled SB 5010 for the 2027 session to end all remaining data center tax breaks, including the sales tax exemption on new construction, effective July. He estimates about $30 million a year saved.",
+    "s": [
+      [
+        "OPB",
+        "https://www.opb.org/article/2026/12/09/data-center-moratorium-washington-state/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed repeal of data center tax exemption, only introduced",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-10T02:45:10.531Z"
+  },
+  {
     "d": "2026-12-06",
     "j": "US",
     "w": "Trump administration",
@@ -2810,6 +3359,36 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-07T07:06:10.788Z"
+  },
+  {
+    "d": "2026-12-04",
+    "j": "OK",
+    "w": "Sen. Regina Goodwin",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Oklahoma senator readies bill banning new data centers statewide",
+    "b": "Sen. Regina Goodwin announced legislation to bar any new data centers in Oklahoma and stop existing ones from expanding into hyperscale. Projects already approved would be unaffected. No bill number was reported yet; the session starts in 2027.",
+    "s": [
+      [
+        "FOX 23",
+        "https://fox23.com/news/local/new-bill-would-ban-further-data-centers-12-05-2026"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent statewide ban on new data centers, not yet filed",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-10T02:45:08.252Z"
   },
   {
     "d": "2026-12-03",
@@ -6106,6 +6685,71 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-08T23:24:30.350Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "IN",
+    "w": "Posey County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Posey County, Indiana, adopts data center ordinance with 1,000-foot home setbacks after two tablings",
+    "b": "Commissioners passed siting rules for data centers on Nov. 30 after tabling them twice. Facilities must sit 1,000 feet from homes on farm or residential land, with height caps, plus water and noise provisions.",
+    "s": [
+      [
+        "Evansville Courier & Press (via Yahoo)",
+        "https://www.yahoo.com/news/articles/posey-county-passes-data-center-100652228.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding county setback, height, water and noise rules for data centers",
+    "pl": [
+      [
+        "Posey County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-10T02:45:05.460Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "VA",
+    "w": "Del. Mitchell Cornett (R)",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax",
+      "cost"
+    ],
+    "t": "Virginia Republican plans bill sending data center electricity tax to household bill credits",
+    "b": "Del. Mitchell Cornett and three GOP cosponsors plan a 2027 bill returning the data center consumption tax, which funds schools and health subsidies, to residential customers. Senate Majority Leader Surovell said Democrats would not support it. The bill text was not yet filed.",
+    "s": [
+      [
+        "Cardinal News",
+        "https://cardinalnews.org/2026/12/01/cornett-says-hell-introduce-a-bill-to-pass-proceeds-of-the-states-data-center-consumption-tax-onto-ratepayers/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposal on where data center tax revenue goes; no change to developers' obligations.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-10T02:45:09.309Z"
   },
   {
     "d": "2026-11-29",
