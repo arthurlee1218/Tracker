@@ -751,6 +751,111 @@
     "added": "2026-12-06T06:36:43.520Z"
   },
   {
+    "d": "2026-12-10",
+    "j": "OH",
+    "w": "Ohio House Republicans (draft)",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "disclosure",
+      "cost"
+    ],
+    "t": "Ohio lame-duck draft would use HB 646 for NDA ban and tax limits",
+    "b": "A draft shared with House Republicans would bar local officials from signing data center NDAs, make new 100 MW-plus sites pay for their own energy, ban abatements for smaller ones and cap the sales tax break at 50%. Leaders say nothing is final.",
+    "s": [
+      [
+        "Statehouse News Bureau",
+        "https://www.statenews.org/government-politics/2026-12-10/draft-bill-ohio-lawmakers-are-discussing-would-put-limits-on-taxes-paid-by-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Draft proposal adds costs and disclosure rules but is unfinished",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-11T05:38:56.339Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "PA",
+    "w": "Lehman Township supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Lehman Township, Pike County, adopts updated data center ordinance 3-0",
+    "b": "Supervisors unanimously approved revisions to the township's data center rules after a hearing. The ordinance sets sound limits, power-demand and financial-security requirements, and puts the burden on applicants to prove compliance. Water limits were discussed.",
+    "s": [
+      [
+        "FOX56",
+        "https://fox56.com/news/local/lehman-twp-supervisors-approve-proposed-data-center-ordinance-updates"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding township siting conditions on data center campuses",
+    "pl": [
+      [
+        "Lehman Township",
+        "township"
+      ],
+      [
+        "Pike County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:58.368Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "TX",
+    "w": "Lubbock City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Lubbock council gives first approval to 90-day large data center moratorium, 4-2",
+    "b": "Council voted 4-2 on first reading to pause rezoning, permitting and annexation applications for large-scale data centers. Final passage needs six of seven votes on Jan. 12. Separate data center regulations were pushed to Jan. 26.",
+    "s": [
+      [
+        "KCBD",
+        "https://www.kcbd.com/2026/12/11/lubbock-city-council-first-vote-data-center-moratorium-passes-4-2/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "First-reading vote for a 90-day pause; final vote pending",
+    "pl": [
+      [
+        "Lubbock",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:58.967Z"
+  },
+  {
     "d": "2026-12-09",
     "j": "PA",
     "w": "Hanover Township supervisors",
@@ -889,6 +994,384 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-10T02:45:05.329Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "IA",
+    "w": "Dickinson County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Dickinson County, Iowa, extends data center moratorium 90 days after it lapsed",
+    "b": "Supervisors unanimously approved a 90-day extension of the data center moratorium, which expired Nov. 12. A draft ordinance goes to planners Dec. 21 and could reach the board Jan. 19.",
+    "s": [
+      [
+        "Northwest Iowa Now",
+        "https://northwestiowanow.com/news/278872-dickinson-county-supervisors-approve-90-day-data-center-moratorium-extension/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Temporary county pause in force, 90 days",
+    "pl": [
+      [
+        "Dickinson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:56.801Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "IA",
+    "w": "District court judge",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Judge says Salix council vote created no enforceable data center moratorium",
+    "b": "A judge dismissed a citizen group's petition, ruling a July council vote did not say what would be paused or for how long. The city is still negotiating with Google over a 900-acre data center.",
+    "s": [
+      [
+        "KTIV",
+        "https://www.ktiv.com/2026/12/09/judge-dismisses-petition-claiming-data-center-moratorium-salix-iowa/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Court finds no moratorium exists, clearing path for Google talks",
+    "pl": [
+      [
+        "Salix",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:57.670Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "MO",
+    "w": "Randolph County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Randolph County, Missouri, rejects 12-month data center moratorium over legal risk",
+    "b": "Commissioners declined a proposed one-year moratorium after residents asked for one, citing litigation risk, the county's limited land-use authority and that it issues no zoning or building permits. They say they will explore other options.",
+    "s": [
+      [
+        "KOMU",
+        "https://www.komu.com/news/randolph/randolph-county-commission-rejects-proposed-12-month-data-center-moratorium/article_bf2162f1-7f7e-45df-8522-d9a929a82627.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed county pause rejected, so no restriction results",
+    "pl": [
+      [
+        "Randolph County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:57.827Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "KS",
+    "w": "Leavenworth County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting"
+    ],
+    "t": "Leavenworth County planners vote 4-2 against Project Bluestem rezoning near Tonganoxie",
+    "b": "After hours of public comment, the planning commission voted to deny recommending the rezoning. The county commission decides, and now needs a two-thirds majority to approve the campus.",
+    "s": [
+      [
+        "KMBC",
+        "https://www.kmbc.com/article/leavenworth-county-planning-commission-votes-against-potential-data-center-development/74658882"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory denial of one project; county board decides",
+    "pl": [
+      [
+        "Leavenworth County",
+        "county"
+      ],
+      [
+        "Tonganoxie",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:58.235Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "TX",
+    "w": "Starbase City Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Starbase approves tax abatement and development deals for SpaceX's $24B data center campus",
+    "b": "Starbase commissioners approved a Chapter 312 abatement and a Chapter 380 agreement for a gas-fired power plant and supercomputer site near Brownsville. SpaceX pledges at least $5B and 100 jobs; the city gets over $556M in payments through 2051. County and school taxes are unaffected.",
+    "s": [
+      [
+        "KRGV",
+        "https://www.krgv.com/news/starbase-commissioners-approve-tax-break-agreement-with-spacex-signal-plan-to-eliminate-city-property-taxes/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Tax abatement approved for one data center project",
+    "pl": [
+      [
+        "Starbase",
+        "city"
+      ],
+      [
+        "Cameron County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:59.629Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "VA",
+    "w": "Prince William planning commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Prince William planners reverse course, approve 300 MW substation for Bristow data center campus",
+    "b": "The planning commission voted 5-3 to approve NOVEC's Diamond Hill substation, reversing its March denial. The 300-megawatt facility would serve a data center campus about 100 feet from homes. The board of supervisors can overrule the decision but need not take it up.",
+    "s": [
+      [
+        "Potomac Local",
+        "https://www.potomaclocal.com/2026/12/10/prince-william-planners-flip-approve-300-megawatt-bristow-substation-next-to-homes-on-5-3-vote/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Approves one substation serving a data center campus",
+    "pl": [
+      [
+        "Prince William County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:00.386Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "AZ",
+    "w": "Cochise County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Cochise planners approve SpaceX's $50 billion data center 7-2 with water conditions",
+    "b": "After a nine-hour hearing the commission approved the special use permit, adding water-offset and no-misting-cooling conditions to 13 staff ones. A 15-day appeal to supervisors is open; a county agreement is needed before any building permit.",
+    "s": [
+      [
+        "Tucson Daily Brief",
+        "https://tucsondailybrief.com/news-reports/cochise-pzc-2026-12-09.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one project with conditions; appeal and contract still pending",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:01.557Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "CO",
+    "w": "Elbert County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Elbert County approves 2-1 rezoning of 5,700 acres for data center campus",
+    "b": "Commissioners approved a planned unit development for Colorado Plains Ranch after delays over Limon's water concerns. Three monitoring wells were agreed; one commissioner wanted outside review first. The developer says water and on-site power terms are binding.",
+    "s": [
+      [
+        "Denver7",
+        "https://www.denver7.com/news/local-news/elbert-county-commissioners-approve-proposal-to-rezone-site-of-future-data-center"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one project's rezoning with some water conditions",
+    "pl": [
+      [
+        "Elbert County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:02.036Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "UT",
+    "w": "Utah County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "tax"
+    ],
+    "t": "Utah County adopts data center ordinance with setbacks, closed-loop cooling and no incentives",
+    "b": "The commission adopted rules barring data centers on prime farmland, wetlands and flood zones, requiring 1,000-foot residential setbacks, closed-loop cooling with water caps, and ending incentives and nondisclosure agreements with developers.",
+    "s": [
+      [
+        "Daily Herald",
+        "https://www.heraldextra.com/news/2026/dec/09/utah-county-commission-adopts-ordinance-to-allow-data-centers-with-restrictions/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding county siting, water and incentive limits, permanent",
+    "pl": [
+      [
+        "Utah County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:02.445Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "AK",
+    "w": "AIDEA board, Gov. Kreiss-Tomkins",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "disclosure"
+    ],
+    "t": "Alaska's new AIDEA board hires CEO and pauses discretionary action pending review of prior decisions",
+    "b": "After Kreiss-Tomkins replaced the board, it chose Becky Windt Pearson as chief. The governor's office said discretionary agency action is paused during a public review of the outgoing administration's late commitments, including data center investments. No reversals promised.",
+    "s": [
+      [
+        "KMXT / Alaska Public Media",
+        "https://www.kmxt.org/alaska-statewide-news/2026-12-10/new-aidea-head-pledges-transparency-we-can-no-longer-do-business-in-the-dark"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "i",
+    "iw": "Agency freeze on discretionary deals including data center ventures; scope and length unstated",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-11T05:39:02.798Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "OR",
+    "w": "Oregon Democratic legislators",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Half-dozen Oregon Democratic lawmakers plan January bill for three-year data center moratorium",
+    "b": "Several Democratic legislators plan to introduce a three-year statewide moratorium on data centers in the 2027 session, according to Oregon-side reporting on Washington's similar push. Democrats hold supermajorities in both chambers.",
+    "s": [
+      [
+        "OPB",
+        "https://www.opb.org/article/2026/12/09/data-center-moratorium-washington-state/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Planned bill for statewide pause; not yet introduced",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-11T05:39:03.707Z"
   },
   {
     "d": "2026-12-08",
@@ -1803,6 +2286,143 @@
     ],
     "auto": true,
     "added": "2026-12-10T02:45:10.413Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "IN",
+    "w": "St. Joseph County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "St. Joseph County council shelves hyperscale data center ban to rewrite it",
+    "b": "The council unanimously put its proposed ban on new hyperscale data centers on hold after concerns it could not survive a legal challenge and had loopholes. A committee has until about Feb. 16 to draft new language, possibly performance standards.",
+    "s": [
+      [
+        "WSBT",
+        "https://wsbt.com/news/instagram/proposed-ban-for-future-data-centers-in-st-joseph-county-on-hold-ai-council-members-court-chambers-residents-hyperscale-data-centers-measure-large-scale-development-amazon-microsoft-proposal-area-plan-commission-legal-dispute-protections"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 0,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed ban stalled; no restriction adopted",
+    "pl": [
+      [
+        "St. Joseph County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:56.740Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "OK",
+    "w": "Pawhuska City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Pawhuska council extends data center moratorium one year, 3-1",
+    "b": "Pawhuska's council voted 3-1 to extend its data center moratorium by a year, ahead of the Dec. 31 expiry. The vote date is inferred from the article's reference to Tuesday evening's meeting.",
+    "s": [
+      [
+        "Bartlesville Radio",
+        "https://www.bartlesvilleradio.com/news/pawhuska-data-center-moratorium-extended-a-year/article_56980f97-dac8-4067-8c6d-f44c837d96d3.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Local moratorium extended one year",
+    "pl": [
+      [
+        "Pawhuska",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:59.825Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "VA",
+    "w": "Shenandoah County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Shenandoah supervisors adopt data center noise and onsite power rules, drop water limits",
+    "b": "Supervisors voted 6-0 for stricter noise studies counting a data center and its power plant together, and for permit approval of any routine onsite generation. Proposed water rules that split the board 3-3 earlier were set aside; staff will draft a compromise in January.",
+    "s": [
+      [
+        "Northern Virginia Daily",
+        "https://www.nvdaily.com/nvdaily/shenandoah-county-supervisors-approve-data-center-rules-on-noise-power/article_3c81a82f-b17f-5525-8a2b-f5d4e37e26ef.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding noise and generation conditions, countywide, permanent",
+    "pl": [
+      [
+        "Shenandoah County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:00.044Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "WY",
+    "w": "Natrona County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Natrona planners back rezoning for 1.25 GW gas-powered data center; commissioners hear it Jan. 5",
+    "b": "The commission voted 3-1 to recommend a planned unit development overlay for a 1,275-acre campus near Casper with on-site gas generation. The county commission holds a public hearing Jan. 5.",
+    "s": [
+      [
+        "Oil City News",
+        "https://oilcity.news/community/county-community/county/2026/12/08/breaking-natrona-county-planning-commission-supports-rezoning-application-for-large-data-center-near-casper/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory recommendation to approve one project; final vote pending",
+    "pl": [
+      [
+        "Natrona County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:01.683Z"
   },
   {
     "d": "2026-12-07",
@@ -3177,6 +3797,146 @@
     "added": "2026-12-10T02:45:10.531Z"
   },
   {
+    "d": "2026-12-07",
+    "j": "IN",
+    "w": "Elkhart County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Elkhart County adopts data center overlay with 250-foot home setbacks",
+    "b": "Commissioners unanimously adopted an ordinance raising the setback from homes from 50 to 250 feet and requiring developers to show they won't burden existing ratepayers' water or power. Projects need a map change, plan commission hearing and commissioner approval. Critics wanted a moratorium.",
+    "s": [
+      [
+        "WNDU",
+        "https://www.wndu.com/2026/12/08/new-elkhart-county-data-center-rules-raise-questions-over-protections-residents/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding setbacks and utility-burden conditions countywide, permanent",
+    "pl": [
+      [
+        "Elkhart County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:55.490Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "MD",
+    "w": "Frederick County Executive",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Frederick County executive proposes halving data center overlay zone to about 1,300 acres",
+    "b": "Fitzwater proposed a smaller Critical Digital Infrastructure overlay, limited to properties with data center rights vested before 2022, down from the 2,615-acre zone. Planning commission, council and state reviews must follow; no council vote date is set.",
+    "s": [
+      [
+        "Yahoo News (Frederick News-Post)",
+        "https://www.yahoo.com/news/politics/articles/updated-fitzwater-proposes-reduced-data-045900131.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposal to shrink where data centers may be sited",
+    "pl": [
+      [
+        "Frederick County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:58.436Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "AR",
+    "w": "U.S. District Judge Rudofsky",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Federal judge refuses to block Pulaski County data center rules; trial set for mid-2027",
+    "b": "Judge Lee Rudofsky denied developer AVAIO's affiliate a preliminary injunction against the county ordinance, finding no irreparable harm. The rules stay in force while the case runs on an expedited schedule, with trial expected June or July 2027. The ordinance's legality is undecided.",
+    "s": [
+      [
+        "KATV",
+        "https://katv.com/news/local/judge-denies-data-center-developers-request-to-block-new-pulaski-co-regulations"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Court leaves county siting rules in force pending trial",
+    "pl": [
+      [
+        "Pulaski County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:59.763Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "GA",
+    "w": "Talbot County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Talbot County, Georgia, adopts redone data center zoning rules 3-1 after court threw out first version",
+    "b": "Commissioners voted 3-1, with one abstention, to allow data centers in industrial zones and as a conditional use on qualifying farmland, with noise, lighting, cooling, setback and utility standards. No project is proposed. An earlier version was voided for notice failures.",
+    "s": [
+      [
+        "Yahoo News (WRBL)",
+        "https://www.yahoo.com/news/articles/talbot-county-approves-zoning-ordinance-221556277.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding standards but also opens county to data centers",
+    "pl": [
+      [
+        "Talbot County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:01.199Z"
+  },
+  {
     "d": "2026-12-06",
     "j": "US",
     "w": "Trump administration",
@@ -3389,6 +4149,40 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-10T02:45:08.252Z"
+  },
+  {
+    "d": "2026-12-04",
+    "j": "KY",
+    "w": "Barren County Fiscal Court",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting"
+    ],
+    "t": "Barren fiscal court refuses to close Hughes Road running through proposed data center campus",
+    "b": "Magistrates voted down a landowner request to discontinue Hughes Road, which cuts through the proposed Cave City-area data center site. The Kentucky Industrial Alliance's attorney said the project will proceed either way. The vote came earlier than the Dec. 15 date first reported.",
+    "s": [
+      [
+        "WBKO",
+        "https://www.wbko.com/2026/12/04/barren-county-fiscal-court-votes-against-hughes-road-discontinuation/"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Rejects a road closure sought for one data center site, not the project",
+    "pl": [
+      [
+        "Barren County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:00.587Z"
   },
   {
     "d": "2026-12-03",
@@ -4291,6 +5085,44 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-09T10:27:12.417Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "OK",
+    "w": "Piedmont City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Piedmont council approves rezoning for Project Open Sky and Beltline data centers",
+    "b": "At a special meeting the council passed second readings rezoning about 1,300 acres of farmland to planned unit developments for two data center campuses, despite resident objections. Funding and development agreements are the next step; the rezoning does not authorize construction.",
+    "s": [
+      [
+        "KOKH Fox 25",
+        "https://okcfox.com/news/local/piedmont-council-approves-data-center-rezoning-despite-residents-concerns-beltline-energy-cloverleaf-project-open-sky"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Rezoning approved for two data center campuses",
+    "pl": [
+      [
+        "Piedmont",
+        "city"
+      ],
+      [
+        "Canadian County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:38:59.578Z"
   },
   {
     "d": "2026-12-02",
@@ -6179,6 +7011,41 @@
     ],
     "auto": true,
     "added": "2026-12-08T23:24:30.194Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "WA",
+    "w": "Snohomish County Councilman Nehring",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Snohomish County councilman weighs permanent ban on data centers of 20 MW or more",
+    "b": "At a Dec. 1 subcommittee meeting Nehring said he may propose a permanent ban on data centers of 20 megawatts or larger and asked staff to draft it. The current pause expires Dec. 24; a six-month extension hearing is set for Dec. 16.",
+    "s": [
+      [
+        "Snohomish County Tribune",
+        "https://www.snoho.com/news/2026/dec/09/snohomish-countys-halt-on-data-center-facilities-may-extend-6-mos-permanent-ban-contemplated/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 0,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent ban floated by a council member, not yet drafted",
+    "pl": [
+      [
+        "Snohomish County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:03.492Z"
   },
   {
     "d": "2026-11-30",
@@ -15896,6 +16763,40 @@
     ],
     "auto": true,
     "added": "2026-11-22T19:20:12.441Z"
+  },
+  {
+    "d": "2026-11-13",
+    "j": "CO",
+    "w": "POWER petition committee, Weld County",
+    "lv": "local",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "siting"
+    ],
+    "t": "Weld County anti-data-center petitions dropped unsubmitted after 30,000 signatures; developer offers open space",
+    "b": "The committee told the county clerk it would not file petitions for a vote on the Global AI project and future data centers. Global AI agreed to keep 250 acres as open space, and Broe, the funder, dropped its lawsuit. New petitions are planned.",
+    "s": [
+      [
+        "Colorado Express",
+        "https://coloradoexpres.com/local-news/weld-county-anti-data-center-petition-campaign-ends-without-submitting-signatures"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 0,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Petition to force vote withdrawn, leaving approved project in place",
+    "pl": [
+      [
+        "Weld County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-11T05:39:02.491Z"
   },
   {
     "d": "2026-11-12",
