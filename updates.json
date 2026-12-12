@@ -856,6 +856,261 @@
     "added": "2026-12-11T05:38:58.967Z"
   },
   {
+    "d": "2026-12-10",
+    "j": "US",
+    "w": "Sen. Rounds, Rep. McCormick",
+    "lv": "federal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Republicans Rounds and McCormick push back on Hawley's national data center moratorium bill",
+    "b": "A day after Hawley filed a one-year federal pause, Sen. Rounds said he dislikes moratoriums and sees guardrails instead, while Rep. McCormick argued pausing would hand ground to China. Signals the bill faces GOP resistance.",
+    "s": [
+      [
+        "The Hill",
+        "https://www.yahoo.com/news/politics/articles/gop-lawmakers-signal-opposition-hawley-171805485.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Statements opposing a proposed national pause; talk only, leans against a pause.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-12T05:34:00.724Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "WV",
+    "w": "WMOV/American Pulse poll",
+    "lv": "state",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting"
+    ],
+    "t": "West Virginia poll: 62% oppose data centers, falling to 50% after hearing arguments",
+    "b": "A 708-voter poll fielded Nov. 12-18 found 62% opposed data centers and 30% in favor. After economic and national security arguments, opposition fell to 50.1% and support rose to 43.1%.",
+    "s": [
+      [
+        "The Dominion Post",
+        "https://www.dominionpost.com/2026/12/10/poll-majority-opposes-data-centers-though-numbers-shift-when-presented-with-new-info"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll showing majority opposition leans toward limits; talk only.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-12T05:34:00.993Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "IA",
+    "w": "Sioux County Board of Adjustment",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Sioux County approves permit for small PathOne data center near Hull",
+    "b": "The Board of Adjustment granted a conditional use permit for a small PathOne data center at the former Bison Renewable Energy site, under the county's new 25 MW cap. Water, stormwater and noise testing is required before operation; neighbors raised property value worries.",
+    "s": [
+      [
+        "KTIV",
+        "https://www.ktiv.com/2026/12/11/sioux-county-approves-permit-proposed-data-center-near-hull/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one specific project with conditions, first under new county rules",
+    "pl": [
+      [
+        "Sioux County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:02.350Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "TX",
+    "w": "ERCOT",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "disclosure"
+    ],
+    "t": "ERCOT audit finds 234 of 252 first-batch large-load projects eligible; PUC review Dec. 17",
+    "b": "ERCOT filed its audit of large-load projects Abbott ordered in August, plus a data center community impact report. 234 of 252 first-batch projects qualified; the rest are excluded. The PUC takes it up Dec. 17 and study work resumes in January.",
+    "s": [
+      [
+        "KCBD",
+        "https://www.kcbd.com/2026/12/11/ercot-publishes-data-center-state-community-impact-batch-zero-eligibility-verifaction-reports/"
+      ]
+    ],
+    "im": -1,
+    "ef": "info",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Audit and reporting step; screens projects out of the grid queue",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-12T05:34:03.309Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "OK",
+    "w": "Osage Nation Congress",
+    "lv": "tribal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Osage Nation Congress passes moratorium on third-party data centers on tribal land",
+    "b": "The Osage Nation Congress approved ONCA 27-03, pausing data center development on tribal and trust land with no stated end date. The bill went to Principal Chief Tillman, who pocket-vetoed a similar bill in October.",
+    "s": [
+      [
+        "KGOU",
+        "https://www.kgou.org/indigenous-news/2026-12-11/osage-nation-congress-approves-moratorium-on-data-centers"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 4,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted by Congress, awaiting chief; open-ended pause on tribal land",
+    "pl": [
+      [
+        "Osage Nation",
+        "tribal"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:03.475Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "LA",
+    "w": "Sierra Club",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "cost"
+    ],
+    "t": "Sierra Club asks regulators to reopen Meta gas plant case under new federal law",
+    "b": "The Sierra Club filed a motion at the Public Service Commission arguing a new federal affordability law bars approval of Entergy's seven Meta gas plants on the current record, and asking that customers bear none of the costs. Vote is set for Dec. 16.",
+    "s": [
+      [
+        "CleanTechnica",
+        "https://cleantechnica.com/2026/12/10/new-baaja-law-requires-entergy-and-louisiana-psc-to-start-over-on-meta-gas-expansion-proposal/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Advocacy seeking ratepayer protections on power plants for a data center",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-12T05:34:04.145Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "KY",
+    "w": "Kentucky Economic Development Finance Authority",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Kentucky incentive board grants first data center sales tax break, worth about $1 billion, in Carroll County",
+    "b": "The state finance authority gave preliminary approval to a roughly $1 billion sales tax break for DECA's $9.6 billion, 2,000-acre campus on the Carroll-Gallatin line. Part depends on job, investment and environmental targets. Gov. Beshear opposed such incentives but says he must enforce the law.",
+    "s": [
+      [
+        "Louisville Public Media (Kentucky Lantern)",
+        "https://www.lpm.org/news/2026-12-11/ky-economic-incentive-board-gives-1-billion-sales-tax-break-to-carroll-county-data-center"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 2,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Preliminary state sales tax incentive for one named campus; final terms pending",
+    "pl": [
+      [
+        "Carroll County",
+        "county"
+      ],
+      [
+        "Gallatin County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:04.205Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "AK",
+    "w": "Alaska DNR Commissioner Crowther",
+    "lv": "state",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "New Alaska administration stays 50-year North Slope gas-powered data center lease for review",
+    "b": "Natural Resources Commissioner John Crowther granted two reconsideration requests on the lease offered to STAK Energy in November, automatically pausing it. STAK has 30 days to respond to challengers.",
+    "s": [
+      [
+        "The Alaska Story",
+        "https://thealaskastory.com/three-days-into-jkts-term-alaska-puts-north-slope-gas-power-and-data-center-lease-on-hold/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 1,
+    "du": "s",
+    "rl": "d",
+    "iw": "Stays one specific lease while the state reviews it",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-12T05:34:05.925Z"
+  },
+  {
     "d": "2026-12-09",
     "j": "PA",
     "w": "Hanover Township supervisors",
@@ -1372,6 +1627,111 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-11T05:39:03.707Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "AZ",
+    "w": "Cochise County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Cochise County planners approve land-use permit for $50 billion SpaceX data center campus",
+    "b": "The planning and zoning commission voted 7-2 for a permit covering SpaceX's proposed 6 GW campus near Willcox, rejecting a delay despite the attorney general's request. A binding county agreement and building permit are still needed.",
+    "s": [
+      [
+        "AZ Family",
+        "https://www.azfamily.com/2026/12/11/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one named project, but further permits remain.",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:05.102Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "MT",
+    "w": "Missoula City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Missoula council backs two-year pause on heavy industrial zoning that would allow data centers",
+    "b": "The council voted unanimously to bar any heavy-industrial designations, the only zone allowing data centers, for two years, and to block amendments admitting them elsewhere. A final vote is expected the following Monday; state lawmakers could override it.",
+    "s": [
+      [
+        "Montana Free Press",
+        "https://montanafreepress.org/2026/12/11/city-council-oks-two-year-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Two-year zoning freeze aimed at data centers, awaiting final vote.",
+    "pl": [
+      [
+        "Missoula",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:05.604Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "CA",
+    "w": "Elk Grove City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Elk Grove council defers data center moratorium, asks staff for draft ordinance",
+    "b": "Staff recommended an 18-month citywide pause. Council members agreed on the need but split on length, from six to 12 months, so none was adopted. A draft ordinance and outreach schedule return in January.",
+    "s": [
+      [
+        "Elk Grove News",
+        "https://www.elkgrovenews.net/data-center-moratorium-zoning-loophole-elk-grove/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed citywide pause, not yet adopted, length undecided",
+    "pl": [
+      [
+        "Elk Grove",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:05.827Z"
   },
   {
     "d": "2026-12-08",
@@ -2423,6 +2783,112 @@
     ],
     "auto": true,
     "added": "2026-12-11T05:39:01.683Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "MI",
+    "w": "Oshtemo Township board",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Oshtemo Township adopts data center moratorium through 2027",
+    "b": "Oshtemo's board gave final approval to ordinances pausing review and development of commercial data centers, plus a separate one for large energy projects. Both run to Dec. 31, 2027.",
+    "s": [
+      [
+        "Public Media Network",
+        "https://publicmedianet.org/news/neighborhoods/oshtemo-township-extends-moratoriums-on-data-centers-and-commercial-energy-facilities-through-2027/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted township pause, about a year, no stated project",
+    "pl": [
+      [
+        "Oshtemo Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:01.133Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "OH",
+    "w": "Butler County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Butler County extends data center moratorium six months to June 2027",
+    "b": "Commissioners renewed the pause in the six townships the county zones (Hanover, Lemon, Madison, Milford, Oxford, Ross) through June 16, 2027, while staff study zoning rules.",
+    "s": [
+      [
+        "NewsForce247",
+        "https://newsforce247.com/st-clair-township-bans-big-data-centers-as-butler-county-extends-its-own-pause/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month county pause extension in six townships",
+    "pl": [
+      [
+        "Butler County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:01.401Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "MI",
+    "w": "Green Charter Township board",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Green Charter Township extends data center moratorium six months",
+    "b": "The Mecosta County township's board approved a six-month extension of its data center pause to give the planning commission time to write a permanent ordinance and review setbacks.",
+    "s": [
+      [
+        "Yahoo News (local report)",
+        "https://www.yahoo.com/news/us/articles/michigan-township-extends-data-center-190000455.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month township pause extension",
+    "pl": [
+      [
+        "Green Charter Township",
+        "township"
+      ],
+      [
+        "Mecosta County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:01.537Z"
   },
   {
     "d": "2026-12-07",
@@ -3937,6 +4403,109 @@
     "added": "2026-12-11T05:39:01.199Z"
   },
   {
+    "d": "2026-12-07",
+    "j": "SD",
+    "w": "Huron City Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Huron commission unanimously pauses data center permits for about two months",
+    "b": "Huron's commission voted unanimously to halt data center permits, cutting a proposed six-month pause to roughly 62 days. Officials want time to research and tour facilities after a 200 MW pitch drew resident questions. The pause lapses in February unless extended.",
+    "s": [
+      [
+        "Dakota News Now",
+        "https://www.dakotanewsnow.com/2026/12/08/huron-puts-62-day-pause-data-center-permit/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "City permit pause in force, about 62 days, one city",
+    "pl": [
+      [
+        "Huron",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:02.046Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "PA",
+    "w": "Easttown Township supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Easttown Township confines data centers to one business district with board approval",
+    "b": "Chester County supervisors passed a zoning ordinance limiting data centers to the Planned Business-Office district. Projects need supervisor approval after a hearing, plus size limits and rules on noise, water, energy use and decommissioning. The vote date is inferred from 'Monday' in a Dec. 9 report.",
+    "s": [
+      [
+        "Patch (Tredyffrin-Easttown)",
+        "https://patch.com/pennsylvania/te/easttown-enacts-data-center-ordinance-limiting-their-scope-township"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, size and resource limits adopted in one township",
+    "pl": [
+      [
+        "Easttown Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:03.191Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "NC",
+    "w": "Halifax County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Halifax County, North Carolina, adopts one-year data center moratorium unanimously",
+    "b": "Halifax County commissioners voted unanimously to halt data center construction, development and permitting for 12 months. The vote follows similar pauses in neighbouring eastern North Carolina counties such as Pitt and Beaufort.",
+    "s": [
+      [
+        "WITN",
+        "https://www.witn.com/2026/12/09/halifax-county-commissioners-pass-1-year-moratorium-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Countywide one-year halt on data center permits, adopted",
+    "pl": [
+      [
+        "Halifax County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:05.009Z"
+  },
+  {
     "d": "2026-12-06",
     "j": "US",
     "w": "Trump administration",
@@ -5123,6 +5692,79 @@
     ],
     "auto": true,
     "added": "2026-12-11T05:38:59.578Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "KS",
+    "w": "De Soto City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "De Soto council approves 20-year tax financing for $7.5 billion Digital Realty campus",
+    "b": "The council voted 5-0 for a 20-year TIF deal and development agreement for Digital Realty's campus. The company will pay $20 million into a community fund over ten years. Residents delivered a petition opposing the project the same day; signature checks are pending.",
+    "s": [
+      [
+        "Johnson County Post",
+        "https://johnsoncountypost.com/2026/12/10/digital-realty-data-center-de-soto-303639/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Final tax-financing approval for one named campus",
+    "pl": [
+      [
+        "De Soto",
+        "city"
+      ],
+      [
+        "Johnson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:02.528Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "WY",
+    "w": "Wyoming Board of Land Commissioners",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Wyoming land board tables 70-year leases for Google-linked Cheyenne data center power hub",
+    "b": "The board postponed two special-use leases covering about 1,700 acres after questions over the $27,000-per-acre valuation and short notice. A special meeting before February is possible.",
+    "s": [
+      [
+        "Cap City News",
+        "https://capcity.news/community/business/2026/12/03/wyoming-land-board-tables-70-year-land-leases-for-cheyenne-data-center-project/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Lease approval for one project delayed, not decided.",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:05.327Z"
   },
   {
     "d": "2026-12-02",
@@ -7046,6 +7688,111 @@
     ],
     "auto": true,
     "added": "2026-12-11T05:39:03.492Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "IL",
+    "w": "Champaign city council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Champaign approves Mattis Avenue solar and small data center project, 7-2",
+    "b": "Council approved annexation, subdivision and a special-use permit for a solar, battery and industrial site with about 1.2 MW of server space, days before a vote on a 10 MW-plus moratorium.",
+    "s": [
+      [
+        "Mahomet Daily",
+        "https://mahometdaily.com/champaign-approves-mattis-avenue-solar-and-data-center-development-in-7-2-vote/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one small data center project",
+    "pl": [
+      [
+        "Champaign",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:01.748Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "TX",
+    "w": "Kyle City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Kyle council votes 6-1 to draft citywide data center ban",
+    "b": "Kyle's council directed staff to write an ordinance prohibiting data centers in every zoning district, aimed at the Plum Creek area. It still needs commission review, hearings and a final council vote; no date is set.",
+    "s": [
+      [
+        "Yahoo News (Texas Dispatch)",
+        "https://www.yahoo.com/news/politics/articles/texas-city-no-data-centers-051000398.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Council directed a ban ordinance; not yet adopted",
+    "pl": [
+      [
+        "Kyle",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:03.957Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "UT",
+    "w": "Cache County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Cache County passes data center rules capping size at 10 MW, replacing expiring moratorium",
+    "b": "The council voted 6-1 for an overlay-zone ordinance: conditional permits, under 100,000 sq ft and 10 MW, 1,200-foot buffers, 50 dB noise cap and water-saving cooling. It replaces the June moratorium, which was due to expire this month.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding size, noise, buffer and cooling limits adopted countywide.",
+    "pl": [
+      [
+        "Cache County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:34:05.354Z"
   },
   {
     "d": "2026-11-30",
