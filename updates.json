@@ -583,6 +583,45 @@
     "added": "2026-12-08T23:24:24.494Z"
   },
   {
+    "d": "2026-12-14",
+    "j": "MN",
+    "w": "Fridley City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Fridley council to vote on six-month data center moratorium amid $4.8B proposal",
+    "b": "Fridley's council takes up Ordinance 1445, a six-month pause on data centers, on Dec. 14. A California real estate firm has pitched a 252-megawatt campus on a 41-acre Northern Stacks lot. City staff say the pause is not a decision on any project.",
+    "s": [
+      [
+        "Blandin on Broadband",
+        "https://blandinonbroadband.org/2026/12/11/event-dec-14-fridley-city-council-to-vote-on-6-month-data-center-moratorium-anoka-county/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Scheduled vote on a six-month local pause",
+    "pl": [
+      [
+        "Fridley",
+        "city"
+      ],
+      [
+        "Anoka County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:23.886Z"
+  },
+  {
     "d": "2026-12-11",
     "j": "MO",
     "w": "St. Louis Board of Aldermen",
@@ -616,6 +655,41 @@
     ],
     "auto": true,
     "added": "2026-12-10T02:45:07.007Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "FL",
+    "w": "Tarpon Springs City Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Tarpon Springs unanimously halts new data center applications for 12 months",
+    "b": "Tarpon Springs commissioners unanimously passed a 12-month moratorium on applications for new data centers in the city. Tampa Bay Times reports it also blocks proposed facilities on nearby county land from annexing into the city.",
+    "s": [
+      [
+        "Tampa Bay Times",
+        "https://www.tampabay.com/news/pinellas/2026/12/12/tarpon-springs-ai-data-centers-city-commission/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "12-month citywide pause on new data center applications, adopted",
+    "pl": [
+      [
+        "Tarpon Springs",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:25.962Z"
   },
   {
     "d": "2026-12-10",
@@ -1109,6 +1183,117 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-12T05:34:05.925Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "VT",
+    "w": "Residents in Bristol, New Haven, Lincoln",
+    "lv": "local",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Vermont residents circulate petitions for March town meeting data center moratorium or ban articles",
+    "b": "Petitions in Bristol, New Haven and Lincoln would put advisory or policy articles on Town Meeting Day ballots: a two-year state moratorium ask in Bristol and five-year local moratorium or ban in the others. Each needs signatures from 5 percent of voters.",
+    "s": [
+      [
+        "VTDigger",
+        "https://vtdigger.org/2026/12/10/data-center-concerns-prompt-local-petitions/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "Petition drives for pauses or bans; nothing yet on a warning",
+    "pl": [
+      [
+        "Bristol",
+        "township"
+      ],
+      [
+        "New Haven",
+        "township"
+      ],
+      [
+        "Lincoln",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:24.563Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "NY",
+    "w": "Gov. Hochul, state legislature",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting",
+      "cost"
+    ],
+    "t": "Hochul has not yet acted on legislature's one-year data center moratorium bill",
+    "b": "The Responsible Data Center Development Act, passed in June, would pause permits for data centers of 20 MW or more. Hochul's executive order covers 50 MW or more; she says she is open to the bill if sponsors negotiate. It has not been delivered to her.",
+    "s": [
+      [
+        "New York Focus",
+        "https://nysfocus.com/2026/12/10/bills-kathy-hochul-veto-new-york-legislature"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Statewide one-year permit pause passed by legislature, awaiting governor",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-13T04:09:24.638Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "ME",
+    "w": "JGT2 Redevelopment developers",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Developers pitch $1 billion Jay mill data center at open house, citing closed-loop cooling",
+    "b": "Developers of the former Androscoggin Mill project said it would use 80 MW under an existing contract, a one-time cooling fill under 300,000 gallons, and create 125 to 150 permanent jobs. State DEP review and local approvals remain pending.",
+    "s": [
+      [
+        "Central Maine",
+        "https://www.centralmaine.com/2026/12/10/1b-jay-data-center-proposal-draws-large-crowd/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Developer pitch for one project still needing state and local approvals",
+    "pl": [
+      [
+        "Jay",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:24.710Z"
   },
   {
     "d": "2026-12-09",
@@ -1732,6 +1917,44 @@
     ],
     "auto": true,
     "added": "2026-12-12T05:34:05.827Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "KS",
+    "w": "Leavenworth County planners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Leavenworth County planners vote against rezoning for Project Bluestem data center near Tonganoxie",
+    "b": "The planning commission voted against rezoning more than 1,000 acres for Cloverleaf Infrastructure's campus. The recommendation is not binding; the county commission, which needs a 4-1 supermajority to approve, will not decide before Dec. 30.",
+    "s": [
+      [
+        "Lawrence Journal-World",
+        "https://www2.ljworld.com/news/general-news/2026/dec/11/proposed-data-center-near-tonganoxie-loses-a-key-vote-after-planners-reject-zoning-project-now-goes-to-county-commissioners/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory recommendation to reject one project; final vote pending",
+    "pl": [
+      [
+        "Leavenworth County",
+        "county"
+      ],
+      [
+        "Tonganoxie",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:24.210Z"
   },
   {
     "d": "2026-12-08",
@@ -2889,6 +3112,71 @@
     ],
     "auto": true,
     "added": "2026-12-12T05:34:01.537Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "US",
+    "w": "Rep. Landsman (D-OH)",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "Landsman's No Harm Data Centers Act would make big data centers pay grid costs",
+    "b": "House bill H.R. 8033 gives FERC sole authority over charges for utilities serving facilities above 50 MW, requires operators to fund new power infrastructure, bars passing costs to households, sets penalties up to $10 million a day and orders an EPA study.",
+    "s": [
+      [
+        "Yahoo News",
+        "https://www.yahoo.com/news/politics/articles/us-bill-force-data-centers-191000727.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Introduced bill adding mandatory cost payments for large data centers nationwide",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-13T04:09:23.418Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "WA",
+    "w": "Klickitat County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Klickitat County adopts six-month data center siting rules instead of a moratorium",
+    "b": "Commissioners passed a six-month interim ordinance limiting data centers to industrial park land, at least five miles from any city and one mile from residential zoning. Officials say it would effectively confine projects to the former aluminum smelter site. A stricter moratorium was rejected.",
+    "s": [
+      [
+        "OPB",
+        "https://www.opb.org/article/2026/12/10/washington-kickitat-county-data-center-columbia-gorge/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Binding interim siting limits in force for six months, county-wide.",
+    "pl": [
+      [
+        "Klickitat County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:26.180Z"
   },
   {
     "d": "2026-12-07",
@@ -4565,6 +4853,41 @@
     "added": "2026-12-05T20:10:00.827Z"
   },
   {
+    "d": "2026-12-05",
+    "j": "ME",
+    "w": "East Machias special town meeting",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "East Machias voters unanimously approve 180-day data center moratorium",
+    "b": "A special town meeting voted 41-0 for a 180-day halt on data center development and on processing applications. It is retroactive to Oct. 20, expires April 18, 2027, and the Select Board can renew it once.",
+    "s": [
+      [
+        "The Maine Monitor",
+        "https://themainemonitor.org/east-machias-approves-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Binding six-month town pause on data centers, renewable once",
+    "pl": [
+      [
+        "East Machias",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:24.328Z"
+  },
+  {
     "d": "2026-12-04",
     "j": "ME",
     "w": "Maine Data Center Advisory Council",
@@ -5765,6 +6088,44 @@
     ],
     "auto": true,
     "added": "2026-12-12T05:34:05.327Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "LA",
+    "w": "St. Charles Parish Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "St. Charles planners back industrial rezoning in Luling that could allow a data center",
+    "b": "The planning commission recommended rezoning about 400 acres in Luling from commercial to light and heavy industrial, zones where the parish's data center rules apply. The council makes the final call and is expected to vote Dec. 21. The parish president says no company is in talks.",
+    "s": [
+      [
+        "St. Charles Herald-Guide",
+        "https://www.heraldguide.com/news/planning-commission-recommends-rezoning-for-esperanza-property/"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Recommendation only; industrial zoning would permit data centers, none proposed yet.",
+    "pl": [
+      [
+        "St. Charles Parish",
+        "county"
+      ],
+      [
+        "Luling",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-13T04:09:24.847Z"
   },
   {
     "d": "2026-12-02",
