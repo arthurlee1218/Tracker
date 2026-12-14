@@ -1296,6 +1296,80 @@
     "added": "2026-12-13T04:09:24.710Z"
   },
   {
+    "d": "2026-12-10",
+    "j": "ND",
+    "w": "MHA Nation Business Council",
+    "lv": "tribal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "MHA Nation council bans industrial-scale data centers on Fort Berthold Reservation",
+    "b": "The Three Affiliated Tribes business council approved a resolution banning industrial-scale data centers within the reservation, with three members abstaining. Reports differ on the count (4-0 or 4-3). Residents could override it by referendum. It reverses the prior chair's pro-development stance.",
+    "s": [
+      [
+        "Yahoo News (North Dakota Monitor)",
+        "https://www.yahoo.com/news/us/articles/mha-nation-bans-industrial-scale-220708270.html"
+      ],
+      [
+        "KVRR",
+        "https://www.kvrr.com/news/local/mha-nation-leaders-enact-ban-on-data-centers-across-fort-berthold-reservation/article_1fa394a3-2985-415f-b761-1b18ec774866.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tribal council bans large data centers reservation-wide, in force",
+    "pl": [
+      [
+        "Fort Berthold Reservation",
+        "tribal"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-14T03:35:24.585Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "ME",
+    "w": "Jay mill developers",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "Google-Blackstone venture Crux AI named customer for $1 billion Jay mill data center",
+    "b": "Developers told an open house that Crux AI would use the former paper mill site. State approval of the amended permit is still pending, and the incoming governor has said Jay should not be a testing ground.",
+    "s": [
+      [
+        "Bangor Daily News",
+        "https://www.bangordailynews.com/2026/12/13/mainefocus/mainefocus-environment/jay-data-center-ai-company-joam40zk0w/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Single project awaiting state permit; named tenant announced",
+    "pl": [
+      [
+        "Jay",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-14T03:35:24.873Z"
+  },
+  {
     "d": "2026-12-09",
     "j": "PA",
     "w": "Hanover Township supervisors",
@@ -1955,6 +2029,75 @@
     ],
     "auto": true,
     "added": "2026-12-13T04:09:24.210Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "KY",
+    "w": "Carroll County Fiscal Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Carroll County fiscal court approves Poe and Powerhouse data center proposal over one no vote",
+    "b": "The fiscal court approved the Poe Companies and Powerhouse Data Centers proposal for a 550-acre site after a motion to delay failed. One magistrate dissented, citing three members leaving in January. The report does not say what instrument was approved.",
+    "s": [
+      [
+        "WDRB",
+        "https://www.wdrbwave.com/2026/12/09/data-center-approved-carroll-county-after-effort-delay-vote-fails/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "County body approves one named project; exact approval type unclear",
+    "pl": [
+      [
+        "Carroll County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-14T03:35:24.997Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "UT",
+    "w": "West Valley City planning commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "West Valley City planners approve DataBank data center on LDS Church-owned land, 5-1",
+    "b": "Planning commission approved a conditional use permit for a roughly 90 MW data center on about 57 acres, over resident objections on water and noise. Approval carries noise-study and utility conditions; no council vote is needed.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/10/west-valley-city-approves-data/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one specific project with conditions; final local approval",
+    "pl": [
+      [
+        "West Valley City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-14T03:35:25.102Z"
   },
   {
     "d": "2026-12-08",
@@ -3177,6 +3320,108 @@
     ],
     "auto": true,
     "added": "2026-12-13T04:09:26.180Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "MD",
+    "w": "St. Mary's County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "St. Mary's commissioners schedule Jan. 26 hearing on hyperscale data center moratorium",
+    "b": "Commissioners authorized a public hearing on a pause for hyperscale data centers. Its length would track a state work group's study. No moratorium has been adopted yet.",
+    "s": [
+      [
+        "Southern Maryland Chronicle",
+        "https://southernmarylandchronicle.com/2026/12/09/st-marys-sets-jan-26-hearing-on-data-center-pause/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed county pause on hyperscale projects, hearing scheduled",
+    "pl": [
+      [
+        "St. Mary's County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-14T03:35:24.856Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "VA",
+    "w": "Spotsylvania supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Spotsylvania supervisors move to more than triple data center equipment tax",
+    "b": "Supervisors agreed without a vote to prepare a rise in the data center equipment tax from $1.25 to $4 per $100, for approval in early 2027, and to drop data centers as a targeted industry. An Amazon agreement locks $1.25 through 2051.",
+    "s": [
+      [
+        "Fredericksburg Free Press",
+        "https://www.fredericksburgfreepress.com/2026/12/10/spotsylvania-board-of-supervisors-exploring-major-increase-to-data-center-tax-rate/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed tax rise on data center equipment, not yet adopted, county-wide",
+    "pl": [
+      [
+        "Spotsylvania County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-14T03:35:24.894Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "AK",
+    "w": "Alaska DNR commissioner",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Alaska stays 6,800-acre AIDEA land transfer near Houston to review challenges",
+    "b": "DNR Commissioner Crowther granted 13 requests to reconsider the no-cost transfer of about 6,800 acres to AIDEA, whose application listed data centers. Challengers include the Mat-Su Borough and five senators; the Legislature also ordered an AIDEA audit.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaskanews.com/c/alaska-news/deadline-passes-with-no-posted-ruling-on-challenges-to-houston-land-transfer"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "i",
+    "iw": "Land transfer for possible data centers put on hold pending review",
+    "pl": [
+      [
+        "Matanuska-Susitna Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-14T03:35:25.827Z"
   },
   {
     "d": "2026-12-07",
