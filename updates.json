@@ -475,6 +475,45 @@
     "added": "2026-12-10T02:45:09.429Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "KS",
+    "w": "Osawatomie City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Osawatomie council holds special meeting Dec. 15 on Project Catalyst data center rezoning",
+    "b": "The council called a special meeting to take public comment on rezoning and a site plan for the 300-acre Project Catalyst campus, after planners advanced it in late November. Council approval could come as early as that meeting.",
+    "s": [
+      [
+        "KSHB",
+        "https://www.kshb.com/news/local-news/kansas/miami-county/special-meeting-called-dec-15-for-discussion-of-osawatomie-data-center"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Scheduled council vote on one project's rezoning",
+    "pl": [
+      [
+        "Osawatomie",
+        "city"
+      ],
+      [
+        "Miami County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:02.057Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -622,6 +661,493 @@
     "added": "2026-12-13T04:09:23.886Z"
   },
   {
+    "d": "2026-12-14",
+    "j": "IL",
+    "w": "Jacksonville City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Jacksonville council unanimously passes first reading of 12-month data center moratorium",
+    "b": "Jacksonville aldermen approved first reading of a one-year moratorium on hyperscale and AI data centers, a day after a committee recommended it. A final vote is expected in mid-January; opponents want clearer definitions in the ordinance.",
+    "s": [
+      [
+        "WLDS",
+        "https://wlds.com/moratorium-passes-jax-council-but-data-center-opponents-want-more/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed 12-month city pause, first reading passed, final vote pending",
+    "pl": [
+      [
+        "Jacksonville",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:00.204Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "IL",
+    "w": "Rockford City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Rockford council adopts data center zoning rules 12-2 after two delays",
+    "b": "Rockford aldermen approved a data center zoning text amendment, 12-2, rejecting a 45-day delay for outside environmental review. Opponents wanted a special use permit requirement. The rules do not apply to property Monarch Energy has under contract, where Microsoft is evaluating a site.",
+    "s": [
+      [
+        "Rockford News First",
+        "https://www.rockfordnewsfirst.com/2026/12/15/rockford-city-council-approves-data-center-zoning-regulations-after-protest/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding city zoning standards for data centers, adopted",
+    "pl": [
+      [
+        "Rockford",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:00.686Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "KS",
+    "w": "Shawnee County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Shawnee County planners vote 4-3 against recommending Compass data center permit",
+    "b": "Planning commissioners voted 4-3, near midnight, against recommending a conditional use permit for the Compass data center campus. The recommendation is not binding; the county commission makes the final decision.",
+    "s": [
+      [
+        "WIBW",
+        "https://www.wibw.com/2026/12/15/shawnee-county-planning-commission-votes-against-recommending-data-center-approval/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory vote against one project's permit; county commission still decides",
+    "pl": [
+      [
+        "Shawnee County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:00.876Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "IA",
+    "w": "Sioux City council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Sioux City council passes second reading of data center and crypto mining rules 5-0",
+    "b": "Council approved the second reading of an ordinance setting locations, noise, water, lighting and onsite power standards for data centers and crypto mining. A tribal council member urged a one-year moratorium instead. Final reading is set for Dec. 21.",
+    "s": [
+      [
+        "KTIV",
+        "https://www.ktiv.com/2026/12/15/sioux-city-city-council-approves-second-reading-data-center-crypto-mining-ordinance/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting and noise rules, not yet final",
+    "pl": [
+      [
+        "Sioux City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:01.649Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "TX",
+    "w": "Eastland County Commissioners Court",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Eastland County approves 10-year tax break for proposed OpenAI-named data center campus",
+    "b": "Commissioners approved a 10-year, 100% county property tax abatement per phase for a planned two-phase campus, with closed-loop cooling and setbacks. OpenAI says it has signed nothing; the county names East Prairie Ridge Holdings I as developer. Vote count not reported.",
+    "s": [
+      [
+        "Sulat AI & Tech News",
+        "https://news.sulat.com/2026/12/15/openai-eastland-data-centres/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County tax abatement for a specific campus; conditions attached; developer unsigned",
+    "pl": [
+      [
+        "Eastland County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:02.744Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "SC",
+    "w": "Spartanburg County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Spartanburg County gives final approval to three AIB data centers",
+    "b": "Council approved the third and final reading for three AIB Data Centers projects at Moore Duncan Highway and Anderson Mill Road, voting yes after a roughly four-hour meeting. A fourth project on Jones Road still needs a final reading.",
+    "s": [
+      [
+        "FOX Carolina",
+        "https://www.foxcarolina.com/2026/12/15/spartanburg-county-council-approves-3-data-centers-sweeping-unanimous-vote/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final approval of specific data center projects in a county with a pause",
+    "pl": [
+      [
+        "Spartanburg County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:03.295Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "NC",
+    "w": "Cumberland County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Cumberland County extends data center moratorium six months at special meeting",
+    "b": "Commissioners voted on the eve of expiration to extend the June data center moratorium about six months, to June 2027, while a zoning ordinance is drafted. The attorney said it could end early once the ordinance is adopted.",
+    "s": [
+      [
+        "WRAL",
+        "https://www.wral.com/news/local/cumberland-county-public-input-data-center-december-2026/"
+      ],
+      [
+        "CBS17",
+        "https://www.cbs17.com/news/local-news/cumberland-county-news/cumberland-county-commissioners-extend-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "County-wide temporary moratorium extended, in force",
+    "pl": [
+      [
+        "Cumberland County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:03.988Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "VA",
+    "w": "Botetourt County Circuit Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "disclosure"
+    ],
+    "t": "Judge limits Google Botetourt site to stabilization work pending new public hearing",
+    "b": "At a Fincastle hearing the judge ruled the developer may do only stabilization work until the county holds a public hearing and vote curing its open-meetings violation. The board considers a Dec. 28 hearing on an amended agreement.",
+    "s": [
+      [
+        "Cardinal News",
+        "https://cardinalnews.org/2026/12/14/botetourt-moves-toward-do-over-public-hearing-on-data-center-agreement/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 1,
+    "du": "s",
+    "rl": "d",
+    "iw": "Court order restricts one project's site work until a hearing",
+    "pl": [
+      [
+        "Botetourt County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:04.133Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "TN",
+    "w": "Shelby County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Shelby County commissioners pass second reading of data center moratorium",
+    "b": "Commissioners passed the second of three readings of a temporary ban on new data centers in unincorporated areas. The third and final reading is expected in mid-January, while permanent water, power and noise rules wait on talks with Memphis.",
+    "s": [
+      [
+        "Action News 5",
+        "https://www.actionnews5.com/2026/12/15/shelby-county-commission-hold-second-reading-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Moratorium advancing but not yet adopted",
+    "pl": [
+      [
+        "Shelby County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:06.431Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "MS",
+    "w": "Panola County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Panola County supervisors reject 180-day data center moratorium, 3-2",
+    "b": "Supervisors voted down a petition-backed 180-day moratorium proposed by a local farmer, who cited nearly 900 signatures. The county is weighing a rezoning of thousands of farm acres into an industrial park that could host large data centers.",
+    "s": [
+      [
+        "Action News 5",
+        "https://www.actionnews5.com/2026/12/15/panola-county-supervisors-vote-down-data-center-moratorium-request/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed pause failed, so no restriction took effect",
+    "pl": [
+      [
+        "Panola County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:07.035Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "SC",
+    "w": "Beaufort County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Beaufort County passes second reading of two-year data center pause, 8-3",
+    "b": "Council advanced an ordinance pausing certain data center applications for two years while impacts are studied; it can end early if rules are adopted. A third reading, date not set, is required.",
+    "s": [
+      [
+        "WTOC",
+        "https://www.wtoc.com/2026/12/15/beaufort-county-advances-2-year-data-center-pause/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Two-year pause passed second of three readings, not yet adopted",
+    "pl": [
+      [
+        "Beaufort County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:07.136Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "MT",
+    "w": "Missoula City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Missoula council adopts two-year zoning moratorium on heavy industrial uses including data centers",
+    "b": "The full council followed a unanimous committee recommendation and approved a two-year pause on heavy industrial zoning, which is the only zoning that allows data centers. The city has no such land today. Staff will study rules; state legislators could override in 2027.",
+    "s": [
+      [
+        "KPAX",
+        "https://www.kpax.com/news/local-news/missoula-city-council-approves-business-disclosure-heavy-industrial-use-moratorium"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Two-year pause on the zoning data centers need, in force citywide",
+    "pl": [
+      [
+        "Missoula",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:08.155Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "WY",
+    "w": "Cheyenne City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Cheyenne council postpones final vote on construction and data center land-use rules to Dec. 28",
+    "b": "After a stack of late amendments, the council attached the committee substitute but delayed the full ordinance vote. One ordinance would define data centers as a formal land use. Public Service Committee will review the amendments first.",
+    "s": [
+      [
+        "Cap City News",
+        "https://capcity.news/community/city/2026/12/14/amid-flurry-of-newly-proposed-amendments-city-council-postpones-approval-of-construction-rule-changes/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Pending land-use rules defining and regulating data centers; final vote delayed",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:08.420Z"
+  },
+  {
+    "d": "2026-12-13",
+    "j": "US",
+    "w": "Building trades unions",
+    "lv": "federal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Building trades unions warn 2028 Democrats against backing data center bans",
+    "b": "Sheet Metal Workers and Iron Workers officials said they would not back candidates who support data center bans, citing construction jobs. A union-backed alliance with developers cites a poll showing 61% prefer responsible development to bans.",
+    "s": [
+      [
+        "Axios via Yahoo News",
+        "https://www.yahoo.com/news/politics/articles/unions-warn-dems-weighing-2028-224008119.html"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Labor pushback against moratorium politics; talk only, favors building",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-15T09:50:59.515Z"
+  },
+  {
     "d": "2026-12-11",
     "j": "MO",
     "w": "St. Louis Board of Aldermen",
@@ -690,6 +1216,36 @@
     ],
     "auto": true,
     "added": "2026-12-13T04:09:25.962Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "US",
+    "w": "Trump administration",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Administration offers over 47,000 acres of federal land for AI data centers",
+    "b": "CNN's tally counts more than 47,000 acres of military bases, former nuclear sites and public lands identified for AI data center leasing. BLM is reviewing two dozen or more lease applications, and leasing still requires federal review.",
+    "s": [
+      [
+        "ABC Columbia (CNN)",
+        "https://www.abccolumbia.com/2026/12/11/nuclear-sites-offered-to-data-centers/"
+      ]
+    ],
+    "im": 2,
+    "ef": "fast",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Federal land offered to speed data center siting; leasing still pending review",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-15T09:50:59.850Z"
   },
   {
     "d": "2026-12-10",
@@ -1368,6 +1924,41 @@
     ],
     "auto": true,
     "added": "2026-12-14T03:35:24.873Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "NJ",
+    "w": "Lacey Township Committee",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Lacey Township committee votes 3-2 to prohibit data centers in all zones",
+    "b": "After planning board review, Ocean County's Lacey Township committee adopted its townwide data center ban on second reading, 3-2. Two members worried about lawsuit exposure and the Oyster Creek site. Use variances remain possible through the zoning board.",
+    "s": [
+      [
+        "Lacey Patch",
+        "https://patch.com/new-jersey/lacey/data-center-ban-approved-lacey"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent townwide prohibition adopted in all zones",
+    "pl": [
+      [
+        "Lacey Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:02.305Z"
   },
   {
     "d": "2026-12-09",
@@ -2098,6 +2689,35 @@
     ],
     "auto": true,
     "added": "2026-12-14T03:35:25.102Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "AK",
+    "w": "AIDEA board, new governor",
+    "lv": "state",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "siting"
+    ],
+    "t": "New AIDEA board pauses all discretionary action to review recent data center and other investments",
+    "b": "Alaska's reconstituted development authority named a new director and, per the governor's office, paused discretionary actions while it reviews approvals made late in the prior administration, including data center and nuclear startup investments. Lending continues.",
+    "s": [
+      [
+        "Alaska Public Media",
+        "https://alaskapublic.org/news/politics/alaska-legislature/2026-12-10/new-aidea-head-pledges-transparency-we-can-no-longer-do-business-in-the-dark"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "i",
+    "iw": "Open-ended agency freeze touching data center investments; no stated length",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-15T09:51:08.722Z"
   },
   {
     "d": "2026-12-08",
@@ -5037,6 +5657,41 @@
     ],
     "auto": true,
     "added": "2026-12-12T05:34:05.009Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "NJ",
+    "w": "Hopewell Township Committee",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Hopewell Township, Mercer County, unanimously adopts ban on data centers in all zoning districts",
+    "b": "The township committee finalized the ordinance introduced Nov. 9, barring data centers in every zoning district. Officials cited electricity and water use, noise and infrastructure demands, and the vote followed support from residents and environmental groups.",
+    "s": [
+      [
+        "MercerMe via NewsBreak",
+        "https://www.newsbreak.com/news/5065635084438-hopewell-township-unanimously-adopts-ban-on-data-centers"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent townwide prohibition adopted unanimously",
+    "pl": [
+      [
+        "Hopewell Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-15T09:51:02.443Z"
   },
   {
     "d": "2026-12-06",
@@ -8399,6 +9054,36 @@
     ],
     "auto": true,
     "added": "2026-12-12T05:34:05.354Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "MO",
+    "w": "Sen. Lori Rook",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Missouri Senate bill would halt large data center construction statewide until 2030",
+    "b": "Prefiled Senate Bill 73 would bar construction of data centers drawing 10 MW or more through Aug. 28, 2030, stop work on projects under construction, and allow penalties up to $1 million a day. It has an emergency clause and has not passed.",
+    "s": [
+      [
+        "KMBC",
+        "https://www.kmbc.com/article/missouri-data-center-construction-moratorium-senate-bill-73-2030/74702871"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "l",
+    "rl": "d",
+    "iw": "Introduced statewide moratorium on 10 MW+ projects through 2030",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-15T09:51:01.463Z"
   },
   {
     "d": "2026-11-30",
