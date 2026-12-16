@@ -266,6 +266,76 @@
     "added": "2026-12-09T10:27:17.551Z"
   },
   {
+    "d": "2026-12-16",
+    "j": "NY",
+    "w": "Lansing Town Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Lansing board to vote on rescinding its disputed data center ban",
+    "b": "After a developer-led landowner protest petition put the 3-2 November ban in limbo, the board scheduled a Dec. 16 vote to rescind it. TeraWulf would then need to submit a revised site plan.",
+    "s": [
+      [
+        "Ithaca Voice",
+        "https://ithacavoice.org/2026/12/town-of-lansing-set-to-rescind-data-center-ban/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Scheduled repeal of a ban clears path for a specific project",
+    "pl": [
+      [
+        "Lansing",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:48.950Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "WA",
+    "w": "Snohomish County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Snohomish County council extends data center pause six months, to about June 2027",
+    "b": "The council unanimously extended its emergency data center moratorium in unincorporated areas by six months, ahead of the Dec. 24 expiry. State law allows renewals in six-month steps after a hearing and findings. A councilman has floated a permanent ban.",
+    "s": [
+      [
+        "Lynnwood Times",
+        "https://lynnwoodtimes.com/2026/12/16/data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "County pause extended six months, in force immediately",
+    "pl": [
+      [
+        "Snohomish County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:52.175Z"
+  },
+  {
     "d": "2026-12-15",
     "j": "ND",
     "w": "Mandan voters",
@@ -749,6 +819,383 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-16T05:49:35.408Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "US",
+    "w": "PJM / FERC",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "PJM capacity auction closes after FERC declines to expedite states' delay complaint",
+    "b": "PJM's 2029/30 auction ran Dec. 9-15 under a price cap after FERC would not fast-track five states' complaint over data center load in the forecast. Advocates say costs could rise $5-10 billion; results due Dec. 22.",
+    "s": [
+      [
+        "WYPR",
+        "https://www.wypr.org/wypr-news/2026-12-15/pjm-closes-power-auction-for-maryland-mid-atlantic-states-hope-feds-still-curb-data-center-costs"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "m",
+    "rl": "i",
+    "iw": "Grid auction costs tied to data center demand forecast",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T21:00:45.569Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "IL",
+    "w": "Champaign City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Champaign council passes 12-month pause on data centers over 10 MW",
+    "b": "The Champaign council unanimously approved a yearlong moratorium suspending new permits for data center projects larger than 10 megawatts, giving staff time to study impacts and draft zoning rules. Smaller projects remain subject to existing requirements.",
+    "s": [
+      [
+        "IPM Newsroom",
+        "https://ipmnewsroom.org/champaign-city-council-approves-one-year-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Citywide one-year pause on permits for large data centers, adopted",
+    "pl": [
+      [
+        "Champaign",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:45.903Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "SD",
+    "w": "Let Sioux Falls Vote",
+    "lv": "local",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "siting",
+      "water",
+      "disclosure"
+    ],
+    "t": "Sioux Falls group unveils data center ordinances, threatens petition if council balks",
+    "b": "Let Sioux Falls Vote announced three proposed ordinances limiting hyperscale data centers: siting bans, a 20,000-gallon daily water cap, noise limits and disclosure. It wants the council to adopt them in full or may petition. A councilor opposes an all-or-none approach.",
+    "s": [
+      [
+        "Dakota Free Press",
+        "https://dakotafreepress.com/2026/12/16/sioux-falls-data-center-watchdogs-propose-detailed-ordinances-regulating-power-water-transparency/"
+      ],
+      [
+        "SDPB",
+        "https://www.sdpb.org/politics/2026-12-15/communities-across-south-dakota-facing-questions-on-data-center-regulations"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Citizen proposal, not adopted; would impose binding limits on hyperscale sites in the city",
+    "pl": [
+      [
+        "Sioux Falls",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:46.782Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "IA",
+    "w": "Kossuth County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Kossuth County supervisors pass first reading of six-month data center moratorium",
+    "b": "Kossuth County supervisors approved the first of three readings of an ordinance pausing processing of data center applications for six months. The county's zoning rules are dated. A second reading is expected the following week.",
+    "s": [
+      [
+        "KLGA Algona Radio",
+        "https://algonaradio.com/2026/12/16/supervisors-approve-1st-reading-of-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month pause, adopted only on first reading so far",
+    "pl": [
+      [
+        "Kossuth County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:47.229Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "MD",
+    "w": "Calvert County Commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Calvert commissioners extend data center site-plan freeze to August 2028",
+    "b": "The newly sworn-in board extended the county's data center site-plan moratorium by about 18 months, to Aug. 28, 2028, to allow a study and text amendments. A separate countywide ban amendment goes before the planning commission next.",
+    "s": [
+      [
+        "The BayNet",
+        "https://thebaynet.com/calvert-county-votes-to-extend-data-center-moratorium-to-august-2028/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Extends an in-force freeze on data center site plans about two years",
+    "pl": [
+      [
+        "Calvert County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:48.740Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "TX",
+    "w": "Guadalupe County Commissioners Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Guadalupe County ends tax abatement deal for Palomino Alpha data center at developer's request",
+    "b": "Commissioners ended the abatement agreement for a planned campus of about 942 acres near Zorn after the company asked. No taxes had been abated, and the company can still build. A residents' lawsuit challenges the county's approvals.",
+    "s": [
+      [
+        "Seguin Today",
+        "https://seguintoday.com/2026/12/16/guadalupe-county-ends-palomino-alpha-tax-abatement-agreement-data-center-project-could-still-move-forward/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Incentive withdrawn by developer; project itself not blocked",
+    "pl": [
+      [
+        "Guadalupe County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:49.439Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "GA",
+    "w": "Georgia Public Service Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Georgia regulators make largest power customers cover more fuel costs they cause",
+    "b": "The commission approved a stipulated agreement with Georgia Power under which its largest customers, such as data centers, pay for new gas transportation and storage costs tied to their load, effective Jan. 1. Base rates stay frozen through 2028.",
+    "s": [
+      [
+        "Utility Dive",
+        "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Adopted fuel-cost allocation to large loads, effective next month, one utility",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T21:00:50.468Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AZ",
+    "w": "Pima County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Pima supervisors adopt new data center zoning rules 4-1 with half-mile setbacks",
+    "b": "Rules for data centers over 25,000 sq ft or 20 MW require closed-loop cooling, half-mile buffers from homes, schools and hospitals, noise limits, water reporting and cleanup plans. They take effect 31 days after adoption; the board will revisit within a year.",
+    "s": [
+      [
+        "KOLD",
+        "https://www.kold.com/2026/12/16/pima-county-supervisors-approve-new-data-center-rules/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, cooling and noise limits adopted county-wide, not yet in effect.",
+    "pl": [
+      [
+        "Pima County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:51.074Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AZ",
+    "w": "Marana town council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Marana approves deal letting developer skip rezoning for data center, ending $350M claim",
+    "b": "The council approved a settlement waiving some development rules for TMR Investors; the developer drops its Prop 207 compensation claim, caps industrial groundwater use, adds rainwater harvesting and pays $4 million for infrastructure. It lets a development plan be filed, but doesn't approve construction.",
+    "s": [
+      [
+        "KOLD",
+        "https://www.kold.com/2026/12/16/marana-town-council-approves-data-center-agreement-amid-350-million-compensation-claim/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Clears a specific project's path via settlement, with water limits.",
+    "pl": [
+      [
+        "Marana",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:51.494Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "CO",
+    "w": "Adams County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Adams County, Colorado adopts data center moratorium through September 2027",
+    "b": "Commissioners paused submission and approval of data center applications in unincorporated Adams County through Sept. 1, 2027, unless rules take effect sooner. No applications were pending. Draft regulations are expected for review in June 2027.",
+    "s": [
+      [
+        "Adams County government",
+        "https://adamscountyco.gov/about-adams-county/news/adams-county-adopts-temporary-moratorium-on-data-center-facilities/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Temporary county-wide freeze on applications, nine months.",
+    "pl": [
+      [
+        "Adams County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:52.068Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AK",
+    "w": "AIDEA board",
+    "lv": "state",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "Alaska's new AIDEA board drops bid for 6,800-acre land transfer near Houston",
+    "b": "The board voted 7-0 to withdraw the application for a no-cost transfer of about 6,800 acres near Houston, after the new director found no justification. Over 2,300 comments, mostly opposed, a borough objection and a lawsuit preceded it.",
+    "s": [
+      [
+        "The Alaska Story",
+        "https://thealaskastory.com/aideas-new-board-drops-bid-for-no-cost-land-transfer-near-houston/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Industrial park land bid tied to data centers withdrawn",
+    "pl": [
+      [
+        "Matanuska-Susitna Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:52.431Z"
   },
   {
     "d": "2026-12-14",
@@ -1462,6 +1909,40 @@
     ],
     "auto": true,
     "added": "2026-12-16T05:49:33.364Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "TN",
+    "w": "Dyer County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Dyer County commissioners reject and table proposed data center safeguards",
+    "b": "Commissioners voted 12-8 against a motion on a resolution setting safeguards for potential data centers, then tabled it. Planning staff said it would not open the door to all data centers; residents raised worries.",
+    "s": [
+      [
+        "Action News 5",
+        "https://www.actionnews5.com/2026/12/15/dyer-county-commissioners-vote-against-proposed-data-center-regulations/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed siting safeguards failed and were tabled",
+    "pl": [
+      [
+        "Dyer County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:49.737Z"
   },
   {
     "d": "2026-12-13",
@@ -2477,6 +2958,78 @@
     "added": "2026-12-16T05:49:37.783Z"
   },
   {
+    "d": "2026-12-10",
+    "j": "MO",
+    "w": "Hazelwood Plan Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Hazelwood plan commission unanimously recommends one-year data center moratorium",
+    "b": "Hazelwood's plan commission backed a one-year pause on new data center development, sending it to the city council, which earlier delayed the vote. The NAACP chapter supports it. The city plans a public forum on Jan. 13.",
+    "s": [
+      [
+        "KTVI Fox 2 (via Yahoo News)",
+        "https://www.yahoo.com/news/articles/hazelwood-data-center-moratorium-awaits-131021075.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Recommended one-year pause, still needs council vote",
+    "pl": [
+      [
+        "Hazelwood",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:46.904Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "KY",
+    "w": "Kentucky Economic Development Finance Authority",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Kentucky board preliminarily approves first state sales tax break for a data center",
+    "b": "KEDFA granted DECA Companies a projected $1 billion sales tax break for a $9.6 billion hyperscale campus on the Carroll-Gallatin line. Approval is preliminary; DECA has 180 days to sign benefits and end-user agreements. Beshear opposes data center incentives; lawmakers eye scaling it back.",
+    "s": [
+      [
+        "Kentucky Lantern via Yahoo News",
+        "https://www.yahoo.com/news/politics/articles/ky-economic-incentive-board-gives-202903762.html"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 2,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Preliminary state tax incentive for one named campus",
+    "pl": [
+      [
+        "Carroll County",
+        "county"
+      ],
+      [
+        "Gallatin County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:50.603Z"
+  },
+  {
     "d": "2026-12-09",
     "j": "PA",
     "w": "Hanover Township supervisors",
@@ -3234,6 +3787,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-15T09:51:08.722Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "AZ",
+    "w": "Cochise County planning commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Cochise planners approve SpaceX's $50B data center permit 7-2 with net-zero water condition",
+    "b": "After a nine-hour hearing, the commission approved a special use permit for SpaceX's 6-gigawatt campus near Apache Generating Station, barring evaporative cooling and requiring net-zero water. Opponents say they will appeal to the Board of Supervisors within 15 days.",
+    "s": [
+      [
+        "AZPM",
+        "https://www.azpm.org/datacenters/2026-12-11/this-is-the-place-spacex-data-center-moves-forward-in-cochise-county"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one named project, with water conditions; appeal possible.",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:50.831Z"
   },
   {
     "d": "2026-12-08",
@@ -4593,6 +5181,70 @@
     ],
     "auto": true,
     "added": "2026-12-16T05:49:37.316Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "US",
+    "w": "CNBC national poll",
+    "lv": "federal",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting"
+    ],
+    "t": "CNBC poll: 67% of voters oppose an AI data center within 10 miles",
+    "b": "CNBC's Dec. 4-8 survey of 1,000 registered voters found 67% oppose an AI data center within 10 miles of home, up 4 points from October.",
+    "s": [
+      [
+        "Briefs (CNBC poll report)",
+        "https://www.briefs.co/news/u-s-voters-skeptical-on-ai-split-on-holiday-spending-cnbc-po/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll majority opposes nearby data centers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T21:00:45.737Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "CA",
+    "w": "Fremont City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Fremont council adopts data center standards ordinance 6-1, requiring conditional use permits",
+    "b": "Fremont's council voted 6-1 for an ordinance limiting data centers to zones meeting residential separation rules and requiring a conditional use permit plus any CEQA review. It takes effect 30 days after adoption; one member wanted more public input.",
+    "s": [
+      [
+        "Tri-City Voice",
+        "https://tricityvoice.com/fremont-city-council-approves-data-center-ordinance/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting and permit conditions, effective in 30 days",
+    "pl": [
+      [
+        "Fremont",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T21:00:52.610Z"
   },
   {
     "d": "2026-12-07",
