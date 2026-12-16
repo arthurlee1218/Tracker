@@ -69,6 +69,40 @@
     "added": "2026-12-05T20:09:56.170Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "MA",
+    "w": "Weymouth Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Weymouth council keeps data center freeze hearing open to Dec. 21",
+    "b": "The council voted 10-0 to continue its hearing on the mayor's 12-month data center moratorium, extendable six months, to Dec. 21, pending a Planning Board recommendation. Residents who spoke wanted a permanent ban.",
+    "s": [
+      [
+        "South Shore News",
+        "https://www.southshore.news/p/weymouth-town-council-continues-data"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed 12-month local freeze, hearing continued",
+    "pl": [
+      [
+        "Weymouth",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:31.430Z"
+  },
+  {
     "d": "2026-12-17",
     "j": "MN",
     "w": "Minneapolis council",
@@ -512,6 +546,209 @@
     ],
     "auto": true,
     "added": "2026-12-15T09:51:02.057Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "OH",
+    "w": "Ohio Senate Energy Committee",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "disclosure",
+      "water",
+      "cost"
+    ],
+    "t": "Ohio Senate committee revives HB 646 with 50% tax break, NDA ban and water rules",
+    "b": "A Senate Energy Committee substitute would restore the data center sales tax break at 50% with offset or brownfield conditions, cap local abatements at 50%, ban local officials' NDAs and regulate water use. Lawmakers face a year-end adjournment; Democrats and the incoming governor want more.",
+    "s": [
+      [
+        "Statehouse News Bureau",
+        "https://www.statenews.org/government-politics/2026-12-15/ohio-lawmakers-revive-data-center-bill-that-solidifies-tax-incentives"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Bill restores tax break at half rate with limits; not yet passed",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T05:49:29.508Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "MI",
+    "w": "Michigan State Tax Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Michigan tax commission approves 12-year property tax exemption for Oracle's Saline Township data center",
+    "b": "The commission approved the exemption for Oracle's data center, known as The Barn, over objections from residents and an Ypsilanti Township official. A commissioner said Oracle followed every required step, so approval was required.",
+    "s": [
+      [
+        "WEMU",
+        "https://www.wemu.org/wemu-news/2026-12-15/michigan-state-tax-commission-approves-exemption-for-saline-township-data-center"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Final state approval of a 12-year tax break for one project",
+    "pl": [
+      [
+        "Saline Township",
+        "township"
+      ],
+      [
+        "Washtenaw County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:30.151Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "ND",
+    "w": "Mandan voters",
+    "lv": "local",
+    "k": "action",
+    "st": "ballot",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Mandan voters back ban on data centers of 25 MW or more, about 80% unofficial",
+    "b": "In a special election on a citizen-petition measure, roughly 80% of just under 4,000 ballots counted favored restricting data centers of 25 MW or more. Results are unofficial until the canvassing board certifies Dec. 22. The mayor said the city respects the voters' decision.",
+    "s": [
+      [
+        "Hyperlocal Loop",
+        "https://hyperlocalloop.com/mandan-special-election-measure-passes-with-80-support/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 2,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Voter-approved permanent ban on large data centers in one city, not yet certified",
+    "pl": [
+      [
+        "Mandan",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:30.736Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "NC",
+    "w": "Greensboro City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Greensboro widens data center pause to all sizes and extends it to August 2027",
+    "b": "Council voted 7-0, with one recusal, to extend its moratorium to Aug. 17, 2027 and cover data centers of any size, not just those over 10 MW. It applies in city limits and extraterritorial jurisdiction while staff draft rules and review water capacity.",
+    "s": [
+      [
+        "WXII 12",
+        "https://www.wxii12.com/article/greensboro-data-center-moratorium-extended-december-2026/74714083"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Citywide pause in force on all data centers for about eight months",
+    "pl": [
+      [
+        "Greensboro",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:31.701Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "VA",
+    "w": "Botetourt County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "disclosure"
+    ],
+    "t": "Botetourt schedules do-over hearing on Google data center deal and starts appeal",
+    "b": "After a judge voided the county's Google agreement for open-meetings violations, supervisors voted 4-1 to hold a new public hearing Dec. 28 and unanimously began appealing the ruling. The judge limits site work to stabilization meanwhile.",
+    "s": [
+      [
+        "Cardinal News",
+        "https://cardinalnews.org/2026/12/15/botetourt-board-sets-date-for-new-public-hearing-on-data-center-project/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Scheduled rehearing and appeal; outcome could revive or kill the project",
+    "pl": [
+      [
+        "Botetourt County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:31.828Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "GA",
+    "w": "Georgia Public Service Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Georgia regulators make data centers pay more of the fuel costs they cause",
+    "b": "The commission voted to make Georgia Power's largest customers, including data centers, pay for added fuel cost categories such as gas pipeline reservation fees and biomass as incurred. Advocates say a full rate case on data center costs is still pending.",
+    "s": [
+      [
+        "Southern Environmental Law Center",
+        "https://www.selc.org/press-release/georgia-regulators-require-data-centers-to-pay-for-additional-categories-of-fuel-costs/"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Adds fuel cost allocation to large loads in Georgia Power territory",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T05:49:35.408Z"
   },
   {
     "d": "2026-12-14",
@@ -1118,6 +1355,115 @@
     "added": "2026-12-15T09:51:08.420Z"
   },
   {
+    "d": "2026-12-14",
+    "j": "MN",
+    "w": "Fridley City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Fridley council backs one-year data center moratorium on first reading, doubling staff's proposal",
+    "b": "Council voted unanimously on first reading, extending the proposed pause from six to twelve months while a $4.8 billion East River Road proposal is pending. Second reading and final vote are set for Jan. 4; the pause would take effect 15 days later.",
+    "s": [
+      [
+        "ABC Newspapers (Hometown Source)",
+        "https://www.hometownsource.com/abc_newspapers/fridley-approves-first-reading-of-data-center-moratorium/article_1705f5f9-6e32-4bdc-83a9-c6a3a1eef49d.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed 12-month city pause passed first reading; final vote pending",
+    "pl": [
+      [
+        "Fridley",
+        "city"
+      ],
+      [
+        "Anoka County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:28.844Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "MO",
+    "w": "Springfield City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Springfield council approves data center definitions with three size tiers, one member opposed",
+    "b": "Council passed a substitute bill defining data centers as large (over 25 MW), medium (5 to 25 MW) or micro (under 5 MW) and separating telecom facilities. Planning commission takes up regulations Jan. 14, with a council vote expected Feb. 9, before the pause ends Feb. 24.",
+    "s": [
+      [
+        "KSMU",
+        "https://www.ksmu.org/news/2026-12-15/springfield-city-council-approves-data-center-definitions-bill"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Definitions set up later binding siting rules; adopted but rules not yet written",
+    "pl": [
+      [
+        "Springfield",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:30.902Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "SC",
+    "w": "Spartanburg County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Spartanburg County gives final approval to three Tyger River data center agreements",
+    "b": "Council unanimously gave final approval to three AIB data centers, about 160 MW combined, at Tyger River Industrial Park despite resident opposition. A fourth Jones Road project advanced on second reading.",
+    "s": [
+      [
+        "GSM Global",
+        "https://gsmglobalnews.com/article/d20261214-sub12692-spartanburgdc1.html"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final approval of specific data center agreements",
+    "pl": [
+      [
+        "Spartanburg County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:33.364Z"
+  },
+  {
     "d": "2026-12-13",
     "j": "US",
     "w": "Building trades unions",
@@ -1146,6 +1492,35 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-15T09:50:59.515Z"
+  },
+  {
+    "d": "2026-12-12",
+    "j": "WV",
+    "w": "Nscale, Mason County project",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting"
+    ],
+    "t": "Nscale slows construction at Mason County data center while seeking financing",
+    "b": "The company says financing is taking longer than expected and expects permanent funding in about 90 days. A local delegate said he is not worried the project will fail. Work is slowed, not stopped.",
+    "s": [
+      [
+        "WSAZ",
+        "https://www.wsaz.com/2026/12/14/state-lawmaker-weighs-nscale-slows-data-center-construction-while-it-seeks-financing/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Market-driven slowdown, not a government action",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T05:49:35.699Z"
   },
   {
     "d": "2026-12-11",
@@ -1246,6 +1621,70 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-15T09:50:59.850Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "TX",
+    "w": "Texas PUC",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "Texas regulators approve Amazon's 1,200 MW Comanche Peak data center with curtailment conditions",
+    "b": "The Public Utility Commission approved Amazon's co-located load at the Comanche Peak nuclear plant, keeping six ERCOT conditions, including full curtailment within 30 minutes of a grid emergency. Conditions get reviewed after 36 to 60 months.",
+    "s": [
+      [
+        "Energy News Beat",
+        "https://energynewsbeat.co/ai/texas-puc-approves-amazons-1200-mw-data-center-deal-at-the-comanche-peak-nuclear-plant/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one project, with binding curtailment conditions attached.",
+    "pl": [
+      [
+        "Somervell County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:31.604Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "CO",
+    "w": "Colorado PUC",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "Colorado regulators informally back Xcel large-load tariff, tightening it to 25 MW and 15-year contracts",
+    "b": "After three days of deliberation, commissioners informally agreed to cut the trigger from 50 to 25 megawatts, raise demand charges, require 15-year contracts with exit fees, and add an optional 90% carbon-free tariff. A written order and a 90-day working group follow.",
+    "s": [
+      [
+        "CBS Colorado",
+        "https://www.cbsnews.com/colorado/news/colorado-public-utilities-commission-xcel-large-load-tariff-rate-class/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Utility tariff adds minimum bills and exit fees for big loads; order still pending",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T05:49:37.208Z"
   },
   {
     "d": "2026-12-10",
@@ -1959,6 +2398,83 @@
     ],
     "auto": true,
     "added": "2026-12-15T09:51:02.305Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "PA",
+    "w": "Lehman Township supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Lehman Township, Pike County, tightens data center rules 3-0",
+    "b": "Supervisors unanimously approved updates to the township's 2025 data center ordinance after a hearing, setting sound limits, power demand and financial security requirements and putting the burden on applicants to prove compliance.",
+    "s": [
+      [
+        "WNEP/Fox56",
+        "https://fox56.com/newsletter-daily/lehman-twp-supervisors-approve-proposed-data-center-ordinance-updates"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding local siting conditions adopted",
+    "pl": [
+      [
+        "Lehman Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:31.559Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "NV",
+    "w": "Truckee Meadows regional board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Truckee Meadows regional board delays vote on data center rules after 24-hour review window draws protest",
+    "b": "The board tabled recommendations that would confine data centers over 20 MW to industrial land with buffers from homes, schools and waterways. Over 90% of commenters wanted a moratorium or ban. A special public-comment meeting is planned for January.",
+    "s": [
+      [
+        "Yahoo News (syndicated)",
+        "https://www.yahoo.com/news/us/articles/nevada-board-delays-data-center-195700110.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed siting limits, not yet adopted, across Reno, Sparks and Washoe",
+    "pl": [
+      [
+        "Washoe County",
+        "county"
+      ],
+      [
+        "Reno",
+        "city"
+      ],
+      [
+        "Sparks",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:37.783Z"
   },
   {
     "d": "2026-12-09",
@@ -4044,6 +4560,41 @@
     "added": "2026-12-14T03:35:25.827Z"
   },
   {
+    "d": "2026-12-08",
+    "j": "NV",
+    "w": "Washoe County Commissioner Hill",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "tax"
+    ],
+    "t": "Washoe commissioner Hill urges county moratorium on data centers, citing tax abatements and missing rules",
+    "b": "Alexis Hill said the county lacks data, rule changes and state standards and should not back more data centers until those exist. No duration or vote date was given; the new commission is sworn in Jan. 4 with a 4-1 Democratic majority.",
+    "s": [
+      [
+        "KOLO 8",
+        "https://www.kolotv.com/2026/12/08/hill-calls-washoe-county-commissioners-pass-data-center-moratorium/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Commissioner calls for a pause; no vote scheduled yet",
+    "pl": [
+      [
+        "Washoe County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:37.316Z"
+  },
+  {
     "d": "2026-12-07",
     "j": "NC",
     "w": "Fayetteville City Council",
@@ -5692,6 +6243,74 @@
     ],
     "auto": true,
     "added": "2026-12-15T09:51:02.443Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "SC",
+    "w": "Colleton County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Colleton County unanimously approves fee-in-lieu tax deal for Lighthouse DC campus",
+    "b": "Council approved a fee-in-lieu-of-tax agreement for a 20 MW first phase near I-95 Exit 62, over $600 million in investment. The deal can be revoked if job and investment targets are missed. Residents objected given the county moratorium.",
+    "s": [
+      [
+        "Live 5 News",
+        "https://www.live5news.com/2026/12/08/colleton-county-approves-tax-agreement-600-million-data-center-project/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tax incentive deal for one named campus",
+    "pl": [
+      [
+        "Colleton County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:33.725Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "GA",
+    "w": "Talbot County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Talbot County, Georgia, re-adopts data center zoning rules after court threw out first version",
+    "b": "Commissioners voted 3-1, with one abstention, to allow data centers in industrial zones and by conditional use on qualifying farmland, with rules on noise, lighting and cooling. No project is approved. A judge voided the July version over notice defects.",
+    "s": [
+      [
+        "News Now Georgia",
+        "https://newsnowgeorgia.org/2026/12/08/update-talbot-county-approves-zoning-rules-for-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting standards that also open land to data centers",
+    "pl": [
+      [
+        "Talbot County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-16T05:49:36.044Z"
   },
   {
     "d": "2026-12-06",
@@ -9655,6 +10274,36 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-10T02:45:09.309Z"
+  },
+  {
+    "d": "2026-11-30",
+    "j": "TN",
+    "w": "Rep. Aftyn Behn and Rep. Justin Jones",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Tennessee House Democrats file bills pausing data center tax breaks and banning farmland sites",
+    "b": "HB 27 would pause new data center tax exemption certificates for three years while costs are tracked. HB 24 would bar data centers on farmland. Both sponsors are Democrats in a Republican-supermajority legislature.",
+    "s": [
+      [
+        "WSMV",
+        "https://www.wsmv.com/2026/12/07/tennessee-lawmakers-propose-bills-that-could-slow-growth-data-centers-heres-what-know/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed state limits; long odds in supermajority legislature",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-16T05:49:36.639Z"
   },
   {
     "d": "2026-11-29",
