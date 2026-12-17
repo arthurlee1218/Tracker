@@ -237,6 +237,38 @@
     "added": "2026-12-08T23:24:31.311Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "OH",
+    "w": "Ohio General Assembly",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "water",
+      "cost",
+      "disclosure"
+    ],
+    "t": "Ohio lawmakers send sweeping data center bill to governor, halving sales tax break",
+    "b": "After a late-night session, the House voted 53-40 and the Senate passed a rewritten data center bill. It caps property abatements at 50%, adds water reporting, requires self-supplied power for sales tax breaks and sets a per-megawatt charge. DeWine action not yet reported.",
+    "s": [
+      [
+        "Stay Tuned Sandusky",
+        "https://www.staytunedsandusky.com/p/ohio-lawmakers-send-sweeping-data"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Passed both chambers, awaiting governor; adds costs and conditions statewide",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-17T17:53:00.475Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -500,6 +532,153 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-17T05:13:41.413Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "KS",
+    "w": "De Soto residents' petition",
+    "lv": "local",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "siting"
+    ],
+    "t": "De Soto petition for public vote on data centers certified; city attorney urges denial",
+    "b": "Election officials verified 627 signatures, above the 620 required, for a petition sending any data center approval to a community vote. The city attorney plans to tell the council to reject it because it was not filed as a zoning petition.",
+    "s": [
+      [
+        "KCTV5",
+        "https://www.kctv5.com/2026/12/16/de-soto-data-center-petition-certified-city-attorney-recommend-council-deny-request/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Citizen push for votes on approvals; council may reject it.",
+    "pl": [
+      [
+        "De Soto",
+        "city"
+      ],
+      [
+        "Johnson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:01.344Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "NY",
+    "w": "Lansing Town Board",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Lansing board rescinds its data center and crypto mine ban after landowner protest",
+    "b": "The board voted 4-1 to undo its 3-2 November ban, which a landowner protest had made need four votes. Members floated a one-year moratorium during a zoning rewrite; no hearing is scheduled. A state moratorium still blocks TeraWulf's project.",
+    "s": [
+      [
+        "Fingerlakes1",
+        "https://www.fingerlakes1.com/2026/12/17/lansing-town-board-december-16/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Ban withdrawn before taking effect; moratorium only discussed",
+    "pl": [
+      [
+        "Lansing",
+        "township"
+      ],
+      [
+        "Tompkins County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:01.796Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "NJ",
+    "w": "Newark City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Newark council unanimously passes one-year ban on data centers over 5,000 square feet",
+    "b": "Newark's council voted unanimously for a temporary one-year prohibition on data centers larger than 5,000 square feet. City bodies are to study impacts before it expires.",
+    "s": [
+      [
+        "Patch",
+        "https://patch.com/new-jersey/newarknj/newark-hits-pause-data-centers-temporary-ban"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted one-year moratorium covering one city",
+    "pl": [
+      [
+        "Newark",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:01.981Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "HI",
+    "w": "Hawaii County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Hawaii County Council passes Bill 170, effectively banning hyperscale data centers",
+    "b": "The full council unanimously passed Bill 170, defining hyperscale data centers (5 MW or more) without allowing them in any zoning district, making them de facto prohibited. It now goes to the mayor. A state special-use permit route remains.",
+    "s": [
+      [
+        "Hawaii Tribune-Herald",
+        "https://www.hawaiitribune-herald.com/2026/12/17/hawaii-news/councty-council-passes-ban-on-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 2,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Passed, awaiting mayor; county-wide permanent de facto ban",
+    "pl": [
+      [
+        "Hawaii County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:03.130Z"
   },
   {
     "d": "2026-12-15",
@@ -1612,6 +1791,181 @@
     "added": "2026-12-17T05:13:42.834Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "US",
+    "w": "Warren, Blunt Rochester, Schneider",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "cost"
+    ],
+    "t": "Democrats introduce per-kilowatt-hour excise tax on large AI data centers",
+    "b": "The Tax AI Data Centers Act would charge 10 cents per kWh at facilities of 20 MW or more and 20 cents above 500 MW. Public and university facilities are exempt. A Yale analysis cited by sponsors projects over $440 billion in ten years.",
+    "s": [
+      [
+        "Sen. Elizabeth Warren",
+        "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed national energy-use tax on large AI data centers; just introduced",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-17T17:53:00.089Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "KS",
+    "w": "Osawatomie City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Osawatomie council unanimously approves rezoning for Project Catalyst data center campus",
+    "b": "Council approved industrial rezoning of roughly 280 to 300 acres despite a valid protest petition, which required seven of nine votes. A development agreement and permits are still needed before construction can begin.",
+    "s": [
+      [
+        "KOFO Radio",
+        "https://kofo.com/2026/12/17/oz-approve-zoning-for-data-centers/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Rezoning adopted for one named project; permits still pending.",
+    "pl": [
+      [
+        "Osawatomie",
+        "city"
+      ],
+      [
+        "Miami County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:00.671Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "TX",
+    "w": "Lockhart City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting",
+      "disclosure"
+    ],
+    "t": "Lockhart council gives final approval to data center rules banning evaporative cooling",
+    "b": "Lockhart adopted rules for data centers and crypto-mining sites: closed-loop cooling only, council approval for water service above 25,000 gallons a day, 50-foot tree buffers, and disclosure of power demand and sources. The city says no application prompted it.",
+    "s": [
+      [
+        "Yahoo News (KXAN)",
+        "https://www.yahoo.com/news/articles/lockhart-approves-regulations-data-centers-191757289.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding water, cooling and buffer conditions for data centers in one city",
+    "pl": [
+      [
+        "Lockhart",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:02.105Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AZ",
+    "w": "Pima County Board of Supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Pima County supervisors adopt permanent data center zoning rules 4-1, requiring hearings and closed-loop cooling",
+    "b": "Unincorporated Pima County data centers will need a conditional use permit with hearings before the planning commission and board, closed-loop cooling, noise limits, generator limits and water reporting. It follows a temporary moratorium that ends in January.",
+    "s": [
+      [
+        "Pima County",
+        "https://www.pima.gov/content/news/board-approves-new-rules-for-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding permanent siting, cooling and noise conditions for a county",
+    "pl": [
+      [
+        "Pima County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:02.543Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AK",
+    "w": "AIDEA board",
+    "lv": "state",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "New AIDEA board unanimously withdraws bid for state land near Houston eyed for data centers",
+    "b": "The reconstituted board dropped its request for the Mat-Su land, originally nearly 20,000 acres and cut to 6,800, ending the state's review. The new director cited no specific project, no justification and little community input.",
+    "s": [
+      [
+        "Mat-Su Sentinel",
+        "https://www.matsusentinel.com/aidea-board-cancels-houston-land-transfer-request/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Withdrawn land grab for industrial and data center site; outcome of tracked thread",
+    "pl": [
+      [
+        "Matanuska-Susitna Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:03.247Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -2391,6 +2745,41 @@
     ],
     "auto": true,
     "added": "2026-12-17T05:13:39.327Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "VA",
+    "w": "Appomattox supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "tax"
+    ],
+    "t": "Appomattox approves performance agreement for seven-building AVAIO data center complex",
+    "b": "Supervisors voted 3-2 on a performance agreement for Project Hercules on Route 460, with a $300 million minimum investment and a one-third equipment-tax return. The EDA approved it Dec. 16. Rezonings and permits still need separate votes.",
+    "s": [
+      [
+        "WSET",
+        "https://wset.com/news/local/appomattox-county-eda-approves-new-performance-agreement-for-data-center-project-avaio-land-zoning-money-project-hercules-john-hinkle-appomattox-county-board-of-supervisors-16-december-2026"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tax-sharing deal backing one named data center project",
+    "pl": [
+      [
+        "Appomattox County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:02.398Z"
   },
   {
     "d": "2026-12-13",
@@ -5765,6 +6154,42 @@
     "added": "2026-12-17T05:13:41.472Z"
   },
   {
+    "d": "2026-12-08",
+    "j": "CA",
+    "w": "San Jose City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "water",
+      "siting",
+      "cost"
+    ],
+    "t": "San Jose adopts strict data center standards 10-1, rejecting a new moratorium",
+    "b": "The council set rules for projects of 10 MW or more: renewable power, recycled or low-water cooling, noise and wastewater monitoring, housing and grid fees, labor rules. The vote ended the November approvals pause and took effect immediately.",
+    "s": [
+      [
+        "KQED",
+        "https://www.kqed.org/news/12113263/san-jose-approves-data-center-standards-bucking-moratorium-trend"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding standards and fees in force citywide, not a ban",
+    "pl": [
+      [
+        "San Jose",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T17:53:03.409Z"
+  },
+  {
     "d": "2026-12-07",
     "j": "NC",
     "w": "Fayetteville City Council",
@@ -7481,6 +7906,35 @@
     ],
     "auto": true,
     "added": "2026-12-16T05:49:36.044Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "NV",
+    "w": "Nevada GOED board",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Nevada approves $137 million in tax breaks for four data center projects days before governor change",
+    "b": "The economic development board approved abatements for two Microsoft projects, a Churchill County campus and a Reno facility, the first since Gov. Lombardo's September order. Governor-elect Ford has pledged to pause new data center tax breaks pending audits.",
+    "s": [
+      [
+        "Carson Now",
+        "https://www.carsonnow.org/12/10/2026/nevada-officials-want-to-reform-data-center-tax-breaks-the-state-just-gave-out-137m-more"
+      ]
+    ],
+    "im": 2,
+    "ef": "help",
+    "fo": 3,
+    "rc": 5,
+    "du": "l",
+    "rl": "d",
+    "iw": "Adopted state tax abatements for several named data centers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-17T17:53:02.897Z"
   },
   {
     "d": "2026-12-06",
