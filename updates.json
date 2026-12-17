@@ -103,6 +103,41 @@
     "added": "2026-12-16T05:49:31.430Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "PA",
+    "w": "New Garden Township supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "New Garden Township to hear rewrite of data center zoning standards Dec. 21",
+    "b": "Supervisors will hold a hearing and may adopt an amendment replacing the township's data center rules, keeping them conditional uses in the Enterprise Zone with standards for setbacks, noise, vibration, power and water, and added rules for on-site energy generation.",
+    "s": [
+      [
+        "MyChesCo",
+        "https://www.mychesco.com/a/news/government/new-garden-sets-dec-21-vote-on-data-center-regulations/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding siting and operating standards for data centers in one township.",
+    "pl": [
+      [
+        "New Garden Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:41.030Z"
+  },
+  {
     "d": "2026-12-17",
     "j": "MN",
     "w": "Minneapolis council",
@@ -334,6 +369,137 @@
     ],
     "auto": true,
     "added": "2026-12-16T21:00:52.175Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "OH",
+    "w": "Ohio Senate",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "disclosure"
+    ],
+    "t": "Ohio Senate passes HB 646 data center bill 21-11; House must still concur",
+    "b": "The Senate approved the lame-duck rewrite of HB 646, which cuts new data center tax breaks to 50% and bars officials' NDAs, 21-11. All Democrats and two Republicans opposed. The House has not voted, and the bill dies if it fails to act this session.",
+    "s": [
+      [
+        "Dayton Daily News",
+        "https://www.daytondailynews.com/local/a-mess-ohio-data-center-regulation-bill-sputtering-ohio-lame-duck-session-update/article_0b314b8e-9b55-5f87-ac2c-78902d5dc178.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Passed one chamber only; trims tax breaks and bars NDAs statewide",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-17T05:13:39.156Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "SD",
+    "w": "Rapid City council committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Rapid City committee unanimously backs interim data center limits: 50 MW cap, 3,000-foot setback",
+    "b": "The Legal and Finance Committee approved the interim ordinance, which bars facilities at 50 MW or more or over 10,000 gallons of water a day, requires 3,000 feet from residential zones and bans evaporative cooling. Second reading before the full council is expected Dec. 21.",
+    "s": [
+      [
+        "KOTA",
+        "https://www.kotatv.com/2026/12/17/rapid-city-advances-data-center-rules-residents-raise-concerns/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Binding size, water, setback limits, still pending second reading",
+    "pl": [
+      [
+        "Rapid City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:40.274Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "LA",
+    "w": "Louisiana Public Service Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting",
+      "cost"
+    ],
+    "t": "Louisiana regulators approve seven gas plants for Meta's Hyperion data center, 4-1",
+    "b": "The commission approved Entergy's plan for seven new gas plants serving Meta's Richland Parish data centers, on an expedited eight-month timeline. Commissioner Davante Lewis dissented. Opponents, including groups suing over the fast-track process, called it a rubber stamp.",
+    "s": [
+      [
+        "WWNO",
+        "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote"
+      ]
+    ],
+    "im": 2,
+    "ef": "fast",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Regulator clears power plants built for one data center campus",
+    "pl": [
+      [
+        "Richland Parish",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:41.103Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "AR",
+    "w": "Sen.-elect Tara Shephard",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "disclosure",
+      "siting"
+    ],
+    "t": "Arkansas Senate bill would require public notice before data centers arrive",
+    "b": "Senate Bill 13 was filed as a shell bill. Its sponsor says developers would notify neighbors after filing an application, hold community meetings and post plain-language project details online. Full text is expected after stakeholder talks.",
+    "s": [
+      [
+        "Arkansas Times",
+        "https://arktimes.com/arkansas-blog/2026/12/16/arkansas-bill-would-require-public-notice-of-incoming-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "info",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed notice and disclosure duties, shell bill only",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-17T05:13:41.413Z"
   },
   {
     "d": "2026-12-15",
@@ -1198,6 +1364,254 @@
     "added": "2026-12-16T21:00:52.431Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "MN",
+    "w": "Crystal City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Crystal, Minnesota, approves one-year data center moratorium, effective immediately",
+    "b": "The council adopted an interim ordinance pausing data centers through Dec. 15, 2027 while staff study zoning code changes. Officials said the code is unclear and gives the city little power to regulate them now.",
+    "s": [
+      [
+        "Sun Post",
+        "https://www.hometownsource.com/sun_post/community/crystal_robbinsdale/crystal-city-council-approves-moratorium-on-data-centers-to-study-regulations/article_0eb64b6a-6afb-4402-bf9f-0a5025e135ab.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "City moratorium adopted; one year, no project pending",
+    "pl": [
+      [
+        "Crystal",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:39.557Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "MN",
+    "w": "St. Augusta City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "St. Augusta adopts one-year data center moratorium with no opposition",
+    "b": "The council approved a one-year pause on considering data center projects to study community effects and draft rules. The report does not say whether any project is pending.",
+    "s": [
+      [
+        "Beloud",
+        "https://www.beloud.com/news/152674897"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "City moratorium adopted; one year, no project pending",
+    "pl": [
+      [
+        "St. Augusta",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:39.975Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "CT",
+    "w": "Cromwell Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Cromwell council votes unanimously to bar tax breaks for data centers",
+    "b": "Cromwell's Town Council passed an ordinance on Dec. 15 barring tax incentives for data centers and data storage facilities, alongside a six-month zoning pause. The town is the proposed site of a large Global Common campus; no formal application has been filed.",
+    "s": [
+      [
+        "WFSB",
+        "https://www.wfsb.com/2026/12/15/cromwell-considers-ban-tax-incentives-data-centers/"
+      ],
+      [
+        "Yahoo News (WTNH)",
+        "https://www.yahoo.com/news/politics/articles/amid-data-center-moratorium-cromwell-092915778.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent town ordinance ending tax incentives for data centers in one town.",
+    "pl": [
+      [
+        "Cromwell",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:40.800Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "FL",
+    "w": "Bay County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Bay County, Florida, doubles its data center pause from six months to a year",
+    "b": "Commissioners voted Tuesday to extend the moratorium on large data centers to one year, so no applications are considered until about July 2027 while the planning board studies the issue and reports back.",
+    "s": [
+      [
+        "WJHG",
+        "https://www.wjhg.com/2026/12/16/data-centers-hold-bay-county/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Extended local moratorium in force, county-wide, about a year",
+    "pl": [
+      [
+        "Bay County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:41.717Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "KY",
+    "w": "Harrodsburg-Mercer industrial authority",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Harrodsburg industrial board OKs letter of intent for 1.3 GW Project Gateway data center",
+    "b": "The authority approved a non-binding letter of intent for a 1.3-gigawatt campus on about 900 acres, with a sale not expected before summer 2027. Mercer County's moratorium covers unincorporated areas, while Harrodsburg's October ordinance allows hyperscale development at this site.",
+    "s": [
+      [
+        "WKYT",
+        "https://www.wkyt.com/2026/12/15/panel-approves-letter-intent-central-ky-data-center/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Preliminary letter of intent for one project; no final sale",
+    "pl": [
+      [
+        "Harrodsburg",
+        "city"
+      ],
+      [
+        "Mercer County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:41.910Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AL",
+    "w": "Opelika City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Opelika council holds hearings on data center-friendly overlay district for 535 acres",
+    "b": "After two public hearings, the council introduced ordinances creating a Technology Overlay District on the former Celebrate Alabama site, which would allow data centers. No adoption vote yet. A work session is set for Jan. 5, 2027.",
+    "s": [
+      [
+        "Opelika Observer",
+        "https://opelikaobserver.com/2026/12/15/council-considers-technology-overlay-district/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed zoning that permits data centers; introduced, not adopted",
+    "pl": [
+      [
+        "Opelika",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:42.088Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "NM",
+    "w": "Doña Ana County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "disclosure"
+    ],
+    "t": "Doña Ana tables changes to Project Jupiter oversight committee; two members resign",
+    "b": "An amendment would rename the monitoring committee, allow removals and add legal oversight. It was tabled to a Jan. 5 work session after the chair and another member resigned.",
+    "s": [
+      [
+        "KRWG",
+        "https://www.krwg.org/krwg-news/2026-12-16/county-proposes-changes-to-project-jupiter-committee"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Oversight panel governance change, no direct developer effect",
+    "pl": [
+      [
+        "Doña Ana County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:42.834Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -1945,6 +2359,40 @@
     "added": "2026-12-16T21:00:49.737Z"
   },
   {
+    "d": "2026-12-14",
+    "j": "MN",
+    "w": "Albert Lea City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Albert Lea adopts 12-month moratorium on large data centers",
+    "b": "The council imposed a one-year pause on large-scale data centers, defined by size, water use and power draw. The city said no proposal is pending and the step is proactive, to study impacts and decide on rules.",
+    "s": [
+      [
+        "KTTC",
+        "https://www.kttc.com/2026/12/15/albert-lea-city-council-passes-large-scale-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "City moratorium adopted; one year, no project pending",
+    "pl": [
+      [
+        "Albert Lea",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:39.327Z"
+  },
+  {
     "d": "2026-12-13",
     "j": "US",
     "w": "Building trades unions",
@@ -2166,6 +2614,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-16T05:49:37.208Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "MO",
+    "w": "St. Louis Board of Aldermen",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "cost"
+    ],
+    "t": "St. Louis aldermen adopt 3% data center tax substitute, send it back to committee",
+    "b": "Instead of a final vote, the board adopted a floor substitute for a 3% gross-receipts tax on data center operators, with 0.5% for enforcement, and returned it to committee. The April 2027 ballot placement is not yet settled.",
+    "s": [
+      [
+        "City of St. Louis Board of Aldermen meeting record (Govly)",
+        "https://app.govly.com/public/meetings/144922"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed tax on operators, not yet adopted or on ballot",
+    "pl": [
+      [
+        "St. Louis",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:40.431Z"
   },
   {
     "d": "2026-12-10",
@@ -5247,6 +5730,41 @@
     "added": "2026-12-16T21:00:52.610Z"
   },
   {
+    "d": "2026-12-08",
+    "j": "VA",
+    "w": "Wythe County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Wythe County board rejects first countywide zoning ordinance, leaving data centers unregulated",
+    "b": "Supervisors voted 5-2 against a draft zoning ordinance that would have covered data centers. The county stays without zoning, and an official warned it has no public process for data center proposals. The ordinance cannot return for six months without a change of position.",
+    "s": [
+      [
+        "WDBJ",
+        "https://www.wdbj7.com/2026/12/11/wythe-county-supervisors-vote-5-2-against-zoning-ending-nearly-four-year-effort/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Failed zoning bill; leaves county without siting limits",
+    "pl": [
+      [
+        "Wythe County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:41.472Z"
+  },
+  {
     "d": "2026-12-07",
     "j": "NC",
     "w": "Fayetteville City Council",
@@ -8297,6 +8815,40 @@
     ],
     "auto": true,
     "added": "2026-12-13T04:09:24.847Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "VA",
+    "w": "Petersburg planning commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Petersburg planners unanimously recommend denying rezoning for Stedman Drive data center",
+    "b": "The planning commission urged city council to deny a rezoning for a 57-acre data center development on North Stedman Drive. Council has the final say and deferred its separate data center ordinance change until February, after two new councilors join.",
+    "s": [
+      [
+        "Dogwood (Progress-Index)",
+        "https://vadogwood.com/local/local-news/data-centers-in-petersburg/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory recommendation to deny one project; council not yet voted",
+    "pl": [
+      [
+        "Petersburg",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-17T05:13:41.806Z"
   },
   {
     "d": "2026-12-02",
