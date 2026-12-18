@@ -269,6 +269,150 @@
     "added": "2026-12-17T17:53:00.475Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "MN",
+    "w": "Minneapolis City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting",
+      "water"
+    ],
+    "t": "Minneapolis council unanimously passes revised data center zoning after Frey veto",
+    "b": "The council approved a rewritten ordinance limiting new data centers to existing downtown buildings, capping server space at 50,000 sq ft (150,000 with all-renewable power), and requiring conditional use permits. It drops the per-project council vote Frey objected to; the mayor must still act.",
+    "s": [
+      [
+        "MPR News",
+        "https://www.mprnews.org/story/2026/12/17/minneapolis-city-council-votes-on-data-center-regulations-after-frey-veto"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, size and permit limits adopted, pending mayor's signature",
+    "pl": [
+      [
+        "Minneapolis",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:27.105Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NY",
+    "w": "Gov. Hochul, legislature",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "permitting",
+      "tax"
+    ],
+    "t": "Hochul negotiates amendments to data center moratorium bill as Dec. 23 deadline nears",
+    "b": "Hochul has not signed the Responsible Data Center Development Act. She seeks chapter amendments raising the freeze threshold from 20 to 50 MW, cutting state environmental review and limiting tax breaks. Sponsors and 120-plus groups want it signed unchanged.",
+    "s": [
+      [
+        "New York Focus",
+        "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "One-year statewide freeze on large projects, still unsigned and being negotiated",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T04:40:28.633Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "KY",
+    "w": "Louisville Metro Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "cost"
+    ],
+    "t": "Louisville adopts first data center zoning rules, bans over 500,000 sq ft, ends moratorium",
+    "b": "Metro Council voted 17-8 for rules banning data centers above 500,000 square feet, requiring quarter-mile setbacks, closed-loop cooling, noise caps and health studies. The August construction moratorium ends. Reviewed yearly through 2030.",
+    "s": [
+      [
+        "LPM",
+        "https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding permanent siting, size, cooling and noise limits county-wide",
+    "pl": [
+      [
+        "Louisville",
+        "city"
+      ],
+      [
+        "Jefferson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:31.017Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "CA",
+    "w": "Fresno City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Fresno council delays proposed 10-year data center ban to February, forms working group",
+    "b": "Instead of voting on the planning commission's recommended 10-year citywide ban, the council postponed it to February. Councilmember Nick Richardson, who proposed the ban, created a working group to draft regulations. Labor groups had opposed the ban.",
+    "s": [
+      [
+        "GV Wire",
+        "https://gvwire.com/2026/12/17/fresno-council-delays-data-center-ban-to-create-new-policy/"
+      ]
+    ],
+    "im": 0,
+    "ef": "ban",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Ban vote postponed; regulations to be drafted instead",
+    "pl": [
+      [
+        "Fresno",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:33.202Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -679,6 +823,79 @@
     ],
     "auto": true,
     "added": "2026-12-17T17:53:03.130Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "MI",
+    "w": "Augusta Township Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Augusta Township planners recommend six-month data center moratorium as Panattoni explores site",
+    "b": "The planning commission recommended a six-month pause on data centers and other high-resource uses. Trustees must still adopt it; Panattoni, developer of Google's Van Buren site, confirmed it is exploring a project there. A hearing on permanent rules is set for Jan. 20.",
+    "s": [
+      [
+        "The Sun Times News",
+        "https://thesuntimesnews.com/data-center-watch-augusta-advances-moratorium-weighs-limits-on-development/"
+      ],
+      [
+        "Planet Detroit",
+        "https://planetdetroit.org/2026/12/augusta-residents-demand-data-center-moratorium/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Recommended six-month pause, not yet adopted by trustees",
+    "pl": [
+      [
+        "Augusta Township",
+        "township"
+      ],
+      [
+        "Washtenaw County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:28.025Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "LA",
+    "w": "Baton Rouge district court",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "Judge keeps challenge to Louisiana's fast-track power rule alive but denies immediate injunction",
+    "b": "A Baton Rouge judge rejected the Public Service Commission's jurisdiction argument and ordered Entergy added as a party, but granted no injunction. The suit targets the fast-track rule used to approve gas plants for Meta's data center. A preliminary injunction hearing may come in 2027.",
+    "s": [
+      [
+        "The Center Square via Newsline Local",
+        "https://www.newslinelocal.com/2026/12/16/judge-rejects-bid-to-dismiss-challenge-to-louisianas-lightning-initiative/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "i",
+    "iw": "Court challenge to fast-track power approvals; no block granted yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T04:40:28.708Z"
   },
   {
     "d": "2026-12-15",
@@ -1966,6 +2183,75 @@
     "added": "2026-12-17T17:53:03.247Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "NJ",
+    "w": "Middlesex Borough council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Middlesex Borough council unanimously bans data centers in every zoning district",
+    "b": "The council adopted Ordinance 2186-26 on final vote, defining data centers broadly, including AI and crypto facilities, and barring them everywhere in the borough. Officials cited grid, water and noise concerns. No one spoke at the hearing.",
+    "s": [
+      [
+        "Patch",
+        "https://patch.com/new-jersey/middlesex/middlesex-borough-unanimously-approves-data-center-ban"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent borough-wide prohibition adopted",
+    "pl": [
+      [
+        "Middlesex Borough",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:28.559Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "NM",
+    "w": "Taos County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Taos County adopts 18-month moratorium on data centers of 1 MW or more",
+    "b": "Commissioners voted unanimously for an 18-month pause on data centers of one megawatt or more. Taos joins at least four other New Mexico counties with pauses, weeks before Governor-elect Haaland takes office pledging a statewide moratorium.",
+    "s": [
+      [
+        "Taos News",
+        "https://www.taosnews.com/news/taos-county-enacts-data-center-moratorium/article_452150b2-f561-50fd-927a-39ffad051662.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County-wide 18-month pause adopted and in force",
+    "pl": [
+      [
+        "Taos County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:31.673Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -2780,6 +3066,41 @@
     ],
     "auto": true,
     "added": "2026-12-17T17:53:02.398Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "SC",
+    "w": "Spartanburg County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Spartanburg County gives final approval to tax credits for three AIB data centers",
+    "b": "Council passed third reading of special source revenue credit ordinances for three more AIB data centers at Tyger River Industrial Park, a fourth for the park. Residents spoke against; the company pledged over $1.6 million to local nonprofits.",
+    "s": [
+      [
+        "Yahoo News (Spartanburg Herald-Journal)",
+        "https://www.yahoo.com/news/articles/spartanburg-approves-three-aib-data-100928495.html"
+      ]
+    ],
+    "im": 2,
+    "ef": "help",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final adoption of tax incentives for specific data centers in one county",
+    "pl": [
+      [
+        "Spartanburg County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:30.631Z"
   },
   {
     "d": "2026-12-13",
@@ -4694,6 +5015,112 @@
     ],
     "auto": true,
     "added": "2026-12-16T21:00:50.831Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "MO",
+    "w": "Buchanan County planning commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Buchanan County planners vote 7-2 against rezoning for Evergy's $4 billion gas plant",
+    "b": "The planning panel declined to recommend rezoning about 170 acres for Evergy's Buchanan Bluffs Energy Center, a gas project tied to rising power demand. The vote is advisory; the county commission decides after the state Public Service Commission rules.",
+    "s": [
+      [
+        "News-Press NOW",
+        "https://www.newspressnow.com/news/local_news/business/corporate/planning-and-zoning-commission-votes-against-evergy-s-4-billion-energy-project/article_f166f723-5727-4ae2-9dd2-db7d614fe2ec.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Advisory vote against one energy project tied to data center demand",
+    "pl": [
+      [
+        "Buchanan County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:28.271Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "IA",
+    "w": "MidAmerican Energy",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "MidAmerican asks Iowa regulators for large-load tariff covering customers over 50 MW",
+    "b": "The utility filed a tariff making customers above 50 MW, such as data centers, pay a share of existing grid costs and the full cost of new generation built for them, with minimum bills. It seeks a Feb. 1, 2027 start; regulators have not ruled.",
+    "s": [
+      [
+        "KWQC",
+        "https://www.kwqc.com/2026/12/09/midamerican-seeks-shield-utility-customers-data-center-energy-costs/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed utility tariff adding costs for data centers; not yet approved",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T04:40:28.335Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "NV",
+    "w": "Truckee Meadows regional board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Regional board tables data center siting report after over 90% of commenters object",
+    "b": "The Truckee Meadows regional governing board tabled recommendations limiting data centers over 20 MW to industrial land, after over 9,000 comments, mostly opposed. A special meeting with more comment is planned, no date set.",
+    "s": [
+      [
+        "KOLO",
+        "https://www.kolotv.com/2026/12/11/tmrgb-tables-data-center-recommendations-after-over-90-reports-commenters-oppose-new-projects/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Non-binding siting guidance proposed, vote delayed",
+    "pl": [
+      [
+        "Washoe County",
+        "county"
+      ],
+      [
+        "Reno",
+        "city"
+      ],
+      [
+        "Sparks",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:31.751Z"
   },
   {
     "d": "2026-12-08",
@@ -7935,6 +8362,40 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-17T17:53:02.897Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "NM",
+    "w": "Albuquerque City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Albuquerque council deadlocks 4-4 on fast-tracking data center pause; vote set Jan. 4",
+    "b": "A motion to fast-track a pause on new data center approvals failed 4-4 with one councilor absent. The underlying resolution, which would halt permits while rules are written, is scheduled for consideration Jan. 4.",
+    "s": [
+      [
+        "The Paper.",
+        "https://abq.news/2026/12/abq-city-council-punts-on-immediate-data-center-pause-whats-next/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed city pause, fast-track failed, still pending",
+    "pl": [
+      [
+        "Albuquerque",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:32.095Z"
   },
   {
     "d": "2026-12-06",
@@ -12358,6 +12819,40 @@
     ],
     "auto": true,
     "added": "2026-12-08T23:24:31.243Z"
+  },
+  {
+    "d": "2026-11-25",
+    "j": "CO",
+    "w": "Phillips County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Phillips County, Colorado extends data center moratorium through end of 2027",
+    "b": "Commissioners reached consensus at their Nov. 25 meeting to extend the data center moratorium by one year, while giving themselves three more months to write wind, solar and battery storage rules.",
+    "s": [
+      [
+        "Haxtun-Fleming Herald",
+        "https://www.hfherald.com/story/2026/12/17/news/pc-commissioners-extend-data-center-moratorium-plan-additional-regulations-for-renewable-energy-projects/5169.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County pause extended one year, consensus rather than formal vote",
+    "pl": [
+      [
+        "Phillips County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T04:40:32.304Z"
   },
   {
     "d": "2026-11-24",
