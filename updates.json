@@ -413,6 +413,100 @@
     "linkCheck": "blocked-by-site"
   },
   {
+    "d": "2026-12-17",
+    "j": "OH",
+    "w": "Ohio General Assembly",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "disclosure",
+      "siting"
+    ],
+    "t": "Ohio lawmakers send data center bill to governor: 50% tax break, NDA ban",
+    "b": "After an overnight session the House voted 53-40 to concur and sent the bill to Gov. DeWine. It halves the sales tax break for data centers that offset power use, bars local officials' NDAs and caps county abatements at 50%. He has 10 days after receiving it.",
+    "s": [
+      [
+        "Statehouse News Bureau",
+        "https://www.statenews.org/government-politics/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Statewide rules passed, awaiting signature; cuts tax break and bans NDAs",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T17:39:00.422Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "AZ",
+    "w": "Arizona Corporation Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Arizona regulators approve 11.15% APS rate increase on 3-2 vote",
+    "b": "The Corporation Commission approved an 11.15% APS increase with a 9.5% return on equity and an annual adjustment mechanism, effective Jan. 1. Commissioners debated whether large users such as data centers shift costs onto residents. Two Democrats replace departing members in January.",
+    "s": [
+      [
+        "Arizona Capitol Times",
+        "https://azcapitoltimes.com/news/2026/12/18/divided-commission-grants-aps-its-rate-increase/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Utility rate order partly driven by data center load; adopted",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T17:39:02.661Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NM",
+    "w": "FERC",
+    "lv": "federal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting"
+    ],
+    "t": "FERC unanimously approves gas pipeline to power Project Jupiter data center",
+    "b": "FERC voted 5-0 to approve the 17.7-mile Green Chile Lateral in Doña Ana County, carrying 400,000 dekatherms a day for Oracle's Project Jupiter. The state attorney general had called the review inadequate; a state trust land crossing remains unresolved.",
+    "s": [
+      [
+        "Albuquerque Journal",
+        "https://www.abqjournal.com/business/feds-approve-pipeline-to-fuel-project-jupiter-data-center/3183295"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Federal approval of pipeline serving one named data center campus",
+    "pl": [
+      [
+        "Doña Ana County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:02.876Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -896,6 +990,110 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-18T04:40:28.708Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "MI",
+    "w": "Augusta Township planners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Augusta Township planners recommend six-month moratorium as Panattoni eyes 290-acre campus",
+    "b": "The planning commission voted to recommend a six-month pause to the township board. Panattoni confirmed interest in a four-building, 1 million sq ft campus called Project Namor. The board's next regular meeting is Jan. 26; a special meeting was requested.",
+    "s": [
+      [
+        "Planet Detroit",
+        "https://planetdetroit.org/2026/12/project-namor-augusta-data-center-secrecy/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Recommendation only; board must adopt pause",
+    "pl": [
+      [
+        "Augusta Township",
+        "township"
+      ],
+      [
+        "Washtenaw County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:01.122Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "MD",
+    "w": "Calvert County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Calvert planners delay recommendation on barring data centers from industrial zones six months",
+    "b": "The commission unanimously put off its recommendation on Text Amendment 26-31 until about May or June 2027, citing the commissioners' extension of the site-plan freeze to August 2028 and unsettled definitions. The proposal would remove data centers from industrial zones.",
+    "s": [
+      [
+        "The BayNet",
+        "https://www.beloud.com/news/153118832"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Countywide ban proposal still only a proposal, delayed again",
+    "pl": [
+      [
+        "Calvert County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:01.267Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "TX",
+    "w": "Texas Attorney General",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Texas attorney general says Hood County cannot impose a data center moratorium",
+    "b": "A nine-page opinion concludes the legislature gave cities, not counties, authority to halt development. The reasoning could constrain other Texas counties' data center pauses. Hood commissioners had twice voted 3-2 against a moratorium.",
+    "s": [
+      [
+        "FOX 4 Dallas-Fort Worth",
+        "https://www.fox4news.com/news/hood-county-data-centers-cannot-be-halted-texas-ag-rules"
+      ]
+    ],
+    "im": 2,
+    "ef": "fast",
+    "fo": 2,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory opinion limits county moratoriums; not binding law.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T17:39:02.496Z"
   },
   {
     "d": "2026-12-15",
@@ -2250,6 +2448,242 @@
     ],
     "auto": true,
     "added": "2026-12-18T04:40:31.673Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "GA",
+    "w": "Georgia Public Service Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Georgia regulators make data centers and other big users pay shifted fuel costs from Jan. 1",
+    "b": "The commission voted unanimously that Georgia Power's largest customers, including data centers, must cover fuel costs once borne by other ratepayers, estimated near $329 million for 2023-2025. Democrats take a 3-2 majority there next year.",
+    "s": [
+      [
+        "Inside Climate News",
+        "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding added cost on data centers via utility fuel charges.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T17:39:02.564Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "UT",
+    "w": "Salt Lake City",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Salt Lake City proposes permanent ban on data centers over 10 megawatts",
+    "b": "A draft ordinance would replace the six-month pause with tiers: under 2 MW allowed in several zones, 2 to 10 MW only in heavy manufacturing zones, and larger prohibited. Comment runs to Jan. 25; a council vote is expected before the pause ends in May.",
+    "s": [
+      [
+        "KSL.com",
+        "https://www.ksl.com/article/51651893/salt-lake-city-proposes-new-data-center-cap-company-appeals-temporary-ban"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent city ban on large facilities; not yet adopted",
+    "pl": [
+      [
+        "Salt Lake City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:03.372Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "CA",
+    "w": "Solano County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Solano County supervisors adopt 45-day pause on data center proposals in unincorporated areas",
+    "b": "Supervisors voted 4-0 (one absent) for an immediate 45-day moratorium on new data center proposals outside cities. Staff will study water, power, air and emergency-service effects and report before it expires. No applications are pending.",
+    "s": [
+      [
+        "Benicia Patch",
+        "https://patch.com/california/benicia/solano-county-approves-temporary-ban-data-center-development"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "County-wide pause, in force, 45 days",
+    "pl": [
+      [
+        "Solano County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:03.625Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "CA",
+    "w": "Santa Clara city council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Santa Clara council votes 4-3 to put 45-day data center moratorium on a future agenda",
+    "b": "The council narrowly agreed to schedule a debate on a 45-day pause on new data center development proposed by the mayor. It is not adopted; passing it would take six of seven votes. Building trades unions opposed a pause in October.",
+    "s": [
+      [
+        "Santa Clara News Online",
+        "https://santaclaranews.org/2026/12/16/council-votes-4-3-to-consider-data-center-moratorium-jain-dozes-off-during-vote/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed short pause, only scheduled for discussion",
+    "pl": [
+      [
+        "Santa Clara",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:03.712Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "OR",
+    "w": "Lane County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "disclosure"
+    ],
+    "t": "Lane County bars staff from signing data center nondisclosure agreements",
+    "b": "Commissioners voted unanimously for an interim policy stopping county employees from signing NDAs with data center or undisclosed industrial developers. It lasts until 90 days after the 2027 legislative session ends. The county has no such agreements now.",
+    "s": [
+      [
+        "Lookout Eugene-Springfield",
+        "https://lookouteugene-springfield.com/story/government-politics/2026/12/17/lane-county-commissioners-support-ban-on-nondisclosure-agreements-for-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "info",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Disclosure rule, in force, county-wide, temporary",
+    "pl": [
+      [
+        "Lane County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:03.914Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "WA",
+    "w": "Klickitat County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Klickitat County re-adopts data center siting rules with 1.5-mile residential buffer",
+    "b": "Commissioners rescinded last week's interim zoning ordinance and adopted a tougher version by emergency, requiring data centers sit 1.5 miles from residents and excluding the Dallesport peninsula. The six-month term restarted. Critics wanted a moratorium instead.",
+    "s": [
+      [
+        "Gorge Country Media",
+        "https://gorgenewscenter.com/2026/12/16/12-15-klickitat-county-commissioners/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Binding siting buffer, in force, six months",
+    "pl": [
+      [
+        "Klickitat County",
+        "county"
+      ],
+      [
+        "Dallesport",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:04.016Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "WA",
+    "w": "Public Lands Commissioner Upthegrove",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Washington lands commissioner orders rulemaking for data center moratorium on state lands",
+    "b": "Commissioner Dave Upthegrove directed the Department of Natural Resources to draft a moratorium on data centers on state trust lands, with a final vote by the Board of Natural Resources. No data centers or lease requests exist there now; no end date is set.",
+    "s": [
+      [
+        "Washington State Standard (via Gorge News Center)",
+        "https://gorgenewscenter.com/2026/12/16/dave-upthegrove-calls-for-a-data-center-moratorium-on-state-lands/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed state-land moratorium, rulemaking only begun",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-18T17:39:04.528Z"
   },
   {
     "d": "2026-12-14",
@@ -4221,6 +4655,41 @@
     ],
     "auto": true,
     "added": "2026-12-16T21:00:50.603Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "OK",
+    "w": "Osage Nation Congress",
+    "lv": "tribal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Osage Nation Congress passes and chief signs indefinite data center moratorium on tribal land",
+    "b": "Congress passed bill ONCA 27-03 unanimously on Dec. 10, and the principal chief signed it days later. It pauses third-party data centers on Nation-owned and trust land, with no expiration date or stated way to lift it.",
+    "s": [
+      [
+        "Public Radio Tulsa",
+        "https://www.publicradiotulsa.org/local-regional/2026-12-18/osage-principal-chief-signs-data-center-pause-other-bills-into-law"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Signed pause on third-party data centers, no end date stated.",
+    "pl": [
+      [
+        "Osage Nation",
+        "tribal"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:01.677Z"
   },
   {
     "d": "2026-12-09",
@@ -8396,6 +8865,41 @@
     ],
     "auto": true,
     "added": "2026-12-18T04:40:32.095Z"
+  },
+  {
+    "d": "2026-12-07",
+    "j": "ID",
+    "w": "Washington County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Washington County, Idaho, adopts 182-day emergency pause on data center and solar applications",
+    "b": "Commissioners unanimously approved an emergency moratorium on new commercial solar and data center applications while they finish land-use rules, which a solar developer is challenging in court.",
+    "s": [
+      [
+        "Signal American",
+        "https://signalamerican.com/content/moratorium-approved-amid-solar-dispute"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Binding county pause of about six months",
+    "pl": [
+      [
+        "Washington County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-18T17:39:03.027Z"
   },
   {
     "d": "2026-12-06",
