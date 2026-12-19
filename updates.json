@@ -426,6 +426,35 @@
     "added": "2026-12-19T04:35:43.932Z"
   },
   {
+    "d": "2026-12-18",
+    "j": "ND",
+    "w": "North Dakota PSC",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting"
+    ],
+    "t": "North Dakota regulators approve Ellendale substation expansion for data center, plus Harmony battery and wind projects",
+    "b": "The Public Service Commission approved a $12 million substation expansion serving Applied Digital's Ellendale data center, paid by the company, along with a Cass County battery site next to a proposed 540 MW data center and a Williston-area wind farm.",
+    "s": [
+      [
+        "KFGO / North Dakota Monitor",
+        "https://kfgo.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/"
+      ]
+    ],
+    "im": 2,
+    "ef": "fast",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Grid approvals tied to named data center demand",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-19T16:50:06.090Z"
+  },
+  {
     "d": "2026-12-17",
     "j": "MN",
     "w": "Minneapolis council",
@@ -925,6 +954,115 @@
     ],
     "auto": true,
     "added": "2026-12-19T04:35:43.785Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "MN",
+    "w": "Monticello City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Monticello council approves 550-acre hyperscale data center campus 4-1 despite resident opposition",
+    "b": "The council granted the conditional use permit, rezoning, preliminary plat and annexation agreement for Monticello Tech's roughly 3 million sq ft campus. An environmental groups' suit over the review is pending, with a ruling expected early next year.",
+    "s": [
+      [
+        "MPR News",
+        "https://www.mprnews.org/story/2026/12/18/monticello-votes-to-allow-hyperscale-data-center"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final approvals for one named campus; lawsuit still pending",
+    "pl": [
+      [
+        "Monticello",
+        "city"
+      ],
+      [
+        "Wright County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:03.783Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "LA",
+    "w": "New Orleans City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "New Orleans council votes 6-1 to ban large data centers, with city attorneys to draft ordinance",
+    "b": "Council advanced zoning rules barring data centers over 80,000 square feet, with 1,000-foot residential buffers, one-mile spacing and conditional-use review for smaller ones. City attorneys have 90 days to draft the ordinance for a final vote.",
+    "s": [
+      [
+        "WWL / Audacy",
+        "https://www.audacy.com/wwl/news/local/new-orleans-council-approves-modified-data-center-regulations"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Large data centers barred citywide, but final ordinance not yet adopted",
+    "pl": [
+      [
+        "New Orleans",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:06.562Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NC",
+    "w": "Columbus Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Columbus, NC council adopts 12-month data center approvals pause, 4-0",
+    "b": "The Polk County town council unanimously passed Ordinance 2026-14, pausing development approvals for data centers for a year while it studies the industry and drafts rules. No data center proposals have been submitted to the town.",
+    "s": [
+      [
+        "Tryon Daily Bulletin",
+        "https://tryondailybulletin.com/2026/12/18/columbus-town-council-approves-12-month-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Year-long town pause, in force, aimed at data centers",
+    "pl": [
+      [
+        "Columbus",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:06.926Z"
   },
   {
     "d": "2026-12-16",
@@ -1580,6 +1718,74 @@
     ],
     "auto": true,
     "added": "2026-12-19T04:35:43.333Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "US",
+    "w": "New Democracy (PPI), Sanders",
+    "lv": "federal",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "siting"
+    ],
+    "t": "Centrist group launches $11M union-jobs data center ads as Sanders renews moratorium call",
+    "b": "New Democracy, PPI's advocacy arm, began a reported $11 million ad push touting union construction jobs from data centers, starting in Virginia, Michigan and New Mexico. Sanders the same day renewed his call for a national moratorium, calling the campaign corporate-backed.",
+    "s": [
+      [
+        "IBTimes UK",
+        "https://www.ibtimes.co.uk/bernie-sanders-ai-data-centre-moratorium-11m-ad-campaign-1839198"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Pro-build advertising; talk-level pressure against moratorium calls",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-19T16:50:03.210Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "NY",
+    "w": "Lansing Town Board",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Lansing board rescinds data center ban 4-1 after landowner petition",
+    "b": "After owners of over 20% of affected land protested, the ban needed four votes and only had three. The board repealed it 4-1 and told attorneys to draft a one-year moratorium. TeraWulf, the developer, backed the petition.",
+    "s": [
+      [
+        "Ithaca Voice",
+        "https://ithacavoice.org/2026/12/lansings-data-center-ban-was-rescinded-now-town-officials-are-reconsidering-a-moratorium/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Ban repealed, so no binding limit now; moratorium only being drafted",
+    "pl": [
+      [
+        "Lansing",
+        "township"
+      ],
+      [
+        "Tompkins County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:06.429Z"
   },
   {
     "d": "2026-12-15",
@@ -3172,6 +3378,75 @@
     "added": "2026-12-18T17:39:04.528Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "GA",
+    "w": "Newton County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "permitting"
+    ],
+    "t": "Newton County, Georgia, enacts new 30-day pause on data center applications",
+    "b": "Commissioners voted unanimously on Tuesday for a 30-day moratorium on data center applications, as the previous pause ran to Dec. 16. The article gives no calendar date for the vote; Tuesday before publication was Dec. 15.",
+    "s": [
+      [
+        "Covington News",
+        "https://www.covnews.com/news/county-extends-data-center-moratorium/article_60efc4d1-0fdc-4811-8e96-5d38ea1a42e4.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Short county pause in force on data center applications",
+    "pl": [
+      [
+        "Newton County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:07.020Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "WA",
+    "w": "Grant County PUD commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Grant PUD approves 2027 rates with new data center rate classes",
+    "b": "Grant County PUD commissioners approved a 2027 rates package that creates Schedules 20 and 21 as new data center classifications, with larger increases for the biggest power users. Residential bills rise about $3.64 on average. New rates take effect April 1, 2027.",
+    "s": [
+      [
+        "Grant PUD commission recap",
+        "https://www.grantpud.org/blog/commission-recap-12-15-2026-commission-approves-2027-rates-package-with-higher-increases-for-large-power-users-1"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Separate higher-cost rate classes for data centers, adopted, effective April 2027.",
+    "pl": [
+      [
+        "Grant County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:07.401Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -4021,6 +4296,44 @@
     ],
     "auto": true,
     "added": "2026-12-18T04:40:30.631Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "IN",
+    "w": "White County plan commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "White County plan commission sends six rezonings for 362-acre Wolcott data center to commissioners",
+    "b": "The area plan commission forwarded BL Wolcott Development's six rezoning requests with favorable recommendations at a special meeting. Commissioners make the final call. A court reversed an earlier rezoning of four parcels, now under appeal.",
+    "s": [
+      [
+        "WLFI",
+        "https://www.wlfi.com/2026/12/15/white-county-area-plan-commission-advances-six-rezoning-requests-proposed-data-center/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Favorable recommendation for one named campus; final vote pending",
+    "pl": [
+      [
+        "White County",
+        "county"
+      ],
+      [
+        "Wolcott",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:04.424Z"
   },
   {
     "d": "2026-12-13",
@@ -6076,6 +6389,40 @@
     ],
     "auto": true,
     "added": "2026-12-18T04:40:31.751Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "MO",
+    "w": "Randolph County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Randolph County commissioners unanimously reject data center and solar moratorium after residents' push",
+    "b": "All three commissioners declined to pass the proposed moratorium, citing attorneys' advice, limited enforcement power in a county without zoning, vested-rights liability, and legal costs from Benton County's moratorium fight. They floated a follow-up discussion in January.",
+    "s": [
+      [
+        "Central Missouri Info",
+        "https://www.centralmoinfo.com/news/randolph-county-commissioners-vote-against-proposed-data-center-and-solar-plant-moratorium/article_1504abd0-675f-42ea-89a2-5d05c5c3a458.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Failed county pause proposal; direction was pause but not adopted",
+    "pl": [
+      [
+        "Randolph County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:50:05.440Z"
   },
   {
     "d": "2026-12-08",
