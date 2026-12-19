@@ -1,5 +1,43 @@
 [
   {
+    "d": "2027-01-20",
+    "j": "MO",
+    "w": "Hazelwood city council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Hazelwood sets Jan. 6 first reading and Jan. 20 final vote on data center moratorium",
+    "b": "After the plan commission backed a one-year pause, council schedules a first reading, a public work session around Jan. 13 and a final vote. The school superintendent urged the one-year pause over tax abatement worries.",
+    "s": [
+      [
+        "Yahoo News (FOX 2)",
+        "https://www.yahoo.com/news/politics/articles/hazelwood-city-council-data-center-041334077.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed one-year city pause awaiting council votes",
+    "pl": [
+      [
+        "Hazelwood",
+        "city"
+      ],
+      [
+        "St. Louis County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:41.389Z"
+  },
+  {
     "d": "2027-01-12",
     "j": "WI",
     "w": "Madison Common Council",
@@ -33,6 +71,45 @@
     ],
     "auto": true,
     "added": "2026-11-27T07:32:19.708Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "ND",
+    "w": "Harmony Township board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Harmony Township schedules Dec. 28 special meeting on data center moratorium",
+    "b": "The township board will take up a moratorium at a special meeting. An October session on it was canceled after notice challenges. Geronimo Power's 540 MW Harmony Energy Park data center application is pending in the township.",
+    "s": [
+      [
+        "KVRR (North Dakota Monitor)",
+        "https://www.kvrr.com/news/north-dakota-news/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/article_496ded1e-804b-43ae-aac2-276bad7e5d4e.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed township moratorium on a pending 540 MW campus; length unstated",
+    "pl": [
+      [
+        "Harmony Township",
+        "township"
+      ],
+      [
+        "Cass County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:41.003Z"
   },
   {
     "d": "2026-12-21",
@@ -136,6 +213,217 @@
     ],
     "auto": true,
     "added": "2026-12-17T05:13:41.030Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "SD",
+    "w": "Rapid City council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Rapid City council to take second reading of interim data center limits Dec. 21",
+    "b": "After the finance committee advanced it unanimously, the interim ordinance returns to the full council. It would bar projects of 50 MW or more or over 10,000 gallons of water a day, require 3,000-foot setbacks and ban evaporative cooling.",
+    "s": [
+      [
+        "KOTA TV",
+        "https://www.kotatv.com/2026/12/17/rapid-city-advances-data-center-rules-residents-raise-concerns/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Interim binding size, water and setback limits awaiting final reading",
+    "pl": [
+      [
+        "Rapid City",
+        "city"
+      ],
+      [
+        "Pennington County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:41.090Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "ND",
+    "w": "ND Public Service Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "North Dakota regulators approve battery storage, wind farm and substation expansion tied to data centers",
+    "b": "The commission approved a 200 MW battery paired with solar near the proposed Harmony Energy Park, a 250 MW-plus wind farm, and a doubled Ellendale substation that Applied Digital will pay for to serve its data center.",
+    "s": [
+      [
+        "KVRR (North Dakota Monitor)",
+        "https://www.kvrr.com/news/north-dakota-news/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/article_496ded1e-804b-43ae-aac2-276bad7e5d4e.html"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Grid and generation approvals that serve data center load; indirect",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-19T04:35:40.845Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "OK",
+    "w": "Yukon City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Yukon council passes moratorium on large data center applications through July 2027",
+    "b": "Yukon's council approved an emergency-clause moratorium on new large-scale data center applications until July 31, 2027, or until new rules take effect. It gave Beltline Energy no exception, sought a court review of the city's land deal with Beltline, and hired outside litigation counsel.",
+    "s": [
+      [
+        "News9",
+        "https://www.news9.com/data-centers-in-oklahoma/yukon-approves-temporary-moratorium-on-large-scale-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "City pause on new large data center applications, about seven months, in force on passage",
+    "pl": [
+      [
+        "Yukon",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:41.684Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "SC",
+    "w": "McCormick County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "McCormick County cancels special meeting on final votes for Whitetown Road data center rules and rezoning",
+    "b": "Council was to take third-reading votes on a data center siting ordinance and a rezoning of three parcels for the Whitetown Road project. The county cited possible technology or human error and set no new date. Planners had recommended denial; a separate rezoning faces a court challenge.",
+    "s": [
+      [
+        "WRDW",
+        "https://www.wrdw.com/2026/12/18/mccormick-county-cancels-special-meeting-key-data-center-votes/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Scheduled final votes postponed, outcome undetermined; no lean",
+    "pl": [
+      [
+        "McCormick County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:43.053Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "WY",
+    "w": "Wyoming State Land Board",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Wyoming land board approves 70-year leases for Google and Tallgrass Cheyenne data center complex",
+    "b": "The board voted 4-1 to lease 1,694 acres of state trust land at $32,000 per acre, up from the first offer, and to close the land to public access. The Secretary of State dissented. The leases start with a five-year due diligence period.",
+    "s": [
+      [
+        "Cap City News",
+        "https://capcity.news/government/2026/12/18/wyoming-approves-state-land-leases-for-google-and-tallgrass-data-center-campus-closing-1700-acres-to-public/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves land leases for one specific project",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:43.289Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "CA",
+    "w": "San Luis Obispo County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "San Luis Obispo County supervisors fall one vote short of data center moratorium",
+    "b": "A 180-day urgency ban on large commercial data centers in unincorporated areas got three yes votes at a special meeting but needed four, with one supervisor absent. The board will reconsider it January 5.",
+    "s": [
+      [
+        "County of San Luis Obispo",
+        "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-4-supervisor-jimmy-paulding/district-4-news/news-release-data-center-moratorium-postponed-until-january-5-following-failed-vote"
+      ],
+      [
+        "KSBY",
+        "https://www.ksby.com/news/local-news/update-slo-county-supervisors-fail-to-pass-emergency-data-center-moratorium"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed 180-day pause failed on a 4-vote requirement; returns Jan. 5",
+    "pl": [
+      [
+        "San Luis Obispo County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:43.932Z"
   },
   {
     "d": "2026-12-17",
@@ -505,6 +793,138 @@
     ],
     "auto": true,
     "added": "2026-12-18T17:39:02.876Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NH",
+    "w": "Bow Planning Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Bow planners raise data center pause threshold to five megawatts, hearing Jan. 7",
+    "b": "The board revised the one-year pause draft, lifting the power cap from one to five megawatts so other development is not caught. A second hearing is set for Jan. 7, then a decision on a March town ballot question.",
+    "s": [
+      [
+        "Concord Monitor",
+        "https://www.concordmonitor.com/2026/12/18/bow-tweaks-its-data-center-pause-ordinance-to-allow-other-development/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed one-year pause, narrowed, not yet adopted",
+    "pl": [
+      [
+        "Bow",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:41.584Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "TX",
+    "w": "Texas Public Utility Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Texas PUC adopts rules making large data centers pay minimum transmission fees for 15 years",
+    "b": "The Public Utility Commission voted 5-0 on permanent rules for users of 75 MW or more: minimum monthly transmission payments covering at least 85% of contracted capacity over 15 years, with forfeited deposits from cancelled projects offsetting costs for other ratepayers. Effective date not stated.",
+    "s": [
+      [
+        "Newsline Local",
+        "https://www.newslinelocal.com/2026/12/17/texas-approves-data-center-grid-cost-rules-in-5-0-vote/"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding state cost allocation on large loads, mainly data centers; adopted, effective date unclear",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-19T04:35:42.176Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "GA",
+    "w": "Governor-elect Bottoms",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Georgia governor-elect says her pledge to pause new data centers has not changed",
+    "b": "At the state Capitol, Keisha Lance Bottoms said she remains committed to pausing construction of new data centers, with no timeline yet. GPB notes a pause from January might be done by executive action, while ending tax breaks needs legislators.",
+    "s": [
+      [
+        "Georgia Public Broadcasting",
+        "https://www.gpb.org/news/2026/12/18/possible-pause-on-new-data-centers-encourages-georgia-environmental-groups"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Statewide pause pledge from incoming governor; no timeline or order yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-19T04:35:42.937Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NM",
+    "w": "New Mexico Department of Justice",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "New Mexico sues Lea County and Google over $130 billion data center bond deal",
+    "b": "The state asks a Lea County district court to declare the county's bond ordinances invalid and halt the transactions, alleging violations of the industrial revenue bond, open meetings and anti-donation rules, and missing school district payments.",
+    "s": [
+      [
+        "Albuquerque Journal",
+        "https://www.abqjournal.com/news/new-mexico-doj-sues-lea-county-google-over-data-center-deal/3183515"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Lawsuit seeking to void one project's incentive bonds; ruling pending",
+    "pl": [
+      [
+        "Lea County",
+        "county"
+      ],
+      [
+        "Hobbs",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:43.785Z"
   },
   {
     "d": "2026-12-16",
@@ -1094,6 +1514,72 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-18T17:39:02.496Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "US",
+    "w": "House Democrats (Jeffries)",
+    "lv": "federal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "tax"
+    ],
+    "t": "House Democrats' AI framework gives communities final say on data centers, opposes tax breaks",
+    "b": "Jeffries released a 10-point AI framework backing local control over whether data centers are built and opposing data center tax breaks. It is principles only, no bill. A House resolution is planned early in the new Congress, from Jan. 3.",
+    "s": [
+      [
+        "Roll Call",
+        "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Statement favoring local siting control and ending tax breaks; no bill yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-19T04:35:39.488Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "UT",
+    "w": "Salt Lake City planning division",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "moratorium"
+    ],
+    "t": "Salt Lake City drafts permanent rules banning data centers over 10 megawatts",
+    "b": "A draft ordinance would ban facilities above 10 MW, confine medium ones to manufacturing zones with water offsets for the Great Salt Lake, and require closed-loop cooling. Comment runs to Jan. 25, then planning commission and council votes.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/16/slc-proposes-new-data-center-rules/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent citywide ban above 10 MW, not yet voted",
+    "pl": [
+      [
+        "Salt Lake City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T04:35:43.333Z"
   },
   {
     "d": "2026-12-15",
