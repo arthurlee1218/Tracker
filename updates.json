@@ -455,6 +455,64 @@
     "added": "2026-12-19T16:50:06.090Z"
   },
   {
+    "d": "2026-12-18",
+    "j": "TX",
+    "w": "Texas Comptroller",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax"
+    ],
+    "t": "Texas comptroller puts data center sales tax break at $6.6B over two years",
+    "b": "Comptroller's report counts 230 qualified data centers, up from 121 in April, and projects about $16 billion forgone through 2032. Sen. Huffman's repeal bill SB 293 has bipartisan support and Lt. Gov.-elect Goodwin's endorsement.",
+    "s": [
+      [
+        "KSAT (Texas Tribune)",
+        "https://www.ksat.com/news/texas/2026/12/18/texas-data-centers-will-receive-66-billion-in-sales-tax-breaks-over-the-next-two-years/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Cost estimate fuels bill to repeal state sales-tax exemption; still a proposal",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T04:17:24.904Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "WY",
+    "w": "Wyoming State Land Board",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Wyoming land board approves 70-year leases for Google-linked Cheyenne data center site",
+    "b": "After a Dec. 3 delay, the board approved leases on about 1,690 trust acres for Tallgrass and a Google subsidiary at higher per-acre values. Secretary of State Chuck Gray was the only no vote.",
+    "s": [
+      [
+        "Cowboy State Daily",
+        "https://cowboystatedaily.com/2026/12/18/google-triples-offer-and-state-land-board-oks-70-year-lease-on-state-trust-land/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "State approves site leases for specific data center campus",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T04:17:27.039Z"
+  },
+  {
     "d": "2026-12-17",
     "j": "MN",
     "w": "Minneapolis council",
@@ -1063,6 +1121,109 @@
     ],
     "auto": true,
     "added": "2026-12-19T16:50:06.926Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NY",
+    "w": "Plattsburgh Town Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Plattsburgh town board unanimously adopts one-year moratorium on data centers over 2 megawatts",
+    "b": "After a Dec. 17 hearing the board passed Local Law 5 of 2026, pausing applications for data centers above 2 MW for a year. It takes effect when filed with the state. Existing facilities and earlier applications are exempt.",
+    "s": [
+      [
+        "WAMC",
+        "https://www.wamc.org/news/2026-12-18/town-of-plattsburgh-considers-moratorium-on-data-centers"
+      ],
+      [
+        "WPTZ NBC5",
+        "https://www.mynbc5.com/article/plattsburgh-town-board-unanimously-votes-in-favor-of-moratorium-on-new-data-center-proposals/74736978"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Year-long town pause for data centers above 2 MW, adopted, not yet filed",
+    "pl": [
+      [
+        "Plattsburgh",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:24.389Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "PA",
+    "w": "Fayette County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Fayette County, Pennsylvania adopts data center zoning limiting them to industrial zones with noise and setback rules",
+    "b": "Commissioners voted 3-0 for an amendment allowing data centers only by special exception in M-1 and M-2 industrial zones, with a 57 dBA daytime limit and 800-foot buffer from homes. They called it an initial set of protections.",
+    "s": [
+      [
+        "Observer-Reporter",
+        "https://www.observer-reporter.com/news/local_news/2026/dec/19/fayette-commissioners-approve-data-center-ordinance"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, noise and setback conditions, permanent, county-wide",
+    "pl": [
+      [
+        "Fayette County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:24.828Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "OR",
+    "w": "Oregon Rep.-elect Carpenter",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Oregon lawmaker-elect files three-year statewide data center moratorium bill; Kotek says no to moratorium, pause may extend",
+    "b": "Rep.-elect Tammy Carpenter introduced a three-year statewide moratorium bill. Gov. Kotek ruled out a three-year ban but said her DEQ permit pause will likely run past July 2027 unless lawmakers pass standards in the session starting Jan. 19.",
+    "s": [
+      [
+        "Your Oregon News",
+        "https://youroregonnews.com/2026/12/18/data-center-permit-pause-already-impacting-facilities-in-hermiston/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed statewide pause bill; governor opposes three-year version",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T04:17:27.756Z"
   },
   {
     "d": "2026-12-16",
@@ -1786,6 +1947,40 @@
     ],
     "auto": true,
     "added": "2026-12-19T16:50:06.429Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "HI",
+    "w": "Hawaii County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Hawaii County Council unanimously passes Bill 170 effectively barring hyperscale data centers",
+    "b": "The council voted 9-0 on final reading for a bill defining hyperscale data centers and omitting them from every zoning district's permitted uses. Mayor Alameda can sign, veto or let it lapse into law; state special use permits remain possible.",
+    "s": [
+      [
+        "Hawaii News Now",
+        "https://www.hawaiinewsnow.com/2026/12/20/hawaii-county-council-unanimously-approves-bill-block-large-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 2,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Adopted by council, awaiting mayor; bars use under county zoning",
+    "pl": [
+      [
+        "Hawaii County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:27.447Z"
   },
   {
     "d": "2026-12-15",
@@ -3447,6 +3642,173 @@
     "added": "2026-12-19T16:50:07.401Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "GA",
+    "w": "Georgia Public Service Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Georgia regulators shift more Georgia Power fuel-related costs onto data centers and large users from 2027",
+    "b": "The commission unanimously approved a settlement requiring Georgia Power to book more revenue from its largest customers toward non-fuel costs starting in 2027. Who pays for new plants and transmission serving data centers was deferred to the 2028 rate case.",
+    "s": [
+      [
+        "Now Georgia",
+        "https://nowgeorgia.com/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Binding rate allocation raising large-load costs in one utility's territory",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T04:17:25.977Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "VA",
+    "w": "Hopewell City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Hopewell, Virginia adopts zoning rules defining and regulating data centers",
+    "b": "The city council adopted a zoning amendment setting standards for where and how data centers can be built in Hopewell. Vote count and exact vote date were not stated in the page opened; a hearing was held Dec. 8.",
+    "s": [
+      [
+        "Beloud",
+        "https://www.beloud.com/news/153149722"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding city zoning standards for data centers, permanent",
+    "pl": [
+      [
+        "Hopewell",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:26.118Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "WV",
+    "w": "Mason United citizens group",
+    "lv": "local",
+    "k": "politics",
+    "st": "protest",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Mason County, WV residents ask commissioners for referendum on two-year data center pause",
+    "b": "Mason United asked county commissioners to put a two-year pause on data center development to voters, stop new nondisclosure agreements and land sales, and consider joining 2027 lawsuits over the state's data center law. Commissioners agreed to review the requests.",
+    "s": [
+      [
+        "WV News via Yahoo",
+        "https://www.yahoo.com/news/us/articles/west-virginia-residents-push-public-112700739.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Citizen push for a pause; commissioners only agreed to review",
+    "pl": [
+      [
+        "Mason County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:26.545Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AK",
+    "w": "AIDEA board",
+    "lv": "state",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "New AIDEA board unanimously cancels state land transfer request for Mat-Su industrial site",
+    "b": "The reconstituted board voted 7-0 to withdraw its no-cost land transfer request near Houston that could have hosted data centers, saying the agency has no concrete development plan or private partner.",
+    "s": [
+      [
+        "The Alaska Current",
+        "https://thealaskacurrent.com/2026/12/17/alaska-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Withdrawal ends land transfer for possible data center park",
+    "pl": [
+      [
+        "Matanuska-Susitna Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:27.656Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "OR",
+    "w": "Lane County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "disclosure"
+    ],
+    "t": "Lane County, Oregon bars staff from signing data center NDAs until after 2027 session",
+    "b": "Commissioners unanimously approved a temporary policy banning county employees from signing nondisclosure agreements with data center and other industrial developers, lasting until 90 days after the legislative session; Eugene adopted a similar ban earlier.",
+    "s": [
+      [
+        "KLCC",
+        "https://www.klcc.org/politics-government/2026-12-17/lane-county-joins-eugene-in-banning-staff-from-entering-into-ndas-regarding-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "info",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Transparency rule on county staff, no siting limit",
+    "pl": [
+      [
+        "Lane County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:27.858Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -4334,6 +4696,114 @@
     ],
     "auto": true,
     "added": "2026-12-19T16:50:04.424Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "KS",
+    "w": "Shawnee County planners",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Shawnee County planners vote 4-3 against Compass Datacenters permit despite staff backing",
+    "b": "Planners rejected a recommendation for the Compass data center and substation near Topeka, though staff proposed 105 conditions. More than 60 residents opposed it. The county commission, which has a moratorium on new applications, decides next.",
+    "s": [
+      [
+        "The Inference",
+        "https://theinference.org/article/shawnee-county-planners-voted-4-3-against-compass-datacenters-permit-against-their-own-staff"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory vote against one project; commission decides",
+    "pl": [
+      [
+        "Shawnee County",
+        "county"
+      ],
+      [
+        "Williamsport Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:24.279Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "UT",
+    "w": "Grand County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Grand County planners unanimously recommend permanent data center ban in unincorporated areas",
+    "b": "The draft prohibits data centers in all zones outside towns, with an exception for small business server rooms. The county commission took public comment Dec. 15; the current pause on applications expires Jan. 3.",
+    "s": [
+      [
+        "Moab Sun News",
+        "https://moabsunnews.com/2026/12/15/grand-county-data-center-ban-planning-commission/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent county-wide prohibition, not yet adopted",
+    "pl": [
+      [
+        "Grand County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:27.065Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "OR",
+    "w": "Hermiston city council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Hermiston approves 15-year property tax exemption for Amazon's third campus",
+    "b": "The exemption, approved Dec. 14, comes while the governor's permit pause stalls Amazon's air permits. The city projects about $500 million in revenue and 200-400 permanent jobs, with payments owed if Amazon is delayed.",
+    "s": [
+      [
+        "Your Oregon News",
+        "https://youroregonnews.com/2026/12/18/data-center-permit-pause-already-impacting-facilities-in-hermiston/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Tax break for one named Amazon campus",
+    "pl": [
+      [
+        "Hermiston",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:27.828Z"
   },
   {
     "d": "2026-12-13",
@@ -5491,6 +5961,45 @@
     "added": "2026-12-18T17:39:01.677Z"
   },
   {
+    "d": "2026-12-10",
+    "j": "WI",
+    "w": "Sturtevant village, Wisconsin",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Sturtevant weighs data center overlay district and rezoning for Microsoft's former warehouse site",
+    "b": "Sturtevant's plan commission was set to recommend moving two parcels into a new data center overlay with noise, setback and size limits. Microsoft wants to convert the old UNFI warehouse. The village board still must vote; no date posted.",
+    "s": [
+      [
+        "Racine County Eye",
+        "https://wrjn.com/news/2026/12/10/microsofts-sturtevant-data-center-whats-binding-and-whats-only-a-promise-racine-county"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Overlay lets one named Microsoft site proceed; board vote pending.",
+    "pl": [
+      [
+        "Sturtevant",
+        "city"
+      ],
+      [
+        "Racine County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:24.075Z"
+  },
+  {
     "d": "2026-12-09",
     "j": "PA",
     "w": "Hanover Township supervisors",
@@ -6423,6 +6932,41 @@
     ],
     "auto": true,
     "added": "2026-12-19T16:50:05.440Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "AZ",
+    "w": "Cochise County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Cochise County zoning commission approves $50 billion SpaceX data center 7-2",
+    "b": "Commissioners approved the 6 GW campus near Willcox 7-2 after 11:30 p.m.; motions to table or add conditions failed 6-3. Appeals to the supervisors are due within 15 days, and construction still needs further approvals.",
+    "s": [
+      [
+        "KVOA",
+        "https://www.kvoa.com/news/cochisecounty/spacex-data-center-campus-wins-key-vote-in-cochise-county/article_876ce882-2c75-49e7-8fb3-28f1c06a6114.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one specific project, with water conditions",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T04:17:26.803Z"
   },
   {
     "d": "2026-12-08",
@@ -7917,6 +8461,36 @@
     ],
     "auto": true,
     "added": "2026-12-17T17:53:03.409Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "TX",
+    "w": "ERCOT board",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "ERCOT board backs 3,200 MW cap on load a single grid fault can drop",
+    "b": "ERCOT's board unanimously recommended rule PGRR122, aimed mainly at data centers. If a project would exceed the cap and no fix costs under $200 million, ERCOT could limit new large-load connections or curtail them. The Texas PUC must still approve it.",
+    "s": [
+      [
+        "Texas Dispatch",
+        "https://thetexasdispatch.com/ercot-board-pgrr122-3200-mw-load-loss-cap-approved/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding grid-reliability limit on large loads, recommended but awaiting PUC approval",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T04:17:23.891Z"
   },
   {
     "d": "2026-12-07",
