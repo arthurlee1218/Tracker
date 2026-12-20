@@ -513,6 +513,35 @@
     "added": "2026-12-20T04:17:27.039Z"
   },
   {
+    "d": "2026-12-18",
+    "j": "WY",
+    "w": "Wyoming State Land Board",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Wyoming land board approves 70-year leases for Google and Tallgrass Cheyenne data center campus",
+    "b": "Reversing its Dec. 3 delay, the board approved leases on 1,694 acres of state trust land at a higher rate and larger upfront payment, and closed the land to public access. Secretary of State Gray dissented. Air permits and siting review are still required.",
+    "s": [
+      [
+        "Oil City News",
+        "https://oilcity.news/government/state/2026/12/18/wyoming-approves-state-land-leases-for-google-and-tallgrass-data-center-campus-closing-1700-acres-to-public/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Approves land leases for one specific data center project",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T17:09:25.446Z"
+  },
+  {
     "d": "2026-12-17",
     "j": "MN",
     "w": "Minneapolis council",
@@ -1981,6 +2010,40 @@
     ],
     "auto": true,
     "added": "2026-12-20T04:17:27.447Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "AR",
+    "w": "Carroll County Quorum Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Carroll County, Arkansas, extends data center moratorium from one year to three",
+    "b": "The quorum court voted unanimously to lengthen its pause on data centers, AI facilities and crypto mining to June 2029, partly because the county lacks legal staff to draft ordinances. The article gives only 'earlier this week' for the vote date.",
+    "s": [
+      [
+        "KY3",
+        "https://www.ky3.com/2026/12/19/carroll-county-extends-high-intensity-digital-infrastructure-facilities-moratorium-3-years/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "l",
+    "rl": "d",
+    "iw": "County-wide pause on data centers lasting until June 2029.",
+    "pl": [
+      [
+        "Carroll County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T17:09:25.048Z"
   },
   {
     "d": "2026-12-15",
@@ -3809,6 +3872,73 @@
     "added": "2026-12-20T04:17:27.858Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "NM",
+    "w": "NPA Polling for Santa Fe Green Chamber",
+    "lv": "state",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "moratorium",
+      "water",
+      "cost"
+    ],
+    "t": "New Mexico poll: 63% oppose new data centers now, but most back them with enforceable guardrails",
+    "b": "A 1,005-voter survey fielded Nov. 17-22 found 63% oppose new data centers under current conditions; support rose to 58% if bound by enforceable agreements. Over 75% back a pause until safeguards exist. Commissioned by a green business group.",
+    "s": [
+      [
+        "The New Mexico News",
+        "https://nm.news/2026/12/15/poll-nm-voters-want-data-center-guardrails-not-a-ban/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll shows majority want conditions or a pause before projects proceed",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T17:09:26.231Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "WA",
+    "w": "West Richland City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "cost"
+    ],
+    "t": "West Richland tightens interim data center rules, bars crypto mining and private wells",
+    "b": "Council replaced its interim ordinance with stricter standards: no data centers in light industrial zone, no crypto mining anywhere, no private groundwater wells, no noise exemption, and no higher utility costs for existing ratepayers. Permanent rules expected later.",
+    "s": [
+      [
+        "NBC Right Now",
+        "https://www.nbcrightnow.com/top-story/west-richland-tightens-rules-for-data-center-development/article_fe0bb909-0533-4fbc-abcc-6c4cb93d2c40.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Binding interim siting, water and cost conditions in one city.",
+    "pl": [
+      [
+        "West Richland",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T17:09:27.698Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -4806,6 +4936,36 @@
     "added": "2026-12-20T04:17:27.828Z"
   },
   {
+    "d": "2026-12-14",
+    "j": "TX",
+    "w": "ERCOT",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "ERCOT stops reviewing transmission projects justified by data centers and other huge loads",
+    "b": "ERCOT told market participants it will no longer process proposed lines that rely on very large new loads. Of twelve pending projects, six will be studied but not endorsed and six move to the Batch Zero study, to avoid duplicate reviews.",
+    "s": [
+      [
+        "The Texas Dispatch",
+        "https://thetexasdispatch.com/ercot-stops-rpg-review-transmission-projects-large-loads-batch-zero/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Binding grid-planning change slows transmission tied to large loads, statewide.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T17:09:24.866Z"
+  },
+  {
     "d": "2026-12-13",
     "j": "US",
     "w": "Building trades unions",
@@ -5062,6 +5222,35 @@
     ],
     "auto": true,
     "added": "2026-12-17T05:13:40.431Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "CO",
+    "w": "Colorado Public Utilities Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Colorado regulators finalize Xcel large-load tariff: 25 MW threshold, 15-year contracts",
+    "b": "After three days of deliberation, the PUC adopted a modified tariff for new large loads like data centers: 25 MW threshold, 15-year contracts, 80% minimum bills, exit fees and a higher demand charge. A working group returns in 90 days on remaining details.",
+    "s": [
+      [
+        "Colorado Sun",
+        "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding added charges and contract terms for data centers in Xcel territory",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T17:09:25.566Z"
   },
   {
     "d": "2026-12-10",
@@ -5998,6 +6187,41 @@
     ],
     "auto": true,
     "added": "2026-12-20T04:17:24.075Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "US",
+    "w": "Rep. Escobar (D-TX)",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "cost"
+    ],
+    "t": "Escobar bill would set strict conditions on data centers on Pentagon and Energy land",
+    "b": "H.R. 11338, with Rep. Sorensen, would require community benefit agreements, fully renewable power, closed-loop cooling in drought areas and a three-mile buffer from homes for private data centers on Defense and Energy Department land. A companion bill targets improper tax credit claims.",
+    "s": [
+      [
+        "GovInfo (H.R. 11338)",
+        "https://www.govinfo.gov/app/details/BILLS-119hr11338ih"
+      ],
+      [
+        "Nextgov/FCW",
+        "https://www.nextgov.com/policy/2026/12/tech-bills-week-1-year-suspension-of-data-center-construction-holding-ai-developers-liable-nonuser-harm-and-more/417788/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Introduced bill setting binding siting, water and energy conditions on federal-land data centers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-20T17:09:24.110Z"
   },
   {
     "d": "2026-12-09",
@@ -6967,6 +7191,41 @@
     ],
     "auto": true,
     "added": "2026-12-20T04:17:26.803Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "UT",
+    "w": "Utah County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Utah County adopts data center rules: 50-acre minimum, water cap, noise limits",
+    "b": "Commissioners passed regulations requiring at least 50 acres for data centers up to 50 MW, an extra acre per megawatt above that, a 25 million gallon annual water cap and new noise limits. Exact vote count was not reported.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/10/utah-county-just-set-new-rules/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding acreage, water and noise limits for a county",
+    "pl": [
+      [
+        "Utah County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T17:09:25.715Z"
   },
   {
     "d": "2026-12-08",
@@ -23134,6 +23393,40 @@
     "auto": true,
     "added": "2026-12-08T01:39:41.345Z",
     "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-11-16",
+    "j": "CO",
+    "w": "Broe affiliates v. Weld County",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "Lawsuit against Weld approval of Global AI data center dismissed after $62 million land sale",
+    "b": "Three Broe affiliates dropped their suit over the county's approval on Nov. 16, three days after selling 431 acres to GlobalAI entities for $62 million. The same group funded a petition drive that was abandoned unsubmitted. Whether the deals were linked is unclear.",
+    "s": [
+      [
+        "BizWest",
+        "https://bizwest.com/2026/12/20/quid-pro-broe/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Legal challenge to one approved project ends, clearing it",
+    "pl": [
+      [
+        "Weld County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-20T17:09:27.584Z"
   },
   {
     "d": "2026-11-15",
