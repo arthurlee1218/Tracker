@@ -289,6 +289,70 @@
     "added": "2026-12-21T04:48:57.412Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "US",
+    "w": "UMass Amherst poll",
+    "lv": "federal",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting"
+    ],
+    "t": "UMass poll: 65% of Americans oppose a data center in their community",
+    "b": "A September UMass Amherst poll of 1,000 Americans found 65% oppose a data center in their community and 11% support. Republicans were likeliest to support, at 18%, versus 7% of Democrats and 5% of independents. Results were published Dec. 21.",
+    "s": [
+      [
+        "Berkshire Eagle",
+        "https://www.berkshireeagle.com/localnews/umass-poll-finds-broad-opposition-to-ai-data-centers/5703546"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll showing majority opposition to nearby data centers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T21:02:33.530Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "ID",
+    "w": "Twin Falls City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Twin Falls council to vote on tiered data center zoning rules with distance-from-homes limits",
+    "b": "The council scheduled a hearing and vote on rules that ban major data centers within half a mile of homes, limit them to industrial zones with special use permits, and set water, 60 dBA noise and buffer requirements. No moratorium; no application is pending.",
+    "s": [
+      [
+        "KMVT",
+        "https://www.kmvt.com/news/local-news/twin-falls-weighs-new-data-center-rules-as-idaho-cities-press-pause-on-construction-amid-water-land-use-concerns"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding siting, water and noise limits in one city",
+    "pl": [
+      [
+        "Twin Falls",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T21:02:36.931Z"
+  },
+  {
     "d": "2026-12-18",
     "j": "ND",
     "w": "ND Public Service Commission",
@@ -575,6 +639,36 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-20T17:09:25.446Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "US",
+    "w": "Rep. Langworthy, Sen. Gallego",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "disclosure",
+      "water"
+    ],
+    "t": "Bipartisan bill would require AI data centers to report energy and water use to EIA",
+    "b": "H.R. 11554 would have AI data center operators report annual electricity use, split by training, inference and operations, and total water use to the Energy Information Administration, with public aggregated data. Introduced late in the Congress, it must be refiled in January.",
+    "s": [
+      [
+        "Rep. Langworthy press release",
+        "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring"
+      ]
+    ],
+    "im": -1,
+    "ef": "info",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Disclosure-only bill, introduced, expires with the Congress",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T21:02:32.370Z"
   },
   {
     "d": "2026-12-17",
@@ -1318,6 +1412,137 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-21T04:48:56.201Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "GA",
+    "w": "Gov.-elect Bottoms",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "tax",
+      "siting"
+    ],
+    "t": "Georgia's Bottoms says she still wants a data center construction moratorium, despite petition pressure",
+    "b": "Governor-elect Bottoms told reporters she still wants a pause on new data center construction, after proposing in early December only an executive order pausing state tax incentives. Advocates delivered a 4,000-signature petition; the sales tax exemption needs legislative action.",
+    "s": [
+      [
+        "Georgia Recorder (via Now Georgia)",
+        "https://nowgeorgia.com/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Incoming governor's stated pause position; not yet an order",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T21:02:32.047Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "US",
+    "w": "Rep. Schneider, Sen. Warner",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "disclosure",
+      "water"
+    ],
+    "t": "Schneider bill denies bonus depreciation to AI data centers lacking top green certification",
+    "b": "The Data Center Tax Accountability and Disclosure Act would bar bonus depreciation for AI data centers without LEED Gold or Platinum, and require annual energy, water, emissions and backup-power reports, with fines for noncompliance. Warner is sponsoring the Senate companion.",
+    "s": [
+      [
+        "Rep. Schneider press release",
+        "https://schneider.house.gov/media/press-releases/schneider-introduces-bill-protect-local-resources-abuse-large-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tax-break limit plus reporting, only introduced",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T21:02:33.286Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "OH",
+    "w": "Union city council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Union, Ohio, council approves 180-day data center moratorium over mayor's dissent",
+    "b": "Council backed a 180-day pause tied to Panattoni's proposed data center, with the mayor opposed, and agreed to hold a special election on a charter amendment at the earliest legal date. Panattoni says its site plan and grading permit give it vested rights.",
+    "s": [
+      [
+        "WHIO",
+        "https://www.whio.com/news/local/city-council-approves-temporarily-ban-data-centers-part-montgomery-co/IEDMKLU7PZDPXBXTMQQWTEF4G4/"
+      ],
+      [
+        "Dayton 24/7 Now",
+        "https://dayton247now.com/news/local/union-council-advances-180-day-data-center-moratorium-sets-charter-vote-timeline"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "180-day citywide pause aimed at one proposed campus; developer disputes it applies",
+    "pl": [
+      [
+        "Union",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T21:02:33.667Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "CA",
+    "w": "State Sen. Steve Padilla",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "California senator unveils SB 42 limiting state and local help for data centers on federal land",
+    "b": "Padilla's bill would bar state and local agencies from assisting data center projects on federal land unless they first find no serious environmental harm or energy price increase. It was announced Dec. 17 and has not yet had a hearing.",
+    "s": [
+      [
+        "KPBS",
+        "https://www.kpbs.org/news/science-technology/2026/12/18/california-could-limit-cooperation-with-federal-officials-on-data-center-construction"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed state bill adding binding conditions to federal-land projects",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T21:02:37.196Z"
   },
   {
     "d": "2026-12-16",
@@ -2168,6 +2393,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-21T04:48:57.926Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "CO",
+    "w": "Montrose County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Montrose County extends data center application moratorium six months while it writes rules",
+    "b": "Commissioners extended the county's data center moratorium by six months past its start-of-year expiry. Draft rules would require a special use permit with a public hearing. The county has received no data center applications during the pause. Exact vote date and tally were not reported.",
+    "s": [
+      [
+        "KJCT8",
+        "https://www.kjct8.com/news/local-news/montrose-county-extends-data-center-moratorium-6-months-to-craft-new-regulations"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month county pause on new data center applications now in force",
+    "pl": [
+      [
+        "Montrose County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T21:02:36.684Z"
   },
   {
     "d": "2026-12-15",
@@ -4063,6 +4323,41 @@
     "added": "2026-12-20T17:09:27.698Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "NJ",
+    "w": "Westfield Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Westfield, NJ council unanimously bans data centers in all zoning districts",
+    "b": "General Ordinance 2026-25 defines data centers and prohibits them in every zone, citing electricity, water, heat and noise. The planning board found it consistent with the master plan on Dec. 7.",
+    "s": [
+      [
+        "Westfield Patch",
+        "https://patch.com/new-jersey/westfield/westfield-bans-data-centers-all-zoning-districts"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent townwide prohibition adopted unanimously",
+    "pl": [
+      [
+        "Westfield",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T21:02:35.466Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -5088,6 +5383,77 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-20T17:09:24.866Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "TN",
+    "w": "Greene County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Greene County, Tennessee adopts data center overlay district with size tiers and water limits",
+    "b": "Commissioners unanimously approved an overlay that sorts data centers by size, confines larger ones to industrial zones, requires special hearings, utility studies and annual water and power reports, and allows permit revocation above a water-use cap.",
+    "s": [
+      [
+        "WGRV",
+        "https://wgrv.com/county-commission-tightens-data-center-regulations/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding county siting, water and reporting rules for data centers",
+    "pl": [
+      [
+        "Greene County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T21:02:35.851Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "WA",
+    "w": "Chelan County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Chelan County commissioners decline six-month data center pause, plan 2027 rules review",
+    "b": "Commissioners took no action on a proposed six-month halt to new data center land-use applications and will revisit regulations in 2027, possibly through interim zoning controls. Microsoft's Malaga project would have been exempt.",
+    "s": [
+      [
+        "Your Source One",
+        "https://www.yoursourceone.com/columbia_basin/chelan-county-commissioners-decline-data-center-moratorium-plan-2027-review/article_bf10c8f9-4bb5-490d-ac9e-3ff33b845ee1.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed pause not adopted; talk of interim rules later",
+    "pl": [
+      [
+        "Chelan County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T21:02:37.778Z"
   },
   {
     "d": "2026-12-13",
@@ -6346,6 +6712,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-20T17:09:24.110Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "GA",
+    "w": "Savannah City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Savannah council extends large data center moratorium by up to 60 days",
+    "b": "Council voted to extend the pause on data centers of 10 MW or more, and on converting big warehouses, while staff write permanent rules. The extension runs up to 60 days beyond the original 155-day pause.",
+    "s": [
+      [
+        "WSAV",
+        "https://www.yahoo.com/news/articles/savannah-city-leaders-discuss-data-030834300.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "City pause extended up to 60 days, aimed at data centers",
+    "pl": [
+      [
+        "Savannah",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T21:02:35.631Z"
   },
   {
     "d": "2026-12-09",
@@ -12058,6 +12459,37 @@
     ],
     "auto": true,
     "added": "2026-12-17T05:13:41.806Z"
+  },
+  {
+    "d": "2026-12-03",
+    "j": "MI",
+    "w": "Rep. DeSana (R), Michigan House",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting",
+      "water"
+    ],
+    "t": "Michigan House bill would require local voter approval for new data centers",
+    "b": "HB 6509 would require majority approval from voters in the host community and any local government within five miles, bar resubmission for two years, require data center zoning districts, closed-loop cooling and on-site wastewater treatment. Referred to committee Dec. 3.",
+    "s": [
+      [
+        "WILX",
+        "https://www.wilx.com/2026/12/20/michigan-bill-would-give-voters-say-new-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Introduced bill adding voter veto and water rules statewide; not yet moving",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T21:02:35.178Z"
   },
   {
     "d": "2026-12-02",
