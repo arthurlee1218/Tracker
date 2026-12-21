@@ -254,6 +254,41 @@
     "added": "2026-12-19T04:35:41.090Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "TX",
+    "w": "Sherman City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Sherman council to vote on removing data centers from every zoning district",
+    "b": "Council is set to vote on a zoning update that defines data centers for the first time and would drop them from all city zoning districts, so any new proposal would need further action. Officials say they want rules in place before the next project arrives.",
+    "s": [
+      [
+        "KXII",
+        "https://www.kxii.com/2026/12/16/sherman-council-vote-limiting-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed ordinance bars data centers in all districts; vote scheduled, not adopted",
+    "pl": [
+      [
+        "Sherman",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-21T04:48:57.412Z"
+  },
+  {
     "d": "2026-12-18",
     "j": "ND",
     "w": "ND Public Service Commission",
@@ -1255,6 +1290,36 @@
     "added": "2026-12-20T04:17:27.756Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "GA",
+    "w": "Environmental groups at Georgia Capitol",
+    "lv": "state",
+    "k": "politics",
+    "st": "protest",
+    "ty": [
+      "moratorium",
+      "water"
+    ],
+    "t": "Atlanta activists rally for data center pause with environmental safeguards",
+    "b": "Environment Georgia, the Sierra Club and allies rallied at the Capitol, urging governor-elect Bottoms to deliver her promised pause, and to add enforceable water and air protections, transparency and an end to data center tax subsidies.",
+    "s": [
+      [
+        "Hyperlocal Loop",
+        "https://hyperlocalloop.com/atlanta-activists-rally-for-data-center-moratorium-as-gov-elect-bottoms-pledges-pause/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Protest demanding a statewide pause; talk only",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T04:48:56.201Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -2044,6 +2109,65 @@
     ],
     "auto": true,
     "added": "2026-12-20T17:09:25.048Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "VA",
+    "w": "Joint Subcommittee on Tax Policy",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Virginia tax panel sends data center tax exemption report to General Assembly, 11-0",
+    "b": "The legislative subcommittee voted unanimously to forward its report weighing options on the data center sales tax exemption, due to run to 2035, without endorsing one. Debate moves to the 2027 session.",
+    "s": [
+      [
+        "GSM Global",
+        "https://gsmglobalnews.com/article/d20261216-sub13254-vadatacenter1.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposal stage options on tax break repeal or limits; no endorsement yet",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T04:48:57.634Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "CO",
+    "w": "Colorado lawmakers and lobbyists",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "Colorado legislators weigh rival 2027 bills: tiered data center tax breaks versus strict limits",
+    "b": "An industry-backed draft would give data center developers tiered sales and use tax breaks tied to clean power and water goals. Sen. Cathy Kipp is drafting a limits-focused bill. Governor-elect Weiser wants a single bill. Both approaches failed in 2026; the session starts Jan. 11.",
+    "s": [
+      [
+        "Colorado Sun",
+        "https://coloradosun.com/2026/12/16/colorado-data-centers-incentives-legislature/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Draft incentive bill is proposal-stage; a rival restrictive bill is also drafted.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-21T04:48:57.926Z"
   },
   {
     "d": "2026-12-15",
