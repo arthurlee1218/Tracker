@@ -610,6 +610,42 @@
     "added": "2026-12-22T06:04:52.222Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "TN",
+    "w": "Wilson County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Wilson County, Tennessee adopts data center zoning rules with 1,000-foot setbacks",
+    "b": "Commissioners voted unanimously for rules requiring light-industrial siting with special approval, 1,000-foot setbacks, closed-loop cooling, noise monitoring, utility letters that rates won't rise, and paid third-party review. Effective on approval.",
+    "s": [
+      [
+        "FOX 17",
+        "https://fox17.com/news/local/wilson-county-approves-data-center-rules-addressing-utility-bills-water-use-and-noise"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, water, noise and utility conditions in force countywide",
+    "pl": [
+      [
+        "Wilson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T19:03:04.327Z"
+  },
+  {
     "d": "2026-12-18",
     "j": "ND",
     "w": "ND Public Service Commission",
@@ -1864,6 +1900,146 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-22T06:04:48.751Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "OH",
+    "w": "Ohio General Assembly",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "disclosure",
+      "water",
+      "siting"
+    ],
+    "t": "Ohio House passes final data center bill 53-40, sending it to DeWine",
+    "b": "After the Senate's 21-11 vote, the House approved a rewritten bill that makes a 50% sales tax break conditional on offsetting power use, caps county abatements at 50%, and bans local officials' NDAs. DeWine has 10 days to act.",
+    "s": [
+      [
+        "WOSU",
+        "https://www.wosu.org/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Passed both chambers; trims tax break, bans NDAs, adds conditions; awaits signature",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-22T19:03:03.281Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NJ",
+    "w": "Randolph Township Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Randolph council finalizes ban on data centers and battery storage in every zone",
+    "b": "Randolph's council adopted its ordinance barring data centers and battery storage in all zoning districts. Owners may still seek a use variance, with conditions including half of power from on-site renewables, closed-loop cooling and a demolition bond. Vote count not reported.",
+    "s": [
+      [
+        "Morristown Minute",
+        "https://morristownminute.org/randolph-bans-data-centers-and-battery-storage-facilities-in-every-zone/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent townwide prohibition with variance route; final adoption of tracked ordinance",
+    "pl": [
+      [
+        "Randolph Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T19:03:04.128Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "CO",
+    "w": "Larimer County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Larimer planners recommend strict data center rules short of an outright ban",
+    "b": "The county planning commission backed a policy governing data center approvals that staff say is strict enough to deter operators, though it stops short of a ban. County commissioners take it up at a January 11 hearing.",
+    "s": [
+      [
+        "1310 KFKA",
+        "https://1310kfka.com/news/12/larimer-planning-commission-recommends-strict-data-center-rules/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Recommended county siting rules, not yet adopted; binding if commissioners approve.",
+    "pl": [
+      [
+        "Larimer County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T19:03:04.357Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "OR",
+    "w": "State attorneys, Umatilla court",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting"
+    ],
+    "t": "State answers Umatilla lawsuit over Kotek's data center permit pause; six judges recuse",
+    "b": "State lawyers filed their first response to Umatilla and its county's petition, saying DEQ has approved two permits and losses are economic, not irreparable. No hearing is set after six local judges stepped aside. Resolution is unlikely this year.",
+    "s": [
+      [
+        "OPB",
+        "https://www.opb.org/article/2026/12/22/eastern-oregon-pro-data-center-permit-pause/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Court fight over a statewide permit pause that remains in force",
+    "pl": [
+      [
+        "Umatilla",
+        "city"
+      ],
+      [
+        "Umatilla County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T19:03:15.412Z"
   },
   {
     "d": "2026-12-16",
@@ -4714,6 +4890,41 @@
     "added": "2026-12-22T06:04:50.314Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "ND",
+    "w": "Mandan voters",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Mandan voters ban data centers of 25 MW or more in special election",
+    "b": "Unofficial results showed 3,159 votes for and 805 against the ban on data centers of 25 MW or more, with turnout under 21%. A canvass was due to certify the result. Stark Power's 300 MW proposal had no formal application yet.",
+    "s": [
+      [
+        "KFGO",
+        "https://kfgo.com/2026/12/16/mandan-voters-adopt-ban-on-large-scale-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Voter-approved permanent citywide ban above 25 MW, results unofficial pending canvass",
+    "pl": [
+      [
+        "Mandan",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T19:03:03.929Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -7138,6 +7349,36 @@
     ],
     "auto": true,
     "added": "2026-12-21T21:02:35.631Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "AZ",
+    "w": "Attorney General Kris Mayes",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "disclosure"
+    ],
+    "t": "Mayes says SpaceX hid its role in Cochise data center and project should be rejected",
+    "b": "At a press conference after the planning commission's 7-2 approval, Mayes said SpaceX used a shell name for months. She lacks standing to appeal as a non-resident and expects a local resident to challenge it before the supervisors.",
+    "s": [
+      [
+        "KJZZ",
+        "https://www.kjzz.org/politics/2026-12-13/mayes-says-elon-musks-secretive-involvement-is-cause-to-reject-massive-cochise-county-data-center"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Statewide official urges rejection of one named project; talk only.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-22T19:03:14.665Z"
   },
   {
     "d": "2026-12-09",
