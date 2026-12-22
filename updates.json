@@ -353,6 +353,263 @@
     "added": "2026-12-21T21:02:36.931Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "MN",
+    "w": "St. Cloud City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "St. Cloud council unanimously adopts one-year data center moratorium",
+    "b": "After a hearing where all 20 speakers opposed data centers, the council voted 7-0 for a pause of up to a year, starting 30 days after approval. It follows the council's November rejection of zoning rules. Small existing on-site data centers may still expand.",
+    "s": [
+      [
+        "KNSI",
+        "https://knsiradio.com/2026/12/21/st-cloud-city-council-approves-one-year-data-center-moratorium-in-7-0-vote/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "City-wide pause of up to a year, adopted but starts in 30 days",
+    "pl": [
+      [
+        "St. Cloud",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:49.002Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "SD",
+    "w": "Rapid City council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Rapid City council passes interim data center limits, banning hyperscale projects",
+    "b": "Council gave final approval 9-0 with one abstention to interim rules: no hyperscale facilities, under 50 MW, 10,000 gallons of water a day, no evaporative cooling, 65 dB noise cap and 3,000-foot setback from residential zones. Takes effect after publication; fuller ordinance goes to planners Jan. 21.",
+    "s": [
+      [
+        "The Rapid City Post",
+        "https://rapidcitypost.com/interim-data-center-ordinance-clears-final-hurdle"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Binding interim size, water and setback limits in one city",
+    "pl": [
+      [
+        "Rapid City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:49.206Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "IA",
+    "w": "Sioux City council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Sioux City council gives final 3-2 approval to data center rules",
+    "b": "Final reading passed 3-2; the mayor and mayor pro tem wanted a development agreement. Rules require decommissioning plans, noise limits, closed-loop cooling, proof of power supply, and council site review above 75 MW. A Winnebago Tribal Council member said most tribal concerns were included.",
+    "s": [
+      [
+        "KTIV",
+        "https://www.ktiv.com/2026/12/22/sioux-city-is-open-data-center-businesses-sioux-city-council-passes-ordinance-regulating-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding noise, water and review conditions; no ban or pause",
+    "pl": [
+      [
+        "Sioux City",
+        "city"
+      ],
+      [
+        "Winnebago Tribe of Nebraska",
+        "tribal"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:49.365Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "LA",
+    "w": "St. Charles Parish Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "St. Charles Parish rezones Luling-area land for heavy industry despite data center worries",
+    "b": "The parish council approved moving about 1,000 acres of Esperanza land from highway commercial to industrial zoning, which the parish's rules allow data centers in. The landowner said it was for a road project. Residents feared heavy industry, including data centers.",
+    "s": [
+      [
+        "WDSU",
+        "https://www.wdsu.com/article/st-charles-parish-approves-esperanza-zoning-change/74765837"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Industrial rezoning could allow data centers; no specific project named.",
+    "pl": [
+      [
+        "St. Charles Parish",
+        "county"
+      ],
+      [
+        "Luling",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:50.568Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "MS",
+    "w": "Walls aldermen",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Walls, Mississippi, tables 1,225-acre rezoning at packed special meeting, no new date",
+    "b": "Walls aldermen tabled the request to rezone about 1,225 acres along U.S. 61 from agricultural to light industrial, where a data center is one possible use. The planning commission recommended denial in September. No date was set to revisit it.",
+    "s": [
+      [
+        "Action News 5",
+        "https://www.actionnews5.com/2026/12/21/data-center-discussion-tabled-walls-after-residents-pack-town-hall/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Rezoning delayed again; outcome undecided, data center only one possible use",
+    "pl": [
+      [
+        "Walls",
+        "city"
+      ],
+      [
+        "DeSoto County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:51.122Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "SC",
+    "w": "Spartanburg County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Spartanburg County gives final approval to 50 MW Jones Road data center at old crypto site",
+    "b": "At a special meeting days before Christmas, council gave third and final reading to a development agreement letting SC 1 Mining Site upgrade a crypto-mining site at 300 Jones Road for high-performance computing, about 50 MW. Residents had urged waiting for new members.",
+    "s": [
+      [
+        "Fox Carolina",
+        "https://www.foxcarolina.com/2026/12/22/spartanburg-county-council-gives-final-approval-data-center-300-jones-road/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final approval of one specific project",
+    "pl": [
+      [
+        "Spartanburg County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:51.515Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "ID",
+    "w": "Twin Falls City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Twin Falls adopts zoning rules limiting data centers by distance from homes and rivers",
+    "b": "Council approved Ordinance 2026-013: industrial zones only, special use permits, impact tiers by distance to homes, 60 dBA noise cap, and bans near the Snake River and Rock Creek. No data center is yet proposed in the city.",
+    "s": [
+      [
+        "KMVT",
+        "https://www.kmvt.com/news/local-news/twin-falls-city-council-approves-new-zoning-rules-governing-how-and-where-data-centers-can-be-proposed"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting, noise and water limits adopted for one city",
+    "pl": [
+      [
+        "Twin Falls",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:52.222Z"
+  },
+  {
     "d": "2026-12-18",
     "j": "ND",
     "w": "ND Public Service Commission",
@@ -669,6 +926,40 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-21T21:02:32.370Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "AL",
+    "w": "Bessemer city leaders",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting"
+    ],
+    "t": "Bessemer approves blasting permits for QTS Project Marvel; neighbors object",
+    "b": "Bessemer approved blasting permits at the QTS Project Marvel site, with blasting allowed 9 a.m. to 5 p.m., Monday to Saturday. The mayor says an agreement from the prior administration required it; neighbors say they were promised input first.",
+    "s": [
+      [
+        "WBRC",
+        "https://www.wbrc.com/2026/12/22/bessemer-neighbors-frustrated-with-blasting-permits-given-project-marvel-data-center/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permits let one specific campus keep building",
+    "pl": [
+      [
+        "Bessemer",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:51.885Z"
   },
   {
     "d": "2026-12-17",
@@ -1543,6 +1834,36 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-21T21:02:37.196Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "US",
+    "w": "FERC",
+    "lv": "federal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "FERC accepts PJM's third co-location compliance filing; broader large-load plan still pending",
+    "b": "At its Dec. 17 meeting FERC accepted PJM's compliance filing on co-located load rules and clarified its June order. PJM's Nov. 16 large-load proposal, including fast energization and a 50 MW netting cap, was left for a later order.",
+    "s": [
+      [
+        "Build",
+        "https://build.inc/insights/ferc-approves-pjm-co-located-data-center-rules"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding grid interconnection rules for co-located data centers in PJM territory",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-22T06:04:48.751Z"
   },
   {
     "d": "2026-12-16",
@@ -4358,6 +4679,41 @@
     "added": "2026-12-21T21:02:35.466Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "OK",
+    "w": "Osage Nation",
+    "lv": "tribal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Osage principal chief signs moratorium on data centers on tribal lands",
+    "b": "Principal Chief Joe Tillman signed ONCA 27-03, pausing data center development on land the Osage Nation owns or holds in trust. It has no end date. Google's proposed Project Spring on the reservation needs a tribal lease.",
+    "s": [
+      [
+        "Public Radio Tulsa (KOSU)",
+        "https://www.publicradiotulsa.org/local-regional/2026-12-18/osage-principal-chief-signs-data-center-pause-other-bills-into-law"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Signed pause on tribal land with no stated end date.",
+    "pl": [
+      [
+        "Osage Nation",
+        "tribal"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:50.314Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -5741,6 +6097,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-20T17:09:25.566Z"
+  },
+  {
+    "d": "2026-12-11",
+    "j": "AR",
+    "w": "AVAIO Digital",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "AVAIO expands lawsuit to exempt whole Pulaski County data center campus from new rules",
+    "b": "After a federal judge denied an injunction on Dec. 7, AVAIO amended its complaint on Dec. 11, arguing the county's data center rules should not cover its approved site or future expansion. Only five of its planned buildings have site plan approval.",
+    "s": [
+      [
+        "Arkansas Times via WOL",
+        "https://www.wol.com/2026/12/22/avaio-digital-expands-lawsuit-seeking-to-exempt-its-entire-data-center-project-from-county-regulations/"
+      ]
+    ],
+    "im": 0,
+    "ef": "fast",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Developer lawsuit seeks to avoid county limits; not yet decided.",
+    "pl": [
+      [
+        "Pulaski County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-22T06:04:50.723Z"
   },
   {
     "d": "2026-12-10",
