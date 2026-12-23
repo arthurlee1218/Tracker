@@ -73,6 +73,35 @@
     "added": "2026-11-27T07:32:19.708Z"
   },
   {
+    "d": "2027-01-01",
+    "j": "VA",
+    "w": "Virginia SCC and Dominion",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Virginia rules making data centers pay upfront for grid buildout take effect Jan. 1",
+    "b": "New utility rules start January 1: data center customers pay upfront for power infrastructure built for them and sign long-term contracts with fees if they fall short of projected demand. Dominion says it has not yet seen requests drop.",
+    "s": [
+      [
+        "WVTF",
+        "https://www.wvtf.org/news/2026-12-22/virginia-regulatory-changes-that-aim-to-make-data-centers-pay-their-fair-share-begin-january-1st"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Upfront payment and minimum-demand contracts add cost for data centers in Dominion territory",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T18:57:08.987Z"
+  },
+  {
     "d": "2026-12-28",
     "j": "ND",
     "w": "Harmony Township board",
@@ -179,6 +208,99 @@
     ],
     "auto": true,
     "added": "2026-12-23T05:26:30.292Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "US",
+    "w": "PJM Interconnection",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "PJM's 2029/30 capacity auction clears at the price cap, 16.3 GW short",
+    "b": "Results published Dec. 22 show the auction cleared at the $337.83 cap and fell about 16,313 MW below the reliability target, with data center load a main driver. PJM proposes a backstop auction and non-firm service for large loads, pending FERC approval.",
+    "s": [
+      [
+        "StockAnalysis (news wire)",
+        "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Grid shortfall tied to data center load; proposed large-load curtailment and costs",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T18:57:04.673Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "WI",
+    "w": "Sen. Baldwin",
+    "lv": "federal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting"
+    ],
+    "t": "Baldwin urges Army to halt Fort McCoy data center plan, citing missing local notice",
+    "b": "Wisconsin's Sen. Baldwin wrote the Army asking it to stop plans for a power-and-data-center lease at Fort McCoy, saying state and local officials weren't told. She asked about rates, water and farms. Bids are due Feb. 2; she wants a reply by Jan. 11.",
+    "s": [
+      [
+        "Urban Milwaukee",
+        "https://urbanmilwaukee.com/2026/12/22/baldwin-opposes-armys-proposed-data-center-at-fort-mccoy-in-wisconsin/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Senator's letter against one federal-land project; talk only.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T18:57:05.630Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "VT",
+    "w": "Pownal petitioners",
+    "lv": "local",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Pownal residents petition for advisory vote on two-year data center pause",
+    "b": "After the select board let a pause bylaw die for lack of a second on Dec. 10, residents are gathering signatures to put an advisory question on the March 2, 2027 town meeting asking for a two-year interim bylaw on AI data centers.",
+    "s": [
+      [
+        "Bennington Banner",
+        "https://www.benningtonbanner.com/local-news/pownal-petition-seeks-town-vote-on-a-data-center-moratorium/5706317"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Petition for non-binding advisory vote seeking a two-year pause",
+    "pl": [
+      [
+        "Pownal",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:07.826Z"
   },
   {
     "d": "2026-12-21",
@@ -921,6 +1043,111 @@
     "added": "2026-12-23T05:26:30.528Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "OH",
+    "w": "Vienna Township trustees",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Vienna Township, Ohio, trustees approve zoning allowing data centers with 400-foot setback",
+    "b": "Trustees voted 2-1 after a public hearing to adopt base zoning language that permits data centers at least 400 feet from any property line. One trustee said the rules can be changed later. No specific project was named.",
+    "s": [
+      [
+        "WFMJ",
+        "https://www.wfmj.com/news/local-news/vienna-trustees-approve-data-center-zoning-language/article_526cb575-c86d-4857-bcee-d322e95b7c2e.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding setback rule that also opens the township to data centers.",
+    "pl": [
+      [
+        "Vienna Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:06.337Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "TN",
+    "w": "Wilson County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Wilson County, Tennessee, adopts permanent data center zoning rules as moratorium ends",
+    "b": "Commissioners unanimously passed zoning rules defining data centers, where they can be built and limits on water and power use. They replace the six-month moratorium approved in June, which was ending.",
+    "s": [
+      [
+        "WSMV",
+        "https://www.wsmv.com/2026/12/22/wilson-county-approves-updated-zoning-rules-include-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding county siting, water and power limits, permanent, direct",
+    "pl": [
+      [
+        "Wilson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:08.007Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "CO",
+    "w": "Aurora City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Aurora bans large data centers within 750 feet of homes, adds permit rules",
+    "b": "Council voted unanimously to bar data centers of 30 MW or more within 750 feet of residential neighborhoods. Sites 750 feet to half a mile away need a conditional use permit, public hearing and third-party noise study. Screening required; takes effect in 30 days.",
+    "s": [
+      [
+        "Newsweek (via Yahoo)",
+        "https://www.yahoo.com/news/us/articles/colorado-city-approves-750-foot-183428338.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 2,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding setback and permit conditions in one city, adopted but not yet in effect",
+    "pl": [
+      [
+        "Aurora",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:09.550Z"
+  },
+  {
     "d": "2026-12-18",
     "j": "ND",
     "w": "ND Public Service Commission",
@@ -1271,6 +1498,35 @@
     ],
     "auto": true,
     "added": "2026-12-22T06:04:51.885Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "WI",
+    "w": "FERC",
+    "lv": "federal",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "FERC accepts ATC deals making Microsoft's Mount Pleasant load pay for its transmission",
+    "b": "FERC accepted amended agreements between ATC and We Energies covering lines for Microsoft's Mount Pleasant campus. The large customer bears construction financing costs and a 15-year minimum charge, retroactive to July 1. The Wisconsin PSC still must approve.",
+    "s": [
+      [
+        "WisBusiness (ATC release)",
+        "https://www.wisbusiness.com/2026/atc-ferc-approves-atc-agreements-to-protect-customers-from-large-load-transmission-costs/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 4,
+    "du": "l",
+    "rl": "d",
+    "iw": "Binding cost allocation to one data center customer in ATC territory.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T18:57:06.644Z"
   },
   {
     "d": "2026-12-17",
@@ -2317,6 +2573,41 @@
     "added": "2026-12-22T19:03:15.412Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "CA",
+    "w": "Fresno City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Fresno council tables proposed 10-year citywide data center ban until February",
+    "b": "After a contentious hearing, the council voted 5-0 to table the proposed decade-long data center ban. One member noted data centers cannot be built under current policy anyway. An ad hoc committee will shape the ordinance before a February vote.",
+    "s": [
+      [
+        "ABC30 Fresno",
+        "https://abc30.com/post/fresno-city-council-tables-proposed-10-year-data-center-ban/20174081/"
+      ]
+    ],
+    "im": 0,
+    "ef": "ban",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed ban delayed, so no binding effect yet",
+    "pl": [
+      [
+        "Fresno",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:10.215Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -3259,6 +3550,35 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-23T05:26:28.610Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "US",
+    "w": "13 PJM states and DC",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting"
+    ],
+    "t": "Thirteen PJM states and DC file FERC complaint over grid operator governance",
+    "b": "The states say PJM's board selection, stakeholder process and state oversight are unjust and unreasonable, as data center demand strains the grid. They want states to have more say in how the region handles large loads.",
+    "s": [
+      [
+        "TechTarget",
+        "https://www.techtarget.com/news/pjm-states-take-governance-fight-to-ferc-as-data-center-demand-grows/886368/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Governance complaint seeks state control over grid decisions driven by data center load",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T18:57:04.911Z"
   },
   {
     "d": "2026-12-15",
@@ -5292,6 +5612,75 @@
     ],
     "auto": true,
     "added": "2026-12-23T05:26:29.471Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "MI",
+    "w": "Cleveland Township board",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Cleveland Township, Michigan, adopts data center moratorium running to 2030",
+    "b": "The township board unanimously adopted a temporary moratorium halting data center applications until January 1, 2030, at its December meeting, according to the Leelanau News. No tally was given.",
+    "s": [
+      [
+        "Leelanau Enterprise",
+        "https://www.leelanaunews.com/article/9504,cleveland-township-approves-data-center-moratorium"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "Binding pause on applications for over 24 months in one township.",
+    "pl": [
+      [
+        "Cleveland Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:06.944Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "ND",
+    "w": "Mandan voters",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Mandan voters ban data centers of 25 MW or more with about 80% support",
+    "b": "In a special election with under 21% turnout, Mandan voters approved the ban on large data centers inside city limits, reported at about 80% in favor. The city administrator calls the cap a virtual ban on hyperscale projects. Canvass was set for Dec. 22.",
+    "s": [
+      [
+        "KFYR-TV",
+        "https://www.kfyrtv.com/2026/12/16/nearly-4000-vote-mandan-special-election-with-80-backing-data-center-restrictions/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Voter-approved size cap works as a permanent ban",
+    "pl": [
+      [
+        "Mandan",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:07.583Z"
   },
   {
     "d": "2026-12-14",
@@ -10318,6 +10707,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-20T04:17:23.891Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "NV",
+    "w": "Nevada environmental agency (NDEP)",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "Nevada issues draft air permit for first data center gas plant; tribe seeks hearing",
+    "b": "The state environmental agency released a draft air permit for Fleet Data Centers' 144 MW South Valley gas plant in Storey County. The Nevada Conservation League and Pyramid Lake Paiute Tribe want more comment time; a public hearing is expected in early February before the State Environmental Commission decides.",
+    "s": [
+      [
+        "Nevada Current (via Yahoo)",
+        "https://www.yahoo.com/news/us/articles/racing-things-built-data-center-120045516.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Draft permit for one gas plant serving data centers; final decision pending",
+    "pl": [
+      [
+        "Storey County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T18:57:09.911Z"
   },
   {
     "d": "2026-12-07",
