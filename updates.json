@@ -112,6 +112,75 @@
     "added": "2026-12-19T04:35:41.003Z"
   },
   {
+    "d": "2026-12-28",
+    "j": "AL",
+    "w": "Chilton County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Chilton County sets Dec. 28 special vote on 30-year tax abatement for data center land",
+    "b": "Commissioners called a Christmas-week special meeting on a Chapter 9B abatement for Alabama Land Venture Group, which wants to market about 160 unzoned acres to data centers. No operator is named. A state law cuts maximum terms to 20 years from Jan. 1.",
+    "s": [
+      [
+        "WBRC",
+        "https://www.wbrc.com/2026/12/23/chilton-county-commissioners-call-special-meeting-tax-break-land-that-could-become-data-center-site/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed long tax break for data center land, scheduled vote",
+    "pl": [
+      [
+        "Chilton County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:30.841Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "NY",
+    "w": "Buffalo Common Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Buffalo Common Council approves two-year ban on new data centers",
+    "b": "The council approved a two-year moratorium on data centers within city limits, following the state's one-year pause. The report does not say whether the vote was a resolution or a local law. Officials say the time will go to updating codes and tax rules.",
+    "s": [
+      [
+        "Spectrum News Buffalo",
+        "https://spectrumlocalnews.com/nys/buffalo/politics/2026/12/22/buffalo-common-council-approves-2-year-data-center-moratorium"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Two-year city pause approved; legal form unclear, so adopted not yet in force",
+    "pl": [
+      [
+        "Buffalo",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:30.292Z"
+  },
+  {
     "d": "2026-12-21",
     "j": "MN",
     "w": "St. Cloud council",
@@ -644,6 +713,212 @@
     ],
     "auto": true,
     "added": "2026-12-22T19:03:04.327Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "US",
+    "w": "Sutherland Institute / Y2 Analytics",
+    "lv": "federal",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting"
+    ],
+    "t": "Conservative think tank poll: 49% of Americans oppose new data center construction, 72% in Utah",
+    "b": "The Sutherland Institute's tech policy report, based on fall online surveys of 519 national voters and 602 Utahns (margin about 4%), found opposition to new data center construction far higher in Utah than nationally.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/21/utah-data-centers-which-pro/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll showing roughly half of Americans oppose new construction.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T05:26:28.727Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "MN",
+    "w": "No Dirty Data Centers MN coalition",
+    "lv": "state",
+    "k": "politics",
+    "st": "campaign",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Minnesota coalition presses lawmakers for statewide hyperscale data center pause",
+    "b": "A coalition of community and advocacy groups says more than 50 Minnesota municipalities have passed moratoriums and wants the 2027 Legislature to adopt a temporary statewide pause while the state writes uniform planning, zoning and environmental review rules. An industry group argues projects bring economic benefits.",
+    "s": [
+      [
+        "KSTP",
+        "https://kstp.com/kstp-news/push-grows-for-statewide-pause-on-hyperscale-data-center-development-in-minnesota/"
+      ],
+      [
+        "Blandin on Broadband",
+        "https://blandinonbroadband.org/2026/12/22/new-coalition-talking-up-statewide-pause-on-hyperscale-data-center-development-in-minnesota/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Advocacy push for a statewide pause; talk only, no bill passed",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T05:26:29.098Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "SD",
+    "w": "Rapid City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Rapid City adopts interim data center limits on final reading, 9-0 with one abstention",
+    "b": "After rejecting a moratorium 7-3, the council passed interim rules setting water, power, noise and setback limits for hyperscale data centers, as a stopgap until fuller rules arrive in early 2027. One member abstained.",
+    "s": [
+      [
+        "South Dakota Public Broadcasting",
+        "https://www.sdpb.org/business-economics/2026-12-22/rapid-city-council-approves-interim-ordinance-regulating-data-centers"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Binding interim siting, water and power limits in one city",
+    "pl": [
+      [
+        "Rapid City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:29.321Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "IA",
+    "w": "Sioux City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water",
+      "permitting"
+    ],
+    "t": "Sioux City passes data center and crypto mining zoning rules on final reading, 3-2",
+    "b": "The council gave final approval after earlier 5-0 votes on the first two readings. Two members dissented, one wanting a development agreement covering water and decommissioning in the ordinance itself.",
+    "s": [
+      [
+        "KSCJ",
+        "https://kscj.com/2026/12/22/sioux-city-council-passes-data-center-ordinance-amendment/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding zoning conditions on data centers in one city",
+    "pl": [
+      [
+        "Sioux City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:29.922Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "PA",
+    "w": "Plains Township commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting",
+      "water"
+    ],
+    "t": "Plains Township limits data centers to industrial zone and adds water studies",
+    "b": "Luzerne County township commissioners adopted a zoning amendment allowing data centers only in the industrial zone by conditional use, plus subdivision rules requiring water, geotechnical and tree studies on large sites. A landowner's curative challenge is set for a Dec. 28 hearing.",
+    "s": [
+      [
+        "Times Leader",
+        "https://www.timesleader.com/news/1772219/plains-twp-restricts-data-centers-to-i-1-zone-landowner-curative-amendment-hearing-set-for-dec-28"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding siting and study rules for one township, permanent",
+    "pl": [
+      [
+        "Plains Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:30.041Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "TX",
+    "w": "Sherman City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "Sherman tables ordinance removing data centers from every zoning district",
+    "b": "Council sent the proposed first-ever data center definition and zoning removal back to staff after the mayor said the wording could sweep in server rooms and telecom facilities. It is expected back next month.",
+    "s": [
+      [
+        "KXII",
+        "https://www.kxii.com/2026/12/23/sherman-council-tables-data-center-zoning-change-approves-park-senior-convention-center-projects/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed citywide ban delayed for rewording; still only proposed.",
+    "pl": [
+      [
+        "Sherman",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:30.528Z"
   },
   {
     "d": "2026-12-18",
@@ -2927,6 +3202,65 @@
     "added": "2026-12-21T21:02:36.684Z"
   },
   {
+    "d": "2026-12-16",
+    "j": "US",
+    "w": "PJM Interconnection",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "PJM warns of possible rolling outages from summer 2027, seeks power to curtail new data centers first",
+    "b": "PJM's Dec. 16 notice cites a tight supply balance and a 6.5 GW shortfall for 2027-28, driven by data center load. It wants authority to curtail new large users before residential customers and plans to refile its rejected framework in 2027.",
+    "s": [
+      [
+        "T&D World",
+        "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 4,
+    "du": "m",
+    "rl": "i",
+    "iw": "Proposed curtailment priority for new large loads in PJM; still a proposal.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T05:26:28.478Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "US",
+    "w": "Commerce Department",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting"
+    ],
+    "t": "Commerce sends draft rule barring Chinese firms from remote AI compute in U.S. data centers to White House review",
+    "b": "A draft interim final rule restricting country-of-concern access to U.S. data centers is in regulatory review. Lutnick told senators it should come out within a couple of weeks. Text is not public; its legal basis is an earlier executive order.",
+    "s": [
+      [
+        "CBS News",
+        "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Would restrict who may use U.S. data center capacity; still a draft.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-23T05:26:28.610Z"
+  },
+  {
     "d": "2026-12-15",
     "j": "ND",
     "w": "Mandan voters",
@@ -4923,6 +5257,41 @@
     ],
     "auto": true,
     "added": "2026-12-22T19:03:03.929Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "ND",
+    "w": "Mandan voters",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Mandan certifies voter-approved ban on data centers of 25 MW or more",
+    "b": "City officials certified the Dec. 15 special election, in which about 80% backed the ban. The limit effectively blocks hyperscale projects such as a proposed 300 MW campus inside city limits.",
+    "s": [
+      [
+        "KFYR-TV",
+        "https://www.kfyrtv.com/2026/12/22/results-mandan-special-election-certified/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Voter-passed permanent ban on large data centers in one city",
+    "pl": [
+      [
+        "Mandan",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:29.471Z"
   },
   {
     "d": "2026-12-14",
@@ -7379,6 +7748,48 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-22T19:03:14.665Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "AL",
+    "w": "Demopolis City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Demopolis council approves tax-in-lieu deal for unnamed 3,100-acre data center east of town",
+    "b": "The council approved a 30-year payment-in-lieu-of-taxes agreement for a multi-building data center campus on about 3,100 acres, with payments of $5.5 million and up per building. Hale and Marengo county commissions must also sign off, and some changes may return to them.",
+    "s": [
+      [
+        "Greensboro Watchman",
+        "https://greensborowatchman.com/2026/12/19/hale-county-a-partner-in-data-center-tax-agreement"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 2,
+    "rc": 3,
+    "du": "l",
+    "rl": "d",
+    "iw": "Adopted 30-year tax deal for a specific campus, county approvals pending",
+    "pl": [
+      [
+        "Demopolis",
+        "city"
+      ],
+      [
+        "Hale County",
+        "county"
+      ],
+      [
+        "Marengo County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-23T05:26:31.126Z"
   },
   {
     "d": "2026-12-09",
