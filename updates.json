@@ -175,6 +175,36 @@
     "added": "2026-12-23T05:26:30.841Z"
   },
   {
+    "d": "2026-12-23",
+    "j": "NY",
+    "w": "Gov. Hochul",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "tax"
+    ],
+    "t": "Hochul signs data center moratorium bill after deal to amend it in January",
+    "b": "Hochul signed the legislature's moratorium just before the deadline. It covers new data centers of 36 MW or more, running through 2027 and six months past the state grid review. A January chapter amendment would curb tax breaks and discounted hydropower.",
+    "s": [
+      [
+        "WAMC",
+        "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Statewide signed pause on large data centers, about a year or more",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T18:35:17.351Z"
+  },
+  {
     "d": "2026-12-22",
     "j": "NY",
     "w": "Buffalo Common Council",
@@ -374,6 +404,108 @@
     ],
     "auto": true,
     "added": "2026-12-24T05:33:01.830Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "KY",
+    "w": "Henderson County Fiscal Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Henderson County, Kentucky, adopts data center moratorium of up to two years",
+    "b": "Henderson County's fiscal court approved a temporary data center moratorium at its last meeting of 2026, alongside wind and solar rules. It runs up to two years or until the county updates its ordinance. The vote count was not reported.",
+    "s": [
+      [
+        "14 News",
+        "https://www.14news.com/2026/12/23/henderson-fiscal-court-approves-wind-solar-rules-data-center-moratorium/"
+      ],
+      [
+        "Beloud",
+        "https://www.beloud.com/news/153798852"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County-wide temporary pause, adopted, up to two years",
+    "pl": [
+      [
+        "Henderson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T18:35:18.035Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "AZ",
+    "w": "Cochise County residents",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Residents appeal Cochise County's approval of SpaceX data center to supervisors",
+    "b": "Two appeals were filed Dec. 22 and 23 against the planning commission's 7-2 approval of SpaceX's Colossus 3 campus. Appellants cite round-the-clock construction, expansion to about 1,351 acres, floodplain siting and unclear generator locations. Supervisors can uphold, change or remand.",
+    "s": [
+      [
+        "KTAR",
+        "https://ktar.com/arizona-technology-news/spacex-data-center-cochise-county-appeals"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Appeal seeks to undo one project's approval; pending before supervisors",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T18:35:18.440Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "AZ",
+    "w": "Commissioner René Lopez",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "Arizona commissioner who backed APS rate hike asks to reopen the case",
+    "b": "Five days after the 3-2 vote approving APS rates with steeper increases for data centers, Commissioner René Lopez asked the Corporation Commission to reopen the case, citing the burden on residential customers. The commission takes it up at its next open meeting.",
+    "s": [
+      [
+        "The Inference",
+        "https://theinference.org/article/the-commissioner-who-voted-for-the-aps-rate-hike-wants-it-reopened"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Could change how costs are split between data centers and households",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T18:35:18.504Z"
   },
   {
     "d": "2026-12-21",
@@ -1323,6 +1455,70 @@
     "added": "2026-12-24T05:33:01.585Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "US",
+    "w": "League of Conservation Voters poll",
+    "lv": "federal",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting",
+      "cost"
+    ],
+    "t": "LCV poll in seven swing states finds strong support for data center guardrails",
+    "b": "A GSG Political poll for the League of Conservation Voters, fielded Nov. 11-24 in seven states, found a 76-point margin for stronger data center guardrails and about three-quarters backing wind and solar power for them.",
+    "s": [
+      [
+        "League of Conservation Voters",
+        "https://www.lcv.org/media-center/new-poll-voters-across-key-states-with-new-governors-and-early-democratic-primaries-call-for-data-center-guardrails-and-affordable-clean-energy/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll shows voters favor binding limits; advocacy-sponsored",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T18:35:16.099Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "MA",
+    "w": "Jonathan Kraft, Kraft Group",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting"
+    ],
+    "t": "Kraft says no Sutton data center unless the town invites it",
+    "b": "Kraft Group's president said the family will respect voters on the proposed ban or moratorium at the Jan. 4 special town meeting. The $16 billion, 900 MW campus drew packed, angry public meetings.",
+    "s": [
+      [
+        "The Boston Globe",
+        "https://www.bostonglobe.com/2026/12/22/metro/jonathan-kraft-on-sutton-data-center-proposal-backlash/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Developer pledges to drop project if town opposes",
+    "pl": [
+      [
+        "Sutton",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T18:35:17.459Z"
+  },
+  {
     "d": "2026-12-20",
     "j": "US",
     "w": "President Trump",
@@ -1770,6 +1966,41 @@
     ],
     "auto": true,
     "added": "2026-12-24T05:32:59.775Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "OK",
+    "w": "Beltline Energy subsidiary",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Developer sues Yukon in federal court after council pauses data center applications",
+    "b": "A Beltline Energy subsidiary says its purchase of 184 acres of city land allows a data center without further discretionary approvals. Yukon's council unanimously paused new applications until new rules or July 31, 2027.",
+    "s": [
+      [
+        "KOKH Fox 25",
+        "https://okcfox.com/news/local/lawsuit-filed-in-federal-court-after-yukon-pauses-data-center-applications"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Lawsuit challenges a pause; outcome undecided, so talk-level force.",
+    "pl": [
+      [
+        "Yukon",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T18:35:17.984Z"
   },
   {
     "d": "2026-12-17",
@@ -2914,6 +3145,41 @@
     "auto": true,
     "added": "2026-12-24T05:33:01.233Z",
     "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "KS",
+    "w": "Johnson County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Johnson County, Kansas, commissioners back 7-0 start on zoning rules for data centers",
+    "b": "Committee of the Whole voted unanimously to let staff hire a consultant and begin drafting data center zoning for unincorporated areas, where rules are now silent. No project is pending. Review of study parameters is tentatively set for June 2027.",
+    "s": [
+      [
+        "Johnson County Post",
+        "https://johnsoncountypost.com/2026/12/24/johnson-county-commission-making-data-center-rules-304611/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Early step toward binding siting rules; no regulation yet",
+    "pl": [
+      [
+        "Johnson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T18:35:16.457Z"
   },
   {
     "d": "2026-12-16",
@@ -6156,6 +6422,75 @@
     "linkCheck": "blocked-by-site"
   },
   {
+    "d": "2026-12-15",
+    "j": "TX",
+    "w": "Federal judge, Sierra Club suit",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting",
+      "siting"
+    ],
+    "t": "Federal judge weighs Clean Air Act suit over Vantage and VoltaGrid data center gas plants",
+    "b": "A San Antonio federal judge heard Sierra Club and Public Citizen's claim that Vantage data center gas engines needed major-source permits. He asked about citizen suits after state permits; final briefs are due Jan. 19, 2027.",
+    "s": [
+      [
+        "Public Health Watch",
+        "https://publichealthwatch.org/2026/12/21/federal-judge-weighs-shutting-down-vantage-voltagrid-data-center-power-plants/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Suit could force stricter air permits on two gas-powered campuses",
+    "pl": [
+      [
+        "Bexar County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T18:35:15.924Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AK",
+    "w": "AIDEA board",
+    "lv": "state",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "AIDEA board drops request for 6,800 acres near Houston after state cancels transfer",
+    "b": "The development authority's board voted 7-0 to withdraw its bid for the Mat-Su land, ending a yearlong industrial district effort tied to possible data centers. The state had already canceled its approval of the transfer.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaska.news/c/alaska-news/about-6800-acres-near-houston-will-stay-state-land-after-aidea-withdraws-its-request"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Land transfer for industrial park withdrawn; project blocked",
+    "pl": [
+      [
+        "Matanuska-Susitna Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T18:35:18.704Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -7325,6 +7660,36 @@
     ],
     "auto": true,
     "added": "2026-12-24T05:33:02.027Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "MI",
+    "w": "Attorney General Nessel",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "cost"
+    ],
+    "t": "Outgoing Michigan AG urges legislature to pass statewide data center moratorium",
+    "b": "Dana Nessel said lawmakers should enact a roughly six-month pause on new data centers while rules on noise, pollution and power bills are written, preferring a law over an executive order. She leaves office Jan. 1.",
+    "s": [
+      [
+        "Detroit News via Yahoo",
+        "https://www.yahoo.com/news/politics/articles/ag-dana-nessel-says-lawmakers-195121388.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 5,
+    "du": "s",
+    "rl": "d",
+    "iw": "Call for a statewide six-month pause; talk only, no bill moving",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T18:35:16.214Z"
   },
   {
     "d": "2026-12-13",
