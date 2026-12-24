@@ -303,6 +303,79 @@
     "added": "2026-12-23T18:57:07.826Z"
   },
   {
+    "d": "2026-12-22",
+    "j": "WV",
+    "w": "WV DEP",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "water",
+      "permitting"
+    ],
+    "t": "West Virginia DEP hears public on Monarch data center gas pipeline permit; steel collapse confirmed",
+    "b": "At a virtual hearing, residents urged strict stormwater limits or a shutdown of the Mason County Monarch campus. The agency confirmed a Dec. 6 steel trestle collapse but said it falls outside its stormwater authority. Comments on the 20-mile pipeline permit close Jan. 4.",
+    "s": [
+      [
+        "WCHS-TV",
+        "https://wchstv.com/news/local/structural-collapse-not-related-to-construction-pause-source-close-to-monarch-says"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "i",
+    "iw": "Stormwater permit for gas line serving data center campus; hearing stage, public pushing limits",
+    "pl": [
+      [
+        "Mason County",
+        "county"
+      ],
+      [
+        "Putnam County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.274Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "AK",
+    "w": "Alaska DNR",
+    "lv": "state",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "Alaska cancels approval of 6,800-acre AIDEA land transfer near Houston after board withdrawal",
+    "b": "Seven days after the AIDEA board dropped its request, the state formally canceled approval of the transfer on Dec. 22. The land stays public. The plan had listed data centers among possible uses and drew over 2,300 mostly opposed comments.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaska.news/c/alaska-news/about-6800-acres-near-houston-will-stay-state-land-after-aidea-withdraws-its-request"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Withdrawn industrial land bid with data centers among uses; no project committed",
+    "pl": [
+      [
+        "Matanuska-Susitna Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.830Z"
+  },
+  {
     "d": "2026-12-21",
     "j": "MN",
     "w": "St. Cloud council",
@@ -1148,6 +1221,137 @@
     "added": "2026-12-23T18:57:09.550Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "IL",
+    "w": "Illinois lawmakers",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "disclosure",
+      "permitting"
+    ],
+    "t": "Illinois negotiators eye January lame-duck vote on data center operating license bill",
+    "b": "After the POWER Act stalled again, HB 5846 would require Secretary of State operating licenses, ban NDAs and condition new sites on water permits. Renewable energy requirements remain the main dispute. A construction moratorium bill, HB 5844, is the fallback.",
+    "s": [
+      [
+        "NPR Illinois",
+        "https://www.nprillinois.org/government-politics/2026-12-21/illinois-power-act-stalls-again-whats-next-for-data-center-regulations"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding licensing, water and NDA limits; not yet passed",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T05:32:59.125Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "MO",
+    "w": "St. Charles County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "St. Charles County, Missouri, introduces six-month extension of data center moratorium through July 2027",
+    "b": "A bill introduced Dec. 21 would add six months to the county's data center pause, passed unanimously in July, while permanent rules are developed. The council has adjourned for the year, so the bill returns Jan. 11.",
+    "s": [
+      [
+        "St. Louis Public Radio",
+        "https://www.stlpr.org/health-science-environment/2026-12-22/st-charles-county-data-center-moratorium"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed extension of county pause; introduced, not yet adopted",
+    "pl": [
+      [
+        "St. Charles County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:32:59.193Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "TN",
+    "w": "Carter County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Carter County, Tennessee, sends data center zoning rules back as too weak",
+    "b": "Commissioners unanimously returned draft rules to the planning commission after a public hearing, asking for hard noise limits and caps on size and power use. The planning commission is expected to retake it Jan. 26; a one-year moratorium runs to August 2027.",
+    "s": [
+      [
+        "WCYB",
+        "https://wcyb.com/news/local/carter-county-commission-sends-data-center-regulations-back-for-changes"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Draft siting rules to be tightened; not yet adopted",
+    "pl": [
+      [
+        "Carter County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.585Z"
+  },
+  {
+    "d": "2026-12-20",
+    "j": "US",
+    "w": "President Trump",
+    "lv": "federal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting"
+    ],
+    "t": "Trump tells data center builders to contact officials in Alabama, Louisiana and West Virginia",
+    "b": "In a Truth Social post, Trump pointed developers to three states, naming no incentives or conditions. Coverage ties it to Google, Amazon and other projects there and to the new federal permitting law's grid-cost rules. No state reaction was reported.",
+    "s": [
+      [
+        "GazeWire",
+        "https://gazewire.com/technology-innovation/trump-names-alabama-louisiana-west-virginia-as-data-center-targets"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 0,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Presidential signal steering developers toward friendly states; talk only, no rule",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T05:32:58.633Z"
+  },
+  {
     "d": "2026-12-18",
     "j": "ND",
     "w": "ND Public Service Commission",
@@ -1527,6 +1731,45 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-23T18:57:06.644Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "PA",
+    "w": "Cumberland County judge",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Judge pauses construction at PAX-1 data center site in Middlesex Township",
+    "b": "A Cumberland County judge temporarily halted land development at the PAX-1 campus while neighbors' land-use appeals proceed, and refused to dismiss the case. A scheduling conference is set for Jan. 15 and an evidentiary hearing for early March.",
+    "s": [
+      [
+        "WGAL",
+        "https://www.wgal.com/article/cumberland-county-judge-pauses-pax-1-data-center/74763504"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 1,
+    "du": "s",
+    "rl": "d",
+    "iw": "Court stay on one project until appeal resolved; Friday date inferred",
+    "pl": [
+      [
+        "Middlesex Township",
+        "township"
+      ],
+      [
+        "Cumberland County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:32:59.775Z"
   },
   {
     "d": "2026-12-17",
@@ -2608,6 +2851,71 @@
     "added": "2026-12-23T18:57:10.215Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "LA",
+    "w": "New Orleans City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "New Orleans council votes 6-1 to ban hyperscale data centers and limit smaller ones",
+    "b": "Council approved zoning direction banning large data centers, confining smaller ones to parts of New Orleans East and the CBD, with a 1,000-foot residential buffer. City attorneys still draft the final rules for a later vote.",
+    "s": [
+      [
+        "Fox 8",
+        "https://www.fox8live.com/2026/12/17/new-orleans-city-council-bans-hyperscale-data-centers-limits-where-smaller-facilities-can-be-built/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Citywide ban on large facilities; ordinance still to be drafted and adopted",
+    "pl": [
+      [
+        "New Orleans",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.044Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "TX",
+    "w": "Texas Public Utility Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Texas PUC makes big data center loads pay transmission on 85% of peak for 15 years",
+    "b": "The commission adopted its Senate Bill 6 rule: loads of 75 MW or more pay transmission charges on at least 85% of contracted peak demand for 15 years, and cost allocation moves to 12 coincident peaks.",
+    "s": [
+      [
+        "Utility Dive",
+        "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 5,
+    "du": "l",
+    "rl": "d",
+    "iw": "Binding statewide minimum transmission billing on large loads",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.233Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -3579,6 +3887,71 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-23T18:57:04.911Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "MD",
+    "w": "Calvert Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Calvert planners defer countywide data center ban recommendation six months",
+    "b": "The planning commission voted unanimously to postpone its recommendation on Text Amendment 26-31, which would bar data centers from industrial zones, citing the commissioners' extension of the site-plan freeze to August 2028 and pending state work.",
+    "s": [
+      [
+        "The BayNet",
+        "https://thebaynet.com/calvert-planning-commission-defers-data-center-vote-for-6-more-months/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed permanent county ban delayed; freeze already in force",
+    "pl": [
+      [
+        "Calvert County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:32:59.638Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "LA",
+    "w": "Louisiana Public Service Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "permitting",
+      "cost"
+    ],
+    "t": "Louisiana regulators approve seven Entergy gas plants for Meta's data center, 4-1",
+    "b": "The commission approved a $16 billion plan for about 5.3 GW of gas generation serving Meta's Richland Parish campus, and rejected a Sierra Club bid to reopen the record. Davante Lewis dissented. Meta signed a 20-year minimum-bill contract.",
+    "s": [
+      [
+        "Utility Dive",
+        "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/"
+      ]
+    ],
+    "im": 1,
+    "ef": "fast",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "i",
+    "iw": "Approves power supply for one named campus; tied to data center demand",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T05:33:00.640Z",
+    "linkCheck": "blocked-by-site"
   },
   {
     "d": "2026-12-15",
@@ -5683,6 +6056,106 @@
     "added": "2026-12-23T18:57:07.583Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "VA",
+    "w": "Loudoun supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Loudoun supervisors uphold denial of Deimos substation serving Stack data center, 7-1",
+    "b": "Supervisors backed the planning commission's rejection of a 26-acre NOVEC substation meant to power a nearby Stack data center, citing weak transition to neighborhoods and visual impact. Stack has sued to force approval; no hearing is set.",
+    "s": [
+      [
+        "Loudoun Now",
+        "https://www.loudounnow.com/news/loudoun-supervisors-uphold-deimos-substation-denial/article_fd0365c3-42a5-40ec-afac-1191602d1bac.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final county denial of one substation tied to a data center campus",
+    "pl": [
+      [
+        "Loudoun County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.323Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "CO",
+    "w": "Colorado Public Utilities Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost"
+    ],
+    "t": "Colorado regulators approve tougher Xcel large-load data center tariff with 25 MW threshold",
+    "b": "After three days of deliberation, regulators tightened the tariff to 25 MW, required 15-year contracts covering 80% of power, set a $20.78 per kW-month demand charge and rejected confidential custom deals. A working group settles rate details within 90 days; the written order is pending.",
+    "s": [
+      [
+        "Colorado Sun",
+        "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-xcel-energy-tariff-on-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding higher charges and long contracts for large loads; details pending",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.614Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AZ",
+    "w": "Marana town council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Marana approves 4-2 settlement letting TMR build data center, with a 40 acre-foot groundwater cap",
+    "b": "To end a $305 million Prop 207 lawsuit, the council let TMR skip rezoning, capped cooling groundwater at 40 acre-feet and required rainwater harvesting. Initial fill water must come from outside the Avra Valley subbasin.",
+    "s": [
+      [
+        "Arizona Daily Star",
+        "https://tucson.com/news/local/government-politics/article_92e46a2b-fcf5-4cce-ae92-99c91e0b451d.html"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one project via settlement, with water limits",
+    "pl": [
+      [
+        "Marana",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:33:01.660Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -6779,6 +7252,79 @@
     ],
     "auto": true,
     "added": "2026-12-21T21:02:37.778Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "IN",
+    "w": "Flywheel / St. Joseph County",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Developer files rezoning for $13 billion, 627-acre data center campus in St. Joseph County",
+    "b": "Flywheel Infrastructure's Project Wrigley asks to rezone about 627 acres, mostly in Greene Township. A plan commission hearing is set for Jan. 19. The council president says he was caught off guard; the developer says it will seek no tax abatement.",
+    "s": [
+      [
+        "WNDU",
+        "https://www.wndu.com/2026/12/23/st-joseph-county-leaders-respond-13-billion-data-center-proposal/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Rezoning request filed; hearing scheduled; no decision yet",
+    "pl": [
+      [
+        "St. Joseph County",
+        "county"
+      ],
+      [
+        "Greene Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:32:58.945Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "AK",
+    "w": "Petersburg Borough Assembly",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "permitting"
+    ],
+    "t": "Petersburg adopts pause on all new data center permits through September 2027",
+    "b": "The assembly adopted the pause, which bars building, electrical, plumbing and land use permits for new or expanded data centers, including pending applications. It freezes a small cannery-site project whose developer has threatened to sue. Staff report due June 2027. Earlier broadening vote was 4-3.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaska.news/c/alaska-news/petersburg-adopts-a-pause-on-new-data-centers-freezing-the-cannery-project-until-fall-2027"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "In-force borough-wide permit pause lasting about nine months",
+    "pl": [
+      [
+        "Petersburg Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-24T05:33:02.027Z"
   },
   {
     "d": "2026-12-13",
