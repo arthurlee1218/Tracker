@@ -269,6 +269,40 @@
     "added": "2026-12-24T18:35:17.351Z"
   },
   {
+    "d": "2026-12-23",
+    "j": "AZ",
+    "w": "Opponents of Cochise SpaceX campus",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Four appeals filed against Cochise County approval of SpaceX 6-gigawatt data center",
+    "b": "Appeals, including one from Sierra Club and residents, say the planning commission lacked authority and notice was inadequate. The supervisors will hear them, possibly around Jan. 15, and still must approve a development agreement before any building permits.",
+    "s": [
+      [
+        "KVOA",
+        "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Appeals seek to overturn approval of one project; board hearing pending",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T18:35:55.267Z"
+  },
+  {
     "d": "2026-12-22",
     "j": "NY",
     "w": "Buffalo Common Council",
@@ -1693,6 +1727,41 @@
     ],
     "auto": true,
     "added": "2026-12-25T05:13:49.052Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "IA",
+    "w": "Estherville City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Estherville restarts data center ordinance with new Jan. 4 public hearing",
+    "b": "After the ordinance failed its second reading Dec. 7 for lack of a full-council majority, the council set a fresh Jan. 4, 2027 hearing on one combined ordinance with stricter noise rules. A PathOne facility awaits the rules.",
+    "s": [
+      [
+        "KCAU via Yahoo News",
+        "https://www.yahoo.com/news/articles/estherville-city-council-sets-date-031501057.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding noise and size rules, scheduled for hearing",
+    "pl": [
+      [
+        "Estherville",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T18:35:54.597Z"
   },
   {
     "d": "2026-12-20",
@@ -3391,6 +3460,107 @@
     ],
     "auto": true,
     "added": "2026-12-25T05:13:48.613Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "US",
+    "w": "FERC chairman Swett",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "permitting"
+    ],
+    "t": "FERC names special advisor to implement new permitting law, seeks stakeholder input",
+    "b": "At its first meeting since the permitting law was signed, FERC's chair named Michael Haddad to lead implementation, including the data center grid-cost provisions, and invited short recommendations from stakeholders. A technical conference notice is expected.",
+    "s": [
+      [
+        "Holland & Knight",
+        "https://www.hklaw.com/en/insights/publications/2026/12/ferc-names-baaja-implementation-special-advisor"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 6,
+    "du": "p",
+    "rl": "i",
+    "iw": "Implementation of law making data centers cover grid costs; early step",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-25T18:35:53.414Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "ME",
+    "w": "Maine Data Center Advisory Council",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "water",
+      "cost",
+      "disclosure"
+    ],
+    "t": "Maine advisory council finishes 50 recommended guardrails for data centers of 20 MW or more",
+    "b": "At its final meeting the council settled on 50 recommendations, including a Public Utilities Commission review of each facility, clean-energy requirements, siting on industrial or polluted land, published permit and wastewater reports, and PFAS limits. The report goes to lawmakers and the governor by Jan. 29.",
+    "s": [
+      [
+        "The Maine Monitor via AP (WRAL)",
+        "https://www.wral.com/news/ap/c149f-as-jay-data-center-project-restarts-maine-advisory-council-recommends-new-regulations/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advisory recommendations for binding limits, not yet law",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-25T18:35:54.975Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NM",
+    "w": "NM Department of Justice",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "New Mexico attorney general sues Lea County and Google over $135 billion data center bonds",
+    "b": "The state's civil complaint in Lea County's district court says the county's industrial revenue bond votes broke state law, including open meetings rules. It asks the court to void the ordinances and halt bond issuance and fund releases while it decides.",
+    "s": [
+      [
+        "Source NM",
+        "https://sourcenm.com/2026/12/18/new-mexico-doj-sues-lea-county-google-over-135b-data-center-deal/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Lawsuit seeking to block one project's bond financing; outcome pending",
+    "pl": [
+      [
+        "Lea County",
+        "county"
+      ],
+      [
+        "Hobbs",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T18:35:55.156Z"
   },
   {
     "d": "2026-12-16",
@@ -6738,6 +6908,80 @@
     ],
     "auto": true,
     "added": "2026-12-24T18:35:18.704Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "KS",
+    "w": "Osawatomie City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Osawatomie council approves rezoning for Project Catalyst data center campus",
+    "b": "The council unanimously approved the rezoning needed for the roughly 280-acre Project Catalyst campus. A neighbors' protest petition required a supermajority. The city manager says a development agreement and permits are still needed, and a citizen ban petition is before Miami County court.",
+    "s": [
+      [
+        "KOFO Radio",
+        "https://kofo.com/2026/12/21/oz-council-cites-money-from-data-center/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Rezoning approved for one named campus; development agreement and permits remain",
+    "pl": [
+      [
+        "Osawatomie",
+        "city"
+      ],
+      [
+        "Miami County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T18:35:53.911Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "AL",
+    "w": "Phenix City council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Phenix City, Alabama, council enacts five-year pause on new and expanded data centers",
+    "b": "The council unanimously enacted a temporary five-year moratorium on establishing, building or materially expanding data centers within city limits, to study zoning, utility capacity and environmental effects. No data center permits are pending. Reported Dec. 23; the vote was on the Dec. 15 agenda.",
+    "s": [
+      [
+        "Citizen of East Alabama",
+        "https://www.citizenofeastalabama.com/news/council-approves-fall-line-exchange-retail-agreement/article_401da7af-acdf-44d1-b7a9-4fc239b8af69.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "City-wide pause in force, five years, aimed at data centers",
+    "pl": [
+      [
+        "Phenix City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T18:35:55.065Z",
+    "linkCheck": "blocked-by-site"
   },
   {
     "d": "2026-12-14",
