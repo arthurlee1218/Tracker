@@ -38,6 +38,41 @@
     "added": "2026-12-19T04:35:41.389Z"
   },
   {
+    "d": "2027-01-14",
+    "j": "AK",
+    "w": "Fairbanks North Star Borough Assembly",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "permitting"
+    ],
+    "t": "Fairbanks borough Assembly to hear pause on large data center permits Jan. 14",
+    "b": "The Assembly sets a Jan. 14 hearing on pausing permits for data centers of 5 MW or more or over 40,000 square feet, through June 2028. The planning commission backed it 11-0. A vote could come that night.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaska.news/c/alaska-news/fairbanks-borough-could-stop-permitting-large-data-centers-as-soon-as-mid-january"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed 18-month permit pause for large data centers, scheduled for hearing",
+    "pl": [
+      [
+        "Fairbanks North Star Borough",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T05:13:49.620Z"
+  },
+  {
     "d": "2027-01-12",
     "j": "WI",
     "w": "Madison Common Council",
@@ -173,6 +208,35 @@
     ],
     "auto": true,
     "added": "2026-12-23T05:26:30.841Z"
+  },
+  {
+    "d": "2026-12-24",
+    "j": "CT",
+    "w": "CT legislative leaders",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Connecticut House speaker floats five-to-six-month statewide data center moratorium for 2027 session",
+    "b": "Speaker Matt Ritter suggested a short moratorium from January to draft rules. Senate leader Bob Duff expects a priority bill. Lamont's office did not back a statewide pause, favors local decisions and supports repealing the 2021 tax incentives.",
+    "s": [
+      [
+        "CT Mirror",
+        "https://ctmirror.org/2026/12/24/data-center-legislation-ct-2027/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 5,
+    "du": "s",
+    "rl": "d",
+    "iw": "Leaders float a statewide pause; governor noncommittal, so proposal stage",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-25T05:13:48.473Z"
   },
   {
     "d": "2026-12-23",
@@ -506,6 +570,45 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-24T18:35:18.504Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "OH",
+    "w": "Braceville Township trustees",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Braceville Township, Ohio, extends data center moratorium six months before it expires",
+    "b": "Trustees voted to extend the township's data center moratorium, first enacted in June, by six months. No project has been proposed; officials say they want more time for zoning review. The vote date and count were not reported.",
+    "s": [
+      [
+        "WFMJ",
+        "https://www.wfmj.com/news/local-news/braceville-township-trustees-extend-data-center-moratorium/article_c235e059-495f-47c2-9034-93407eb05a49.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month township pause in force, no project pending",
+    "pl": [
+      [
+        "Braceville Township",
+        "township"
+      ],
+      [
+        "Trumbull County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T05:13:48.104Z"
   },
   {
     "d": "2026-12-21",
@@ -1517,6 +1620,79 @@
     ],
     "auto": true,
     "added": "2026-12-24T18:35:17.459Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "IA",
+    "w": "Palo City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Palo council annexes and zones Linn County land for proposed Google data center, 5-0",
+    "b": "The council voted 5-0 to annex and zone the land near the Duane Arnold Energy Center. A council member said it approves no project yet. Google is to fund water and sewer upgrades; development, utility and road agreements remain, with construction targeted for the first quarter.",
+    "s": [
+      [
+        "CBS 2 Iowa",
+        "https://cbs2iowa.com/news/local/palo-council-votes-5-0-to-annex-linn-county-land-tied-to-proposed-google-data-center"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Annexation and zoning clear one named Google campus; agreements still pending",
+    "pl": [
+      [
+        "Palo",
+        "city"
+      ],
+      [
+        "Linn County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T05:13:48.423Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "FL",
+    "w": "Auburndale City Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Auburndale commissioners unanimously advance one-year pause on large data centers",
+    "b": "Auburndale's commission passed first reading of a 12-month pause on data center and 50 MW-plus applications. Hillwood's Pace Road project is exempt as vested. A binding final vote is set for Jan. 4.",
+    "s": [
+      [
+        "Spectrum Bay News 9 / ABC Action News",
+        "https://www.tampabay28.com/news/region-polk/auburndale-moves-toward-data-center-pause-but-controversial-project-can-keep-moving"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "First reading of a 12-month pause; final vote pending, one project exempt",
+    "pl": [
+      [
+        "Auburndale",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T05:13:49.052Z"
   },
   {
     "d": "2026-12-20",
@@ -3182,6 +3358,41 @@
     "added": "2026-12-24T18:35:16.457Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "GA",
+    "w": "Federal judge, N.D. Georgia",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Federal judge refuses to block Coweta's Jan. 12 data center referendum",
+    "b": "Chief Judge Leigh Martin May denied, without prejudice, a landowner's bid to stop the Jan. 12 vote on repealing the Project Sail rezoning and banning data centers. A state-court challenge over petition signatures is still pending.",
+    "s": [
+      [
+        "Times-Herald",
+        "https://www.times-herald.com/data_center/judge-wont-stop-coweta-data-center-vote/article_4714094e-8599-4f3d-9ec5-bc0ee5fdabb9.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Ruling keeps a countywide ban referendum on the ballot; not yet decided",
+    "pl": [
+      [
+        "Coweta County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T05:13:48.613Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -4218,6 +4429,44 @@
     "auto": true,
     "added": "2026-12-24T05:33:00.640Z",
     "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "IN",
+    "w": "Indianapolis Metropolitan Development Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Indianapolis postpones vote on Metrobloks data center tax breaks at mayor's request",
+    "b": "The commission unanimously delayed incentives for Metrobloks' $3.4 billion Martindale-Brightwood data center, at the mayor's office's request. No new date was set. The deal would give 60% property tax relief on buildings and 90% on equipment; residents oppose it.",
+    "s": [
+      [
+        "WFYI",
+        "https://www.wfyi.org/wfyi-news/2026-12-16/city-asks-for-delay-on-tax-break-vote-for-martindale-brightwood-data-center"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tax breaks for one project, delayed and still unvoted",
+    "pl": [
+      [
+        "Indianapolis",
+        "city"
+      ],
+      [
+        "Marion County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-25T05:13:47.220Z"
   },
   {
     "d": "2026-12-15",
