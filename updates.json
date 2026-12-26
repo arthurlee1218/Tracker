@@ -750,6 +750,76 @@
     "added": "2026-12-25T05:13:48.104Z"
   },
   {
+    "d": "2026-12-22",
+    "j": "IN",
+    "w": "St. Joseph County council president",
+    "lv": "local",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "St. Joseph County leaders defend zoning process while weighing hyperscale ban and possible pause",
+    "b": "The council president and a commissioner said no shortcuts around zoning law would be taken near Potato Creek State Park, where no rezoning has been filed. A hyperscale ban bill returns to committee Jan. 12 and must pass by mid-February; a temporary moratorium is also discussed.",
+    "s": [
+      [
+        "WNDU",
+        "https://www.wndu.com/2026/12/22/st-joseph-county-council-president-commissioner-call-data-center-policy-protecting-residents/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Officials discuss a ban and possible pause but have not adopted either.",
+    "pl": [
+      [
+        "St. Joseph County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T17:35:53.064Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "WY",
+    "w": "Cheyenne Finance Committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "tax"
+    ],
+    "t": "Cheyenne committee gives no backing to Microsoft's $35 million infrastructure deal ahead of Dec. 28 council vote",
+    "b": "A motion to advance the agreement died for lack of a second. Critics say it would shield Microsoft's projects from rules a new data center advisory group might propose. The full council takes it up Dec. 28 without a recommendation.",
+    "s": [
+      [
+        "Cap City News",
+        "https://capcity.news/latest-news/2026/12/22/microsofts-35m-infrastructure-agreement-scrutinized-during-city-committee-meeting/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "Deal would lock in development rights for Microsoft; still unapproved",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T17:35:55.263Z"
+  },
+  {
     "d": "2026-12-21",
     "j": "MN",
     "w": "St. Cloud council",
@@ -1867,6 +1937,76 @@
     ],
     "auto": true,
     "added": "2026-12-25T18:35:54.597Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "NJ",
+    "w": "Lawrence Township Planning Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Lawrence planners urge council to hold off on townwide data center ban until master plan",
+    "b": "The planning board recommended the council wait for the new master plan before banning data centers, saying it wants a stronger ordinance that survives court challenges. An official says the October ban must be reintroduced in 2027; a town hall is set for Jan. 14.",
+    "s": [
+      [
+        "Lawrenceville Patch",
+        "https://patch.com/new-jersey/lawrenceville/lawrence-data-center-ban-stalls-must-be-reintroduced-2027"
+      ]
+    ],
+    "im": 0,
+    "ef": "ban",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed town ban stalled and not adopted, so talk-level force",
+    "pl": [
+      [
+        "Lawrence Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T17:35:53.946Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "MS",
+    "w": "Lamar County residents",
+    "lv": "local",
+    "k": "politics",
+    "st": "protest",
+    "ty": [
+      "siting",
+      "water"
+    ],
+    "t": "Residents pack Lamar County supervisors meeting against data center at Eagle One Mega Site",
+    "b": "Residents raised water, health and noise worries about an unnamed company's data center talks at the Eagle One Mega Site. The board president said no decision comes before a public question session planned for January. The development partnership says no incentives are sought.",
+    "s": [
+      [
+        "WTOK",
+        "https://www.wtok.com/2026/12/22/residents-pack-lamar-county-board-supervisors-meeting-oppose-data-center/"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Local opposition to a proposed site; no binding action yet",
+    "pl": [
+      [
+        "Lamar County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T17:35:54.177Z"
   },
   {
     "d": "2026-12-20",
@@ -7124,6 +7264,41 @@
     "linkCheck": "blocked-by-site"
   },
   {
+    "d": "2026-12-15",
+    "j": "WI",
+    "w": "Ashland County Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Ashland County, Wisconsin, board adopts 18-month pause on large and hyperscale data centers",
+    "b": "The county board passed the moratorium 13-6 and rejected, 11-8, a substitute that would have paused only permits above one megawatt for 90 days. It runs 18 months or until permanent zoning rules are adopted. Small and medium facilities are not covered.",
+    "s": [
+      [
+        "Ashland Daily Press (via NewsBreak)",
+        "https://www.newsbreak.com/ashland-daily-press-1593119/5089198046724-ashland-county-passes-data-center-moratorium"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted county pause on large data centers lasting up to 18 months.",
+    "pl": [
+      [
+        "Ashland County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T17:35:52.792Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -8323,6 +8498,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-24T18:35:16.214Z"
+  },
+  {
+    "d": "2026-12-14",
+    "j": "IN",
+    "w": "Huntington County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Huntington County, Indiana, adopts data center noise limits and setbacks in zoning overhaul",
+    "b": "Commissioners voted 3-0 to approve a rewritten development ordinance with new data center regulations. It sets noise limits and setbacks, and exceptions need a variance from the Board of Zoning Appeals. The article gives no specific distances or decibel levels.",
+    "s": [
+      [
+        "The Plain Dealer",
+        "https://www.plaindealerin.com/news/county-adopts-new-zoning-code-data-center-rules/article_0eaa461f-c01f-5d85-97d3-70d76f39946c.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding county noise and setback rules for data centers, adopted 3-0.",
+    "pl": [
+      [
+        "Huntington County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T17:35:52.377Z"
   },
   {
     "d": "2026-12-13",
