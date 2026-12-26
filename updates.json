@@ -108,6 +108,41 @@
     "added": "2026-11-27T07:32:19.708Z"
   },
   {
+    "d": "2027-01-07",
+    "j": "CA",
+    "w": "Elk Grove Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Elk Grove staff shorten proposed data center moratorium to 12 months; commission hears it Jan. 7",
+    "b": "After council resistance to an 18-month pause on Dec. 9, staff now recommend a 12-month citywide moratorium through March 2028. The Planning Commission hears it Jan. 7, 2027, with council action expected later.",
+    "s": [
+      [
+        "Elk Grove News",
+        "https://www.elkgrovenews.net/elk-grove-12-month-data-center-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed citywide pause, scheduled for commission hearing, not yet adopted",
+    "pl": [
+      [
+        "Elk Grove",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T05:11:29.042Z"
+  },
+  {
     "d": "2027-01-01",
     "j": "VA",
     "w": "Virginia SCC and Dominion",
@@ -135,6 +170,45 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-23T18:57:08.987Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "KS",
+    "w": "De Soto city council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "moratorium"
+    ],
+    "t": "De Soto council to decide Dec. 29 whether citizen data center ban goes to voters",
+    "b": "The county election office verified the petition for an ordinance banning high-impact data centers. Council holds a special meeting to weigh whether Kansas law permits it. Beale and Digital Realty campuses could be affected.",
+    "s": [
+      [
+        "Lawrence Journal-World",
+        "https://www2.ljworld.com/news/general-news/2026/dec/24/de-soto-city-leaders-to-consider-next-steps-for-citizen-petition-seeking-data-center-ban/"
+      ]
+    ],
+    "im": -1,
+    "ef": "ban",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed citizen ban awaiting council action or ballot",
+    "pl": [
+      [
+        "De Soto",
+        "city"
+      ],
+      [
+        "Johnson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T05:11:28.225Z"
   },
   {
     "d": "2026-12-28",
@@ -301,6 +375,37 @@
     ],
     "auto": true,
     "added": "2026-12-25T18:35:55.267Z"
+  },
+  {
+    "d": "2026-12-23",
+    "j": "NY",
+    "w": "Gov. Hochul",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "tax",
+      "permitting"
+    ],
+    "t": "Hochul signs data center moratorium bill with deal to amend it in January",
+    "b": "Hochul signed the legislature's moratorium on large data centers just before the deadline, conditioned on January amendments setting a 36 MW threshold, limiting state tax breaks and barring discounted hydropower. Business groups objected; advocates said the deal weakens the bill.",
+    "s": [
+      [
+        "WRVO",
+        "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Statewide moratorium signed, running through at least 2027, amendments pending",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-26T05:11:28.316Z"
   },
   {
     "d": "2026-12-22",
@@ -4637,6 +4742,41 @@
     ],
     "auto": true,
     "added": "2026-12-25T05:13:47.220Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "OR",
+    "w": "Hillsboro planning staff",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Hillsboro takes comments on 497,000 sq ft data center that predates moratorium",
+    "b": "Hillsboro issued notice Dec. 16 for Digital Realty's Wagon data center near Liberty High School. Filed six days before the July moratorium, it is reviewed under older rules, so the pause and new school buffer do not apply. Comments close Dec. 30.",
+    "s": [
+      [
+        "Hillsboro News Times",
+        "https://hillsboronewstimes.com/2026/12/23/data-center-proposed-across-from-hillsboros-liberty-high-school-advances-amid-moratorium/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Single project moving toward approval despite city moratorium, vested under older rules",
+    "pl": [
+      [
+        "Hillsboro",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-26T05:11:28.989Z"
   },
   {
     "d": "2026-12-15",
