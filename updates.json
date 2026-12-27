@@ -318,6 +318,35 @@
     "added": "2026-12-23T05:26:30.841Z"
   },
   {
+    "d": "2026-12-28",
+    "j": "UT",
+    "w": "Utah Inland Port Authority",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Utah port authority to vote on up to $6.1 billion tax rebate for Google data center",
+    "b": "The board votes Dec. 28 on rebating up to $6.1 billion in personal property taxes over 73 years for a Google complex in Beaver County, a day after Gov. Cox said he opposes big tax breaks for companies that don't need them.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/environment/2026/12/22/utah-inland-port-authority-set/"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "l",
+    "rl": "d",
+    "iw": "Scheduled vote on a large tax rebate for one project.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-27T18:01:29.241Z"
+  },
+  {
     "d": "2026-12-24",
     "j": "CT",
     "w": "CT legislative leaders",
@@ -852,6 +881,36 @@
     ],
     "auto": true,
     "added": "2026-12-26T17:35:55.263Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "US",
+    "w": "PJM Interconnection",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "siting"
+    ],
+    "t": "PJM tells FERC data centers can't dodge backstop charge by contracting existing plants",
+    "b": "In a FERC answer, PJM said only new capacity should offset its 6,831 MW one-time backstop purchase, opposing Talen and Amazon-style deals with existing plants. It wants a ruling by Jan. 29 so bidding can open March 1.",
+    "s": [
+      [
+        "MGRID",
+        "https://mgrid.org/2026/12/27/pjm-tells-ferc-that-data-centers-cannot-use-existing-power-plants-to-avoid-its-6831-mw-backstop-bill/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 4,
+    "du": "m",
+    "rl": "i",
+    "iw": "Proposed backstop charge tied to data center load; awaiting FERC ruling",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-27T18:01:26.736Z"
   },
   {
     "d": "2026-12-21",
@@ -2077,6 +2136,44 @@
     "added": "2026-12-27T05:00:39.462Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "OK",
+    "w": "Enid planning commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Enid planners back rezoning of South campus for Project Thunderbird, 6-0",
+    "b": "Enid's planning commission voted unanimously to recommend rezoning about 477 annexed acres for the Project Thunderbird data center and power campus. The City Commission hears it January 5. A separate intensive-use review is still required before any data center is approved.",
+    "s": [
+      [
+        "News USA Today",
+        "https://news-usa.today/metropolitan-area-planning-commission-votes-recommend-enid-south-campus/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Recommendation to rezone for a large campus; final vote Jan. 5",
+    "pl": [
+      [
+        "Enid",
+        "city"
+      ],
+      [
+        "Garfield County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-27T18:01:28.571Z"
+  },
+  {
     "d": "2026-12-20",
     "j": "US",
     "w": "President Trump",
@@ -2559,6 +2656,40 @@
     ],
     "auto": true,
     "added": "2026-12-24T18:35:17.984Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "WI",
+    "w": "PNK Group (DC Rapids LLC)",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Developer sues Wisconsin Rapids over denied permit for hyperscale data center at paper mill",
+    "b": "DC Rapids LLC, part of PNK Group, is contesting the planning commission's September denial of a conditional use permit for a hyperscale campus at the old paper mill site. The suit became public Dec. 18; the filing date and court are not stated.",
+    "s": [
+      [
+        "WDEZ",
+        "https://wdez.com/2026/12/24/wisconsin-rapids-faces-lawsuit-over-denied-data-center-permits/"
+      ]
+    ],
+    "im": 0,
+    "ef": "help",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Developer challenge seeks to overturn a project denial; outcome undecided",
+    "pl": [
+      [
+        "Wisconsin Rapids",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-27T18:01:28.241Z"
   },
   {
     "d": "2026-12-17",
@@ -3910,6 +4041,41 @@
     "added": "2026-12-27T05:00:39.829Z"
   },
   {
+    "d": "2026-12-17",
+    "j": "UT",
+    "w": "St. George City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "St. George pauses new data center and solar plant applications for up to six months",
+    "b": "The city council voted unanimously to suspend applications for data centers, their power plants and solar plants for up to six months while staff write zoning rules. No proposal is under review; the city says it wants guardrails, not a ban.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/19/st-george-puts-6-month-moratorium/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month city pause on applications, in force.",
+    "pl": [
+      [
+        "St. George",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-27T18:01:28.793Z"
+  },
+  {
     "d": "2026-12-16",
     "j": "LA",
     "w": "Louisiana Public Service Commission",
@@ -5019,6 +5185,39 @@
     ],
     "auto": true,
     "added": "2026-12-26T05:11:28.989Z"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "OH",
+    "w": "Public Utilities Commission of Ohio",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Ohio regulators order FirstEnergy utilities to create separate data center tariff class",
+    "b": "PUCO ordered Ohio Edison, Cleveland Electric Illuminating and Toledo Edison to file data center tariffs effective Jan. 1, 2027, with a separate customer class so future costs fall on data centers. A default-supply filing is due within 60 days.",
+    "s": [
+      [
+        "Ohio News",
+        "https://www.ohio.news/stories/puco-ruling-requires-firstenergy-to-protect-customers-rates-from-data-center-demands/"
+      ],
+      [
+        "WFMJ",
+        "https://www.wfmj.com/news/ohio-pennsylvania-news/puco-orders-firstenergy-to-implement-data-center-tariffs/article_84be0bf2-a50c-4d1e-a258-1701fe499670.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Separate class assigns data center grid costs to them; applies to FirstEnergy territory",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-27T18:01:27.865Z"
   },
   {
     "d": "2026-12-15",
@@ -11039,6 +11238,36 @@
     ],
     "auto": true,
     "added": "2026-12-20T17:09:25.715Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "US",
+    "w": "U.S. House",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "cost",
+      "disclosure"
+    ],
+    "t": "House clears follow-up fix narrowing which computing sites owe data center grid costs; awaits Trump",
+    "b": "House approved by voice vote a Senate-passed technical bill to the new permitting law. It excludes facilities mainly providing internet, cable or telecom service from the data center grid-cost provisions. As of reporting it had not been signed.",
+    "s": [
+      [
+        "Holland & Knight",
+        "https://www.hklaw.com/en/insights/publications/2026/12/baaja-rewrites-federal-permitting-rules"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 2,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Narrows scope of grid-cost rules for large computing loads; adopted by Congress, unsigned",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-27T18:01:26.318Z"
   },
   {
     "d": "2026-12-08",
