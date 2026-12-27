@@ -38,6 +38,40 @@
     "added": "2026-12-19T04:35:41.389Z"
   },
   {
+    "d": "2027-01-19",
+    "j": "VA",
+    "w": "Stafford Board of Supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Stafford supervisors move Kings Highway data center hearings from Dec. 19 to Jan. 19",
+    "b": "The board's special meeting on four linked applications (Forest Lane, Simms Farm, Sisson North and South) was rescheduled so all members could attend. Each will get its own vote. The planning commission earlier recommended denial in 4-3 votes.",
+    "s": [
+      [
+        "Stafford County government",
+        "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/current_topics_of_interest/rt_3_data_centers.php"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Scheduled vote on four campuses after planning panel urged denial",
+    "pl": [
+      [
+        "Stafford County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-27T05:00:39.694Z"
+  },
+  {
     "d": "2027-01-14",
     "j": "AK",
     "w": "Fairbanks North Star Borough Assembly",
@@ -2009,6 +2043,40 @@
     "added": "2026-12-26T17:35:54.177Z"
   },
   {
+    "d": "2026-12-21",
+    "j": "OH",
+    "w": "Massillon City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting"
+    ],
+    "t": "Massillon council rejects rezoning for 40 MW data center across from high school, 9-0",
+    "b": "Council voted down a change from light to heavy industrial zoning on nearly 10 acres sought by LEG Centrum, despite a 6-0 planning commission recommendation. Data centers remain allowed on other heavy industrial land in the city.",
+    "s": [
+      [
+        "The Cool Down (via Yahoo)",
+        "https://www.yahoo.com/news/articles/residents-cheer-ohio-council-votes-170300841.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final rezoning denial of one specific project",
+    "pl": [
+      [
+        "Massillon",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-27T05:00:39.462Z"
+  },
+  {
     "d": "2026-12-20",
     "j": "US",
     "w": "President Trump",
@@ -3806,6 +3874,40 @@
     ],
     "auto": true,
     "added": "2026-12-25T18:35:55.156Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NM",
+    "w": "Project Jupiter developers, Doña Ana County",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Project Jupiter pays Doña Ana County $17.2 million in benefits and in-lieu-of-tax money",
+    "b": "Developers paid about $17.2 million before year end under the community benefits and industrial revenue bond agreements. It funds workforce training, habitat work and permit-fee cuts. School districts' share of the tax-substitute payment was not itemized.",
+    "s": [
+      [
+        "Organ Mountain News",
+        "https://www.organmountainnews.com/dona-ana-county-project-jupiter-payments-2026/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Incentive-bond payment schedule keeps the project moving; one project, in force.",
+    "pl": [
+      [
+        "Doña Ana County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-27T05:00:39.829Z"
   },
   {
     "d": "2026-12-16",
