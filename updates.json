@@ -1,5 +1,43 @@
 [
   {
+    "d": "2027-04-06",
+    "j": "OK",
+    "w": "Yukon voters",
+    "lv": "local",
+    "k": "action",
+    "st": "ballot",
+    "ty": [
+      "siting"
+    ],
+    "t": "Yukon sends voter-approval rule for data centers to April 6, 2027 special election",
+    "b": "A resident petition filed in August would require a public vote before data centers are built in Yukon. News9 reports it is set for a special election on April 6, 2027, and the developer's federal lawsuit also cites it.",
+    "s": [
+      [
+        "News9",
+        "https://www.news9.com/data-centers-in-oklahoma/data-center-federal-lawsuit-yukon-15-7-million-land-deal"
+      ],
+      [
+        "KGOU",
+        "https://www.kgou.org/politics-and-government/2026-12-23/yukon-faces-lawsuit-after-data-center-moratorium"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Ballot measure requiring voter approval for city data centers; not yet voted",
+    "pl": [
+      [
+        "Yukon",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-28T22:15:49.609Z"
+  },
+  {
     "d": "2027-01-20",
     "j": "MO",
     "w": "Hazelwood city council",
@@ -345,6 +383,45 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-27T18:01:29.241Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "ND",
+    "w": "Harmony Township supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Harmony Township adopts one-year moratorium on data centers, wind, solar and big batteries",
+    "b": "Supervisors voted unanimously for a one-year pause; gas plants were dropped from the language. The Geronimo Power 540 MW data center application, filed in September, stays alive, with a permit hearing set for April 1.",
+    "s": [
+      [
+        "Prairie Public",
+        "https://news.prairiepublic.org/local-news/2026-12-28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Adopted one-year township pause, but pending application is not blocked",
+    "pl": [
+      [
+        "Harmony Township",
+        "township"
+      ],
+      [
+        "Cass County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-28T22:15:49.349Z"
   },
   {
     "d": "2026-12-26",
@@ -1004,6 +1081,66 @@
     ],
     "auto": true,
     "added": "2026-12-28T05:28:37.340Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "US",
+    "w": "PJM market monitor",
+    "lv": "federal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "cost"
+    ],
+    "t": "PJM market monitor urges immediate halt to connecting new data centers after 16.3 GW auction shortfall",
+    "b": "Monitoring Analytics president Joseph Bowring said PJM should stop interconnecting large data center loads without enough capacity. He proposed that new data centers bring their own generation, with a backstop auction for those that do not. The monitor's advice is not binding.",
+    "s": [
+      [
+        "Bloomberg via Energy Connects",
+        "https://www.energyconnects.com/news/utilities/2026/december/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 4,
+    "du": "m",
+    "rl": "d",
+    "iw": "Non-binding call to halt hookups in PJM territory; advisory only",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-28T22:15:48.742Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "MD",
+    "w": "Gov. Wes Moore",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "cost",
+      "siting"
+    ],
+    "t": "Maryland governor says PJM must make data centers bring own power or be curtailed first",
+    "b": "After PJM's 2029/30 auction cleared at the price cap and fell 16.3 GW short, Gov. Moore's office said PJM should require data centers to supply their own energy or be first curtailed, and backed state governance reform at FERC.",
+    "s": [
+      [
+        "Maryland Governor's Office",
+        "https://governor.maryland.gov/news/press-releases/governor-moore-announces-pjm-price-cap-saves-ratepayers-162-billion"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Governor's call for bring-your-own-power and curtailment rules; talk only",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-28T22:15:49.137Z"
   },
   {
     "d": "2026-12-21",
