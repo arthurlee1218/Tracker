@@ -347,6 +347,35 @@
     "added": "2026-12-27T18:01:29.241Z"
   },
   {
+    "d": "2026-12-26",
+    "j": "US",
+    "w": "Robert Reich",
+    "lv": "federal",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Former Labor Secretary Reich calls for national pause on new AI data centers",
+    "b": "In a Dec. 26 social post, Reich urged a nationwide halt to new AI data center construction until regulation protects the public, citing polls showing majority local opposition. It is a policy position, not a bill.",
+    "s": [
+      [
+        "Business Upturn",
+        "https://businessupturn.com/usa/people/robert-reich-calls-for-national-moratorium-on-ai-data-centers-as-americans-push-back-against-big-tech/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 6,
+    "du": "m",
+    "rl": "d",
+    "iw": "Advocacy call for nationwide pause; talk only, no enacted action",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-28T05:28:36.343Z"
+  },
+  {
     "d": "2026-12-24",
     "j": "CT",
     "w": "CT legislative leaders",
@@ -469,6 +498,35 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-26T05:11:28.316Z"
+  },
+  {
+    "d": "2026-12-23",
+    "j": "CO",
+    "w": "Advocacy group poll",
+    "lv": "state",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "tax"
+    ],
+    "t": "Colorado poll: only 13% back tax incentives for data centers",
+    "b": "A poll of 600 Colorado voters, released by a group countering utility influence, found 72% view data centers unfavorably and 57% want the Legislature to pass new rules now. The sponsor is an advocacy group.",
+    "s": [
+      [
+        "Sentinel Colorado",
+        "https://sentinelcolorado.com/metro/new-colorado-poll-shows-deep-opposition-to-giving-tax-incentives-to-data-centers/"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Poll shows voters favor ending incentives and adding regulation",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-28T05:28:37.277Z"
   },
   {
     "d": "2026-12-22",
@@ -911,6 +969,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-27T18:01:26.736Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "IN",
+    "w": "Decatur County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Decatur County, Indiana, extends data center and alternative energy moratorium to July 2027",
+    "b": "The county extended its pause on data centers and alternative energy projects, first adopted Sept. 21, until July 9, 2027. The report does not give the extension vote date or count.",
+    "s": [
+      [
+        "Greensburg Daily News (via Yahoo)",
+        "https://www.yahoo.com/news/us/articles/data-centers-alternative-energy-moratorium-045900170.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County-wide temporary pause in force, about ten months",
+    "pl": [
+      [
+        "Decatur County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-28T05:28:37.340Z"
   },
   {
     "d": "2026-12-21",
@@ -7598,6 +7691,40 @@
     ],
     "auto": true,
     "added": "2026-12-26T17:35:52.792Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "NJ",
+    "w": "Westfield town council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Westfield council passes ordinance defining and prohibiting data centers in all zones",
+    "b": "Westfield adopted General Ordinance 2026-25 barring data centers townwide. The town already did not permit them, so the ordinance removes ambiguity. Server rooms serving a permitted main use are exempt. Cited grid strain, water and noise.",
+    "s": [
+      [
+        "WDHA",
+        "https://wdhafm.com/2026/12/21/middlesex-and-westfield-councils-unanimously-ban-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent townwide prohibition adopted by ordinance",
+    "pl": [
+      [
+        "Westfield",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-28T05:28:37.559Z"
   },
   {
     "d": "2026-12-14",
@@ -44371,6 +44498,41 @@
     ],
     "auto": false,
     "by": "Claude research, Oct 23 (West Coast)"
+  },
+  {
+    "d": "2026-10-14",
+    "j": "LA",
+    "w": "Entergy Louisiana",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Entergy sues 14 Lincoln Parish landowners to force Meta-linked power line",
+    "b": "Entergy Louisiana filed an expropriation suit in district court for rights to a roughly 58-mile, 500-kilovolt line it says Meta's Hyperion campus needs. Landowners cite a 2006 constitutional amendment limiting economic development as public purpose. No hearing date reported.",
+    "s": [
+      [
+        "Louisiana AI",
+        "https://louisianai.com/briefs/2026-12-23-louisiana-ai-feature-article"
+      ]
+    ],
+    "im": 1,
+    "ef": "fast",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Eminent domain for transmission serving one data center; landowner challenge pending",
+    "pl": [
+      [
+        "Lincoln Parish",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-28T05:28:37.756Z"
   },
   {
     "d": "2026-10-13",
