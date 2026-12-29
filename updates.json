@@ -527,6 +527,107 @@
     "added": "2026-12-29T06:33:32.842Z"
   },
   {
+    "d": "2026-12-28",
+    "j": "IA",
+    "w": "Gov.-elect Rob Sand",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "siting",
+      "cost",
+      "disclosure"
+    ],
+    "t": "Iowa's governor-elect wants a statewide data center law early in 2027, opposes a moratorium",
+    "b": "Rob Sand says he hopes the 2027 Legislature passes a data center bill quickly, with transparency, setbacks, developers paying their own way and state enforcement. He calls a statewide moratorium the wrong approach.",
+    "s": [
+      [
+        "Radio Iowa",
+        "https://www.radioiowa.com/2026/12/28/184667/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding statewide siting and cost rules; no moratorium",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-29T19:51:21.050Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "VA",
+    "w": "Botetourt County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "water",
+      "siting"
+    ],
+    "t": "Botetourt supervisors re-approve Google data center agreement 4-1 with tighter water cap",
+    "b": "After a judge voided the 2025 deal over open-meetings violations, supervisors approved a new agreement capping water at 2 million gallons a day and raising community funding to $10 million. Residents passed recall petitions against supervisors.",
+    "s": [
+      [
+        "Cardinal News",
+        "https://cardinalnews.org/2026/12/29/botetourt-county-board-approves-new-performance-agreement-with-google/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves a specific Google project with a water cap",
+    "pl": [
+      [
+        "Botetourt County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T19:51:21.210Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "WY",
+    "w": "Cheyenne City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "tax"
+    ],
+    "t": "Cheyenne council approves $35 million Microsoft deal locking in 20 years of development rules",
+    "b": "Council approved the revised agreement over three no votes (Wolfe, Moody, Laybourn). Microsoft pays $35 million in stages over 18 months and gets development rights on nine properties, over 3,000 acres, under current city rules through 2046. Critics said it could pre-empt new data center rules.",
+    "s": [
+      [
+        "Cowboy State Daily",
+        "https://cowboystatedaily.com/2026/12/28/cheyenne-says-yes-to-35m-microsoft-deal-after-hours-of-pushback-over-terms/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 2,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "Locks current rules for 20 years for one developer; city-wide, long-term.",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T19:51:21.535Z"
+  },
+  {
     "d": "2026-12-26",
     "j": "US",
     "w": "Robert Reich",
@@ -1275,6 +1376,74 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-28T22:15:49.137Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "IN",
+    "w": "Noble County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Noble County, Indiana, commissioners seek one-year data center moratorium",
+    "b": "A commissioner requested a one-year pause on data center development starting Dec. 21, and commissioners asked the planning commission to consider it while the county writes zoning rules. The planning commission has not yet acted.",
+    "s": [
+      [
+        "News Sun (KPC)",
+        "https://www.kpcnews.com/newssun/article_f34082bd-549c-4cbd-a1b7-4464c977df27.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed one-year county pause, not yet adopted",
+    "pl": [
+      [
+        "Noble County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T19:51:20.687Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "UT",
+    "w": "Utah 1st District Court",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Judge hears bid to force referendum on Box Elder County's Stratos data center approval",
+    "b": "Residents group BEAR argues the county's two MIDA resolutions are legislative and can go to voters. The county and O'Leary Digital say a 2022 state law makes consent irrevocable. Judge Walsh took it under advisement, hoping to rule within 60 days; both sides expect an appeal.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/2026/12/22/box-elder-county-data-center/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "A referendum win could reverse approval of one project; ruling pending.",
+    "pl": [
+      [
+        "Box Elder County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T19:51:21.829Z"
   },
   {
     "d": "2026-12-21",
@@ -2536,6 +2705,41 @@
     ],
     "auto": true,
     "added": "2026-12-27T18:01:28.571Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "NC",
+    "w": "NC Court of Appeals",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "NC appeals court denies Chatham County's bid to block ruling favoring Eco TIP data center",
+    "b": "A three-judge panel denied the county's writ of supersedeas and dissolved a temporary stay, so the trial judge's order favoring Eco TIP West stands while the county's appeal continues. Damages are still to be decided.",
+    "s": [
+      [
+        "Carolina Journal",
+        "https://www.carolinajournal.com/appeals-court-rejects-chathams-request-to-block-data-center-ruling/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Court order favoring one project stands; moratorium dispute unresolved",
+    "pl": [
+      [
+        "Chatham County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T19:51:21.374Z"
   },
   {
     "d": "2026-12-20",
@@ -4474,6 +4678,35 @@
     ],
     "auto": true,
     "added": "2026-12-27T18:01:28.793Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "TX",
+    "w": "Texas Public Utility Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Texas regulators set year-round grid charges and 15-year minimum bills for 75 MW-plus loads",
+    "b": "The Public Utility Commission replaced summer-only transmission cost allocation with a 12-month peak formula. Loads of 75 MW or more pay on at least 85% of contracted peak for 180 monthly payments, shortened from staff's 20-year proposal. Vote count not confirmed.",
+    "s": [
+      [
+        "MGRID",
+        "https://mgrid.org/2026/12/21/texas-puc-replaces-4cp-with-a-year-round-12cp-formula-and-sets-15-year-minimum-bills-for-loads-of-75-mw-or-more/"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding statewide minimum grid charges added for large loads, mostly data centers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-29T19:51:18.752Z"
   },
   {
     "d": "2026-12-16",
@@ -8100,6 +8333,40 @@
     ],
     "auto": true,
     "added": "2026-12-29T06:33:31.954Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "MI",
+    "w": "Ypsilanti Township board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Ypsilanti Township budgets $600,000 to fight University of Michigan computing center",
+    "b": "Trustees set aside $600,000 in the 2027 budget, approved outside counsel and a crowdfunding policy for legal defense against the university's planned 144-acre research computing facility, which township officials say is effectively a data center. No lawsuit has been filed.",
+    "s": [
+      [
+        "Yahoo News",
+        "https://www.yahoo.com/news/us/articles/michigan-township-vows-everything-legally-183149939.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Funded legal challenge to one project; nothing filed yet",
+    "pl": [
+      [
+        "Ypsilanti Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T19:51:20.315Z"
   },
   {
     "d": "2026-12-14",
