@@ -424,6 +424,109 @@
     "added": "2026-12-28T22:15:49.349Z"
   },
   {
+    "d": "2026-12-28",
+    "j": "VA",
+    "w": "Botetourt supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "tax"
+    ],
+    "t": "Botetourt supervisors re-approve Google data center deal 4-1 after open-meetings ruling",
+    "b": "After a judge found the original agreement violated open-meetings law, supervisors approved an amended Google agreement at a special hearing despite many opponents. It raises community payments to $10 million and caps water at 2 million gallons a day on average.",
+    "s": [
+      [
+        "WDBJ",
+        "https://www.wdbj7.com/2026/12/29/botetourt-supervisors-approve-new-google-agreement-after-hearing-residents/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Approves one named campus agreement with water cap; project resumes.",
+    "pl": [
+      [
+        "Botetourt County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T06:33:32.080Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "AL",
+    "w": "Chilton County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Chilton County takes no vote on 30-year data center tax abatement; developer had no final plan",
+    "b": "Commissioners held a hearing on a 30-year abatement for a possible 250 MW campus near Jemison and adjourned without acting, since the land company submitted no final agreement. A new state law shortens abatements from Jan. 1.",
+    "s": [
+      [
+        "WBRC",
+        "https://www.wbrc.com/2026/12/29/no-vote-data-center-chilton-county-neighbors-still-raise-concerns-meeting/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Tax break proposal stalled, not adopted; no zoning in county.",
+    "pl": [
+      [
+        "Chilton County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T06:33:32.469Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "UT",
+    "w": "Utah Inland Port Authority",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Utah port authority approves $6.1 billion, 73-year tax rebate for Google data center campus",
+    "b": "The Utah Inland Port Authority approved a post-performance rebate for Google's planned Milford campus in Beaver County. Google gets no upfront money. Local taxing entities are guaranteed at least $26.4 million a year, and Google pays an energy fee and community impact funds.",
+    "s": [
+      [
+        "Utah Inland Port Authority",
+        "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/"
+      ]
+    ],
+    "im": 2,
+    "ef": "help",
+    "fo": 3,
+    "rc": 3,
+    "du": "l",
+    "rl": "d",
+    "iw": "Approved tax rebate for one named Google campus, county-level, 73 years",
+    "pl": [
+      [
+        "Beaver County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T06:33:32.842Z"
+  },
+  {
     "d": "2026-12-26",
     "j": "US",
     "w": "Robert Reich",
@@ -604,6 +707,37 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-28T05:28:37.277Z"
+  },
+  {
+    "d": "2026-12-23",
+    "j": "NY",
+    "w": "Gov. Hochul",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "tax",
+      "siting"
+    ],
+    "t": "Hochul signs data center moratorium bill after deal to narrow it and amend it in January",
+    "b": "Hochul signed the legislature's data center bill just before the deadline. It pauses projects of 36 MW or more, a compromise between 20 and 50 MW, and runs at least through 2027. A January chapter amendment is to trim tax breaks and bar discounted hydropower.",
+    "s": [
+      [
+        "Gothamist",
+        "https://tollbit.gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Statewide signed pause on large data centers through 2027, with tax-break limits",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-29T06:33:30.900Z"
   },
   {
     "d": "2026-12-22",
@@ -2920,6 +3054,42 @@
     ],
     "auto": true,
     "added": "2026-12-27T18:01:28.241Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "NV",
+    "w": "Carson City, eBay",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "tax",
+      "water"
+    ],
+    "t": "eBay announces 24.9 MW Carson City data center; city won't say who approved it",
+    "b": "eBay and the mayor announced a data center on 27 acres with dry cooling. The city says it was cleared under warehouse zoning, which has no data center category, and hasn't named the approver. The state economic office has no abatement application on file.",
+    "s": [
+      [
+        "Carson Now",
+        "https://www.carsonnow.org/12/22/2026/carson-city-wont-reveal-who-authorized-ebay-data-center-what-we-know-about-the-proposal"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "One named project, approval route unclear, no incentive filed yet",
+    "pl": [
+      [
+        "Carson City",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T06:33:32.937Z"
   },
   {
     "d": "2026-12-17",
@@ -7864,6 +8034,74 @@
     "added": "2026-12-28T05:28:37.559Z"
   },
   {
+    "d": "2026-12-15",
+    "j": "NJ",
+    "w": "Middlesex Borough Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Middlesex Borough bans data centers in every zoning district, unanimously",
+    "b": "Ordinance 2186-26 prohibits data centers in all zones and defines them broadly, including AI, cloud and crypto-mining facilities. The council vote was unanimous.",
+    "s": [
+      [
+        "Patch",
+        "https://patch.com/new-jersey/middlesex/why-middlesex-borough-banned-data-centers-more-nj-towns-take-action"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Adopted permanent borough-wide prohibition",
+    "pl": [
+      [
+        "Middlesex Borough",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T06:33:31.666Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "NJ",
+    "w": "Westfield Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Westfield council unanimously writes data center ban into zoning code",
+    "b": "General Ordinance 2026-25 defines data centers and bars them in all zones, removing doubt since they were already not a permitted use. Server rooms serving a building's own occupants are exempt.",
+    "s": [
+      [
+        "Magic 98.3",
+        "https://magic983.com/2026/12/21/middlesex-and-westfield-councils-unanimously-ban-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Adopted explicit town-wide prohibition",
+    "pl": [
+      [
+        "Westfield",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T06:33:31.954Z"
+  },
+  {
     "d": "2026-12-14",
     "j": "OH",
     "w": "Twin Township trustees",
@@ -10498,6 +10736,40 @@
     ],
     "auto": true,
     "added": "2026-12-23T05:26:31.126Z"
+  },
+  {
+    "d": "2026-12-10",
+    "j": "NJ",
+    "w": "Lacey Township Committee",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting"
+    ],
+    "t": "Lacey Township adopts townwide data center ban on 3-2 vote",
+    "b": "The committee adopted an ordinance banning data centers throughout the township, with two members opposed. The debate was tied to the future of the Oyster Creek site.",
+    "s": [
+      [
+        "Jersey Shore Online",
+        "https://www.jerseyshoreonline.com/southern-ocean/lacey-bans-data-centers-amid-heated-debate-over-oyster-creeks-future/"
+      ]
+    ],
+    "im": -2,
+    "ef": "ban",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Adopted permanent townwide prohibition",
+    "pl": [
+      [
+        "Lacey Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-29T06:33:31.401Z"
   },
   {
     "d": "2026-12-09",
