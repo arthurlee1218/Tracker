@@ -38,6 +38,40 @@
     "added": "2026-12-28T22:15:49.609Z"
   },
   {
+    "d": "2027-01-25",
+    "j": "NH",
+    "w": "Hooksett Planning Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Hooksett planners set Jan. 25 hearing on one-year data center pause",
+    "b": "Hooksett's Planning Board voted 5-1 on Dec. 21 to hold a hearing on a petitioned one-year moratorium covering data centers and other large resource users. The hearing will decide whether voters see it at the next town election.",
+    "s": [
+      [
+        "New Hampshire Union Leader (via Yahoo)",
+        "https://www.yahoo.com/news/us/articles/hooksett-sets-jan-25-hearing-234600397.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed one-year town pause; hearing scheduled, no adoption yet",
+    "pl": [
+      [
+        "Hooksett",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:24.864Z"
+  },
+  {
     "d": "2027-01-20",
     "j": "MO",
     "w": "Hazelwood city council",
@@ -281,6 +315,147 @@
     ],
     "auto": true,
     "added": "2026-12-26T05:11:28.225Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "OH",
+    "w": "Ohio environmental groups, Democrats",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax",
+      "siting",
+      "disclosure"
+    ],
+    "t": "Ohio groups and Democrats urge DeWine to veto data center bill HB 176",
+    "b": "Conservation groups and legislative Democrats ask the governor to reject the bill that halves the sales tax break and bans NDAs, saying its self-power option invites unregulated gas plants. Conserve Ohio is separately gathering signatures for a statewide ban on large data centers.",
+    "s": [
+      [
+        "Statehouse News Bureau",
+        "https://www.statenews.org/government-politics/2026-12-29/concern-about-how-new-ohio-data-centers-would-generate-energy-leads-some-critics-to-call-for-veto"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Advocacy for a veto and ban; talk only, statewide",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-30T05:39:24.212Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "KS",
+    "w": "De Soto City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting"
+    ],
+    "t": "De Soto council rejects citizen petition to ban high-impact data centers",
+    "b": "Council rejected a petition the county election office had verified at 631 signatures. The city attorney called it invalid over missing statutory wording and said it is administrative, not legislative. Petitioners say they will pursue other options; residents want a judge to rule.",
+    "s": [
+      [
+        "KMBC",
+        "https://www.kmbc.com/article/de-soto-city-council-rejects-data-center-ban-petition/74814420"
+      ],
+      [
+        "KSHB",
+        "https://www.kshb.com/news/local-news/kansas/johnson-county/city-of-de-soto-rejects-citizen-backed-petition-that-sought-to-block-data-center-development"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Council blocks a ban vote, leaving approved projects free to proceed",
+    "pl": [
+      [
+        "De Soto",
+        "city"
+      ],
+      [
+        "Johnson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:24.495Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "NM",
+    "w": "New Mexico Supreme Court",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "siting"
+    ],
+    "t": "New Mexico Supreme Court temporarily halts Lea County's $130B Google data center bond deal",
+    "b": "Acting on the attorney general's petition, the court paused the bond transactions slated to close Dec. 30 for Google's Project Rancho near Hobbs. It has not yet ruled on the state's request for a restraining order.",
+    "s": [
+      [
+        "Albuquerque Journal",
+        "https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Court blocks one project's bonds pending review",
+    "pl": [
+      [
+        "Lea County",
+        "county"
+      ],
+      [
+        "Hobbs",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:28.026Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "AZ",
+    "w": "Rep. Junelle Cavero",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax"
+    ],
+    "t": "Incoming Arizona House committee chair wants to end data center tax breaks permanently",
+    "b": "Rep. Junelle Cavero, who will chair the House economic development committee, wants to repeal the data center tax incentive program rather than keep the three-year pause enacted in June 2026.",
+    "s": [
+      [
+        "We Are The Frontier",
+        "https://wearethefrontier.org/world/us/az/2026/12/29/arizona-data-center-tax-break-repeal"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Lawmaker talk of repealing state tax incentive",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-30T05:39:28.157Z"
   },
   {
     "d": "2026-12-28",
@@ -628,6 +803,147 @@
     "added": "2026-12-29T19:51:21.535Z"
   },
   {
+    "d": "2026-12-28",
+    "j": "ME",
+    "w": "Jay Select Board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Jay Select Board votes 4-0 to write letter backing Androscoggin mill data center",
+    "b": "Jay's Select Board voted four in favor, none opposed, one abstaining, to draft a support letter for the proposed $1 billion data center at the former mill. Developers say they are tracking legislative proposals for a statewide moratorium and are urging supporters to contact lawmakers.",
+    "s": [
+      [
+        "Daily Bulldog",
+        "https://dailybulldog.com/features/jay-officials-to-draft-letter-supporting-proposed-data-center-at-former-androscoggin-mill-site/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Local board backs one named project; non-binding letter",
+    "pl": [
+      [
+        "Jay",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:24.614Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "AL",
+    "w": "Chilton County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax"
+    ],
+    "t": "Chilton County commissioners hold no vote on 30-year data center tax break after developer skips meeting",
+    "b": "The developer did not attend the special meeting and told the chair no final plan existed, so nothing was voted. Residents opposed the roughly $7 billion proposal. The chair said the timing aimed to beat new state abatement limits starting Jan. 1.",
+    "s": [
+      [
+        "WSFA",
+        "https://www.wsfa.com/2026/12/29/chilton-county-delays-vote-proposed-data-center-tax-incentives/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 1,
+    "rc": 3,
+    "du": "l",
+    "rl": "d",
+    "iw": "Proposed 30-year abatement, not voted; no date to revisit",
+    "pl": [
+      [
+        "Chilton County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:26.720Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "UT",
+    "w": "Utah Inland Port Authority",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Utah port authority approves up to $6.1B, 73-year tax rebate for Google campus",
+    "b": "The board voted unanimously for rebates on Google's equipment taxes for up to 14 data centers near Milford. Google pays a fee tied to electricity costs. Environmental groups called the process rushed; a new county commissioner questioned the need.",
+    "s": [
+      [
+        "Salt Lake Tribune",
+        "https://www.sltrib.com/news/environment/2026/12/29/utah-inland-port-authority/"
+      ]
+    ],
+    "im": 2,
+    "ef": "help",
+    "fo": 3,
+    "rc": 4,
+    "du": "l",
+    "rl": "d",
+    "iw": "Adopted tax rebate for a named campus over 73 years",
+    "pl": [
+      [
+        "Beaver County",
+        "county"
+      ],
+      [
+        "Milford",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:27.140Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "WY",
+    "w": "Cheyenne City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "tax"
+    ],
+    "t": "Cheyenne council approves revised $35M Microsoft deal freezing data center rules for 20 years",
+    "b": "Council passed the agreement on a split vote; three members opposed. Microsoft pays $35 million in escrow over 18 months and gets current development rules locked in through 2046, even if it withdraws, the city keeps the money.",
+    "s": [
+      [
+        "Cap City News",
+        "https://capcity.news/community/city/2026/12/29/cheyenne-passes-35m-city-microsoft-agreement-after-major-revisions/"
+      ]
+    ],
+    "im": 1,
+    "ef": "help",
+    "fo": 3,
+    "rc": 2,
+    "du": "l",
+    "rl": "d",
+    "iw": "Adopted agreement locking in rules for one developer for 20 years",
+    "pl": [
+      [
+        "Cheyenne",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:27.403Z"
+  },
+  {
     "d": "2026-12-26",
     "j": "US",
     "w": "Robert Reich",
@@ -684,6 +1000,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-25T05:13:48.473Z"
+  },
+  {
+    "d": "2026-12-24",
+    "j": "AZ",
+    "w": "Cochise County appellants",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Four appeals filed against Cochise County approval of SpaceX data center; supervisors to hear them",
+    "b": "Residents, environmental groups and a coalition appealed the commission's special use permit, arguing it lacked authority and notice was flawed. Supervisors may meet around Jan. 15; a development agreement work session is Jan. 5.",
+    "s": [
+      [
+        "KVOA",
+        "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Appeals seek to overturn one project's permit; hearing pending",
+    "pl": [
+      [
+        "Cochise County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:27.487Z"
   },
   {
     "d": "2026-12-23",
@@ -1444,6 +1795,40 @@
     ],
     "auto": true,
     "added": "2026-12-29T19:51:21.829Z"
+  },
+  {
+    "d": "2026-12-22",
+    "j": "UT",
+    "w": "First District Court",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Judge takes under advisement bid to force referendum on Box Elder data center approvals",
+    "b": "Judge Spencer Walsh heard arguments and said he would rule within about 60 days. The county and developer say the approvals were administrative; referendum backers disagree. Both sides expect an appeal, and the project is on hold.",
+    "s": [
+      [
+        "KVNU",
+        "https://kvnutalk.com/first-district-court-hearing-is-latest-development-in-box-elder-data-center-opposition/"
+      ]
+    ],
+    "im": -1,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Court ruling pending on voter challenge to one project",
+    "pl": [
+      [
+        "Box Elder County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:27.564Z"
   },
   {
     "d": "2026-12-21",
@@ -2740,6 +3125,75 @@
     ],
     "auto": true,
     "added": "2026-12-29T19:51:21.374Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "MA",
+    "w": "Weymouth Town Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Weymouth council closes data center freeze hearing 9-0 without voting on the pause",
+    "b": "After four hearing sessions, the council closed its hearing on the mayor's proposed 12-month data center moratorium. The measure was not adopted. The Ordinance Committee takes it up next, with a full council recommendation expected in January.",
+    "s": [
+      [
+        "South Shore News",
+        "https://www.southshore.news/p/south-shore-newsletter-a-date-without"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed city-wide 12-month freeze, still undecided",
+    "pl": [
+      [
+        "Weymouth",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:24.715Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "SC",
+    "w": "Spartanburg County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "tax"
+    ],
+    "t": "Spartanburg County gives final approval to seventh data center since mid-November",
+    "b": "At a special meeting, council gave third and final approval to a roughly 50 MW data center converting a crypto mining site on Jones Road. It is the seventh project approved since mid-November despite an earlier pause.",
+    "s": [
+      [
+        "Fox Carolina",
+        "https://www.foxcarolina.com/2026/12/21/live-spartanburg-county-council-hold-public-hearing-vote-data-center/"
+      ]
+    ],
+    "im": 1,
+    "ef": "approve",
+    "fo": 3,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Final approval of one specific project",
+    "pl": [
+      [
+        "Spartanburg County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T05:39:26.949Z"
   },
   {
     "d": "2026-12-20",
@@ -4707,6 +5161,35 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-29T19:51:18.752Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "AZ",
+    "w": "Arizona Corporation Commission",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Arizona regulators approve APS rate hike 3-2; commissioner asks to reconsider",
+    "b": "The 3-2 vote came after a 15-hour meeting; rates start Jan. 1. APS says the data center class faces a 43% increase. Commissioner Lopez, who voted yes, asked for reconsideration, citing residential impact.",
+    "s": [
+      [
+        "KJZZ",
+        "https://www.kjzz.org/politics/2026-12-23/arizona-regulators-just-approved-aps-rate-hike-one-commissioner-is-asking-to-reconsider-the-vote"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Adopted rate order raising costs for large-load customers",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-30T05:39:27.655Z"
   },
   {
     "d": "2026-12-16",
