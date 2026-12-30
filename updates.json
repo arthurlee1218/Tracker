@@ -249,6 +249,41 @@
     "added": "2026-12-26T05:11:29.042Z"
   },
   {
+    "d": "2027-01-05",
+    "j": "CA",
+    "w": "San Luis Obispo County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "San Luis Obispo County to retake vote on data center moratorium Jan. 5",
+    "b": "After a 3-1 vote fell one short of the four needed for an urgency ordinance, supervisors set a revote for Jan. 5 with all five members expected. The ordinance would pause large commercial data centers in unincorporated areas.",
+    "s": [
+      [
+        "San Luis Obispo County",
+        "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-4-supervisor-jimmy-paulding/district-4-news/news-release-data-center-moratorium-postponed-until-january-5-following-failed-vote"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Proposed county pause on large data centers, revote scheduled",
+    "pl": [
+      [
+        "San Luis Obispo County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T19:19:43.882Z"
+  },
+  {
     "d": "2027-01-01",
     "j": "VA",
     "w": "Virginia SCC and Dominion",
@@ -456,6 +491,44 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-30T05:39:28.157Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "KS",
+    "w": "De Soto City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "siting"
+    ],
+    "t": "De Soto council rejects citizen petition to ban large data centers, no public vote",
+    "b": "At a special meeting the council declined to adopt or send to voters a petition banning data centers of 10 MW or more, citing missing legal wording, notary defects and conflict with approved projects. Johnson County had verified 631 signatures. Residents want a judge to decide.",
+    "s": [
+      [
+        "Lawrence Journal-World",
+        "https://www2.ljworld.com/news/general-news/2026/dec/29/de-soto-city-council-declare-citizen-led-petition-to-ban-data-centers-invalid/"
+      ]
+    ],
+    "im": 0,
+    "ef": "ban",
+    "fo": 0,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "Failed citizen ban; direction is ban but not adopted",
+    "pl": [
+      [
+        "De Soto",
+        "city"
+      ],
+      [
+        "Johnson County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T19:19:42.448Z"
   },
   {
     "d": "2026-12-28",
@@ -942,6 +1015,35 @@
     ],
     "auto": true,
     "added": "2026-12-30T05:39:27.403Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "US",
+    "w": "TIPP Insights poll",
+    "lv": "federal",
+    "k": "politics",
+    "st": "poll",
+    "ty": [
+      "siting"
+    ],
+    "t": "TIPP poll: 58% of Americans oppose an AI data center in their community",
+    "b": "An online poll of 1,464 adults fielded Nov. 23-25 found 58% opposed and 31% in favor of local AI data center construction. Republicans were the only group with a majority in favor, 51% to 41%; Democrats opposed 71% to 21%.",
+    "s": [
+      [
+        "TIPP Insights",
+        "https://tippinsights.com/americas-ai-data-center-backlash/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "d",
+    "iw": "Poll shows majority opposition to nearby data centers; talk only",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-30T19:19:42.341Z"
   },
   {
     "d": "2026-12-26",
@@ -3194,6 +3296,48 @@
     ],
     "auto": true,
     "added": "2026-12-30T05:39:26.949Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "MS",
+    "w": "Hattiesburg City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting"
+    ],
+    "t": "Hattiesburg votes unanimously to annex Eagle One mega site, where a data center is proposed",
+    "b": "Council voted to annex the 2,100-acre Forrest-Lamar site and filed in chancery court the next day. The mayor has said a data center is not the best use. A chancellor must approve the annexation.",
+    "s": [
+      [
+        "WDAM",
+        "https://www.wdam.com/2026/12/22/city-hattiesburg-makes-good-promise-annex-eagle-one-mega-site-by-filing-with-chancery-court/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 2,
+    "du": "p",
+    "rl": "d",
+    "iw": "City annexation could bring its own oversight to a proposed data center site",
+    "pl": [
+      [
+        "Hattiesburg",
+        "city"
+      ],
+      [
+        "Forrest County",
+        "county"
+      ],
+      [
+        "Lamar County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-30T19:19:42.502Z"
   },
   {
     "d": "2026-12-20",
