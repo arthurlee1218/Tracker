@@ -214,6 +214,41 @@
     "added": "2026-11-27T07:32:19.708Z"
   },
   {
+    "d": "2027-01-12",
+    "j": "PA",
+    "w": "Luzerne County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Luzerne County Council to vote Jan. 12 on data center zoning conditions",
+    "b": "The county council plans to vote on an amendment requiring special-exception approval and a list of conditions for data centers. It would cover 19 municipalities that use county zoning. No applications have been filed there.",
+    "s": [
+      [
+        "Times Leader",
+        "https://www.timesleader.com/news/1773015/year-in-review-data-centers-dominate-public-discussion"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed binding siting conditions across 19 municipalities, not yet adopted",
+    "pl": [
+      [
+        "Luzerne County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:16.580Z"
+  },
+  {
     "d": "2027-01-07",
     "j": "CA",
     "w": "Elk Grove Planning Commission",
@@ -311,6 +346,79 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-23T18:57:08.987Z"
+  },
+  {
+    "d": "2026-12-30",
+    "j": "US",
+    "w": "President Trump",
+    "lv": "federal",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "permitting",
+      "disclosure"
+    ],
+    "t": "Trump vetoes bipartisan fix to new permitting law, including its data center provisions",
+    "b": "Trump vetoed S. 5848, which had passed Congress by consent and voice vote and would have amended the permitting law's data center, tribal-consultation and historic-review rules. He said it weakens the law. Override needs two-thirds of both chambers; Democrats take Congress Jan. 3.",
+    "s": [
+      [
+        "Bloomberg Government",
+        "https://news.bgov.com/bloomberg-government-news/trump-vetoes-bill-that-modified-bipartisan-permitting-package"
+      ],
+      [
+        "Political.org",
+        "https://political.org/2026/12/30/trump-vetoes-bipartisan-fixes-to-permitting-law-days-before-democrats-take-congress/"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 0,
+    "rc": 6,
+    "du": "p",
+    "rl": "i",
+    "iw": "Veto leaves original grid-cost law unamended; direction unclear",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-31T05:40:14.410Z"
+  },
+  {
+    "d": "2026-12-30",
+    "j": "KS",
+    "w": "Leavenworth County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Leavenworth County sends Project Bluestem data center rezoning back to planners, 3-2",
+    "b": "Commissioners declined to decide on the 1,000-acre Cloverleaf rezoning near Tonganoxie, returning it to the Planning Commission, which had recommended denial. Approving it needed four votes on Wednesday; a later vote may need three. The fight continues into 2027.",
+    "s": [
+      [
+        "KCTV5",
+        "https://www.kctv5.com/2026/12/31/leavenworth-county-commissioners-send-data-center-rezoning-back-planning-commission/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 1,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Delay of one project's rezoning after planners urged denial",
+    "pl": [
+      [
+        "Leavenworth County",
+        "county"
+      ],
+      [
+        "Tonganoxie",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:15.872Z"
   },
   {
     "d": "2026-12-29",
@@ -529,6 +637,80 @@
     ],
     "auto": true,
     "added": "2026-12-30T19:19:42.448Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "NM",
+    "w": "NM Supreme Court",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "disclosure"
+    ],
+    "t": "NM Supreme Court freezes closing of Lea County's Google data center bonds",
+    "b": "The court stayed any closing, sale or release of bonds tied to three county ordinances while the attorney general's suit proceeds. Responses to the state's petition are due Jan. 5. The order is a freeze, not a ruling on legality.",
+    "s": [
+      [
+        "Las Cruces Sun-News (New Mexican)",
+        "https://www.lascrucesnewmexican.com/local_news/state-supreme-court-hits-pause-on-lea-county-data-center-deal/article_fde4e0a9-e717-473b-8c06-a585ba7572ff.html"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 2,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Temporary court freeze on one county's financing deal, not a final ruling",
+    "pl": [
+      [
+        "Lea County",
+        "county"
+      ],
+      [
+        "Hobbs",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:16.834Z"
+  },
+  {
+    "d": "2026-12-29",
+    "j": "AK",
+    "w": "Sitka Assembly",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Sitka Assembly advances one-year data center pause 7-0; final vote Jan. 12",
+    "b": "Sitka's Assembly passed the first reading of a 12-month pause on new or expanded data centers while staff study grid capacity and draft rules. Own-use computing is exempt, one six-month extension is allowed, and no project is proposed.",
+    "s": [
+      [
+        "Alaska News",
+        "https://alaska.news/c/alaska-news/sitka-assembly-advances-a-one-year-data-center-pause-7-0-with-a-final-vote-jan-12"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "m",
+    "rl": "d",
+    "iw": "First-reading approval of a 12-month city pause; not yet adopted.",
+    "pl": [
+      [
+        "Sitka",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:17.967Z"
   },
   {
     "d": "2026-12-28",
@@ -1044,6 +1226,79 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-30T19:19:42.341Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "UT",
+    "w": "Utah Inland Port Authority",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax"
+    ],
+    "t": "Utah port authority approves up to $6.1B tax rebate for Google Milford campus",
+    "b": "The board voted unanimously for personal-property tax rebates of up to 75% over 73 years for up to 14 Google buildings in Beaver County. Google pays a state energy fee and a county energy tax. Critics called the holiday-week vote rushed.",
+    "s": [
+      [
+        "Daily Herald",
+        "https://www.heraldextra.com/news/2026/dec/29/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/"
+      ]
+    ],
+    "im": 2,
+    "ef": "help",
+    "fo": 3,
+    "rc": 3,
+    "du": "l",
+    "rl": "d",
+    "iw": "Binding multi-decade tax rebate for one campus",
+    "pl": [
+      [
+        "Beaver County",
+        "county"
+      ],
+      [
+        "Milford",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:17.097Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "NM",
+    "w": "Project Jupiter monitoring committee",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "disclosure",
+      "siting"
+    ],
+    "t": "Jupiter oversight committee rejects county plan to narrow its role; third member resigns",
+    "b": "The committee voted to recommend its own wording after commissioners proposed narrower duties, advance approval of site visits and a county-paid parliamentarian. Three members, including the chair, have now quit. Commissioners hold a Jan. 5 work session.",
+    "s": [
+      [
+        "KUNM",
+        "https://www.kunm.org/kunm-news-update/2026-12-30/wed-project-jupiter-oversight-committee-pushes-back-on-proposed-changes-more"
+      ]
+    ],
+    "im": 0,
+    "ef": "info",
+    "fo": 1,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Dispute over independence of local oversight of one project",
+    "pl": [
+      [
+        "Doña Ana County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:17.205Z"
   },
   {
     "d": "2026-12-26",
@@ -3338,6 +3593,41 @@
     ],
     "auto": true,
     "added": "2026-12-30T19:19:42.502Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "IN",
+    "w": "Noble County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Noble County, Indiana, declares one-year data center development moratorium",
+    "b": "Commissioner Anita Hessman asked for a one-year moratorium on data center development in Noble County starting Dec. 21. The News Sun reports it as declared; no vote count was given and the end date is implied, not stated.",
+    "s": [
+      [
+        "News Sun",
+        "https://www.kpcnews.com/newssun/article_f34082bd-549c-4cbd-a1b7-4464c977df27.html"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "County-wide year-long pause on data center development.",
+    "pl": [
+      [
+        "Noble County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:15.600Z"
   },
   {
     "d": "2026-12-20",
@@ -8994,6 +9284,42 @@
     ],
     "auto": true,
     "added": "2026-12-29T19:51:20.315Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "MO",
+    "w": "Webster County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "siting",
+      "permitting",
+      "disclosure"
+    ],
+    "t": "Webster County, Missouri, adopts rules for data centers, wind, solar and batteries after moratorium",
+    "b": "Following a six-month moratorium, the commission adopted Order 2026-08 setting requirements for commercial data centers and energy projects in unincorporated areas. Developers must supply safety and community-impact information before starting work; the presiding commissioner said it does not stop future projects.",
+    "s": [
+      [
+        "Marshfield Mail",
+        "https://marshfieldmail.com/2026/12/30/data-centers-shape-webster-countys-year/"
+      ]
+    ],
+    "im": -2,
+    "ef": "limit",
+    "fo": 3,
+    "rc": 3,
+    "du": "p",
+    "rl": "d",
+    "iw": "Permanent county requirements replace a lapsed pause",
+    "pl": [
+      [
+        "Webster County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T05:40:16.430Z"
   },
   {
     "d": "2026-12-14",
