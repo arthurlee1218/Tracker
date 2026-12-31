@@ -319,6 +319,41 @@
     "added": "2026-12-30T19:19:43.882Z"
   },
   {
+    "d": "2027-01-05",
+    "j": "MI",
+    "w": "Benton Township board",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Benton Township, Michigan, to vote Jan. 5 on six-month data center moratorium after quorum failure",
+    "b": "The township introduced a six-month data center pause at a Dec. 29 special meeting but lacked a quorum to vote. A supervisor expects passage at the Jan. 5 meeting, with finalization by the end of January.",
+    "s": [
+      [
+        "WNDU",
+        "https://www.wndu.com/2026/12/30/benton-township-plans-six-month-data-center-moratorium/"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 1,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Proposed six-month pause, scheduled vote, not yet adopted.",
+    "pl": [
+      [
+        "Benton Township",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T19:44:40.122Z"
+  },
+  {
     "d": "2027-01-01",
     "j": "VA",
     "w": "Virginia SCC and Dominion",
@@ -346,6 +381,69 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-23T18:57:08.987Z"
+  },
+  {
+    "d": "2026-12-31",
+    "j": "VA",
+    "w": "Sen. Richard Stuart",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "tax",
+      "water",
+      "siting",
+      "cost"
+    ],
+    "t": "Virginia Republican senator files data center package: end tax exemption, local referendums",
+    "b": "Sen. Richard Stuart plans bills to end the sales tax exemption, restrict evaporative cooling, require referendums on data center rezonings and shift grid line costs to data centers, ahead of the January session.",
+    "s": [
+      [
+        "Warren County VA (Virginia Mercury)",
+        "https://warrencountyva.com/2026/12/31/gop-senator-proposes-package-of-strict-data-center-regulations-ahead-of-general-assembly-session/"
+      ]
+    ],
+    "im": -1,
+    "ef": "limit",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed bills adding limits and costs statewide; not yet passed",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-31T19:44:41.196Z"
+  },
+  {
+    "d": "2026-12-31",
+    "j": "WY",
+    "w": "Gov. Gordon's office",
+    "lv": "state",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "disclosure",
+      "permitting"
+    ],
+    "t": "Wyoming governor sends incoming administration data center recommendations, including a public water and power dashboard",
+    "b": "Under his June executive order, Gordon proposed a state contact for developers and localities, a public dashboard of data center water, power and land use, a local planning toolkit, a responsible-development designation, and asked lawmakers to clarify the Industrial Siting Act exemption.",
+    "s": [
+      [
+        "Office of Governor Mark Gordon (press release)",
+        "https://politicalemails.org/messages/2570218"
+      ]
+    ],
+    "im": -1,
+    "ef": "info",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Non-binding recommendations; mostly disclosure and coordination, one siting-law clarification",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-31T19:44:41.298Z"
   },
   {
     "d": "2026-12-30",
@@ -419,6 +517,80 @@
     ],
     "auto": true,
     "added": "2026-12-31T05:40:15.872Z"
+  },
+  {
+    "d": "2026-12-30",
+    "j": "IL",
+    "w": "Lake County judge",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Judge tosses most of residents' Grayslake data center suit as untimely; open-meetings claim survives",
+    "b": "Judge Janelle Christensen dismissed three of four counts without prejudice because they were filed after the 90-day deadline. A claim that the village board decided parts of the T5 deal in closed session survives. Residents have until Jan. 27 to amend. Construction is not halted.",
+    "s": [
+      [
+        "Lake County Scanner",
+        "https://www.lakemchenryscanner.com/2026/12/30/judge-dismisses-most-of-grayslake-mega-data-center-lawsuit-as-filed-too-late-lets-claim-of-deal-behind-closed-doors-move-forward/"
+      ]
+    ],
+    "im": 0,
+    "ef": "approve",
+    "fo": 2,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Ruling leaves T5 campus approvals standing; one claim continues to discovery.",
+    "pl": [
+      [
+        "Grayslake",
+        "city"
+      ],
+      [
+        "Lake County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T19:44:39.882Z"
+  },
+  {
+    "d": "2026-12-30",
+    "j": "WA",
+    "w": "Walla Walla County commissioners",
+    "lv": "local",
+    "k": "politics",
+    "st": "protest",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Walla Walla commissioner pushes data center moratorium as residents oppose Amazon campus",
+    "b": "Commissioner Bertha Clayton is the only one of three backing a pause. About 100 attended a recent meeting, most opposing Amazon's phase-one application. Any moratorium would likely cover only future applications. No vote is scheduled.",
+    "s": [
+      [
+        "Spokane Public Radio",
+        "https://www.spokanepublicradio.org/2026-12-30/spr-news-today-walla-walla-county-could-see-the-first-phase-of-an-amazon-data-center-project"
+      ]
+    ],
+    "im": 0,
+    "ef": "pause",
+    "fo": 0,
+    "rc": 3,
+    "du": "m",
+    "rl": "d",
+    "iw": "Pause backed by one commissioner; no vote scheduled",
+    "pl": [
+      [
+        "Walla Walla County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T19:44:41.468Z"
   },
   {
     "d": "2026-12-29",
@@ -1547,6 +1719,35 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-29T06:33:30.900Z"
+  },
+  {
+    "d": "2026-12-23",
+    "j": "VA",
+    "w": "Supreme Court of Virginia",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "cost"
+    ],
+    "t": "Virginia Supreme Court upholds Dominion's GS-5 rate class for data centers",
+    "b": "The court rejected a challenge to the SCC order creating GS-5 for customers of 25 MW or more. Minimum demand charges and 14-year contracts for new customers start Jan. 1, 2027. Rehearing petitions are due Jan. 22.",
+    "s": [
+      [
+        "Virginia Solar Energy Association",
+        "https://virginiasolar.org/news/virginia-supreme-court-upholds-dominion-gs5-data-center-rates"
+      ]
+    ],
+    "im": -2,
+    "ef": "cost",
+    "fo": 3,
+    "rc": 4,
+    "du": "p",
+    "rl": "d",
+    "iw": "Binding minimum charges and long contracts on large loads in Dominion territory",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-31T19:44:41.049Z"
   },
   {
     "d": "2026-12-22",
@@ -3628,6 +3829,45 @@
     ],
     "auto": true,
     "added": "2026-12-31T05:40:15.600Z"
+  },
+  {
+    "d": "2026-12-21",
+    "j": "VA",
+    "w": "Sterling residents",
+    "lv": "local",
+    "k": "politics",
+    "st": "protest",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Sterling residents file federal class action over Vantage data center gas turbines",
+    "b": "Two homeowners sued Vantage in federal court for about 2,000 homes. They allege noise over county limits and that the company hid plans for gas turbines and diesel generators when winning approval. Racketeering and nuisance claims are unproven allegations.",
+    "s": [
+      [
+        "Loudoun Now",
+        "https://www.loudounnow.com/news/sterling-residents-file-class-action-suit-against-vantage-data-centers/article_1bc41d8b-15dd-4556-8ece-c6225aa8e964.html"
+      ]
+    ],
+    "im": 0,
+    "ef": "limit",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Lawsuit seeking noise limits on one campus; unproven allegations",
+    "pl": [
+      [
+        "Loudoun County",
+        "county"
+      ],
+      [
+        "Sterling",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-31T19:44:40.730Z"
   },
   {
     "d": "2026-12-20",
