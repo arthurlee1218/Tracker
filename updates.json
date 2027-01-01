@@ -477,6 +477,37 @@
     "added": "2027-01-01T06:00:08.056Z"
   },
   {
+    "d": "2026-12-31",
+    "j": "IA",
+    "w": "Iowa legislative leaders",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "cost",
+      "tax",
+      "disclosure"
+    ],
+    "t": "Iowa leaders of both parties signal data center rules and incentive review for 2027 session",
+    "b": "Ahead of the Jan. 11 session, the House speaker wants ratepayers shielded from grid costs, the Senate leader cites transparency, water and energy, and the House Democratic leader opposes a moratorium but says incentives should go.",
+    "s": [
+      [
+        "Iowa Public Radio",
+        "https://www.iowapublicradio.org/state-government-news/2026-12-31/iowas-data-center-boom-is-prompting-bipartisan-calls-for-regulation-how-far-will-lawmakers-go"
+      ]
+    ],
+    "im": 0,
+    "ef": "cost",
+    "fo": 0,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Talk of ratepayer protection and incentive review, no bill yet",
+    "pl": [],
+    "auto": true,
+    "added": "2027-01-01T19:42:01.799Z"
+  },
+  {
     "d": "2026-12-30",
     "j": "US",
     "w": "President Trump",
@@ -1843,6 +1874,37 @@
     "pl": [],
     "auto": true,
     "added": "2026-12-31T19:44:41.049Z"
+  },
+  {
+    "d": "2026-12-23",
+    "j": "NY",
+    "w": "Gov. Hochul",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "moratorium",
+      "cost",
+      "tax"
+    ],
+    "t": "Hochul signs data center moratorium bill after deal narrowing it to 36 MW",
+    "b": "Hochul signed the legislature's moratorium just before the deadline after a deal. It covers facilities of 36 MW or more and runs six months past a state grid-impact review due around July. Lawmakers are to pass chapter amendments in January curbing tax breaks and discounted hydropower.",
+    "s": [
+      [
+        "Gothamist",
+        "https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "Statewide pause signed into law, narrowed to 36 MW, about a year",
+    "pl": [],
+    "auto": true,
+    "added": "2027-01-01T19:42:02.047Z"
   },
   {
     "d": "2026-12-22",
@@ -4517,6 +4579,40 @@
     ],
     "auto": true,
     "added": "2026-12-29T06:33:32.937Z"
+  },
+  {
+    "d": "2026-12-18",
+    "j": "SC",
+    "w": "McCormick County, residents",
+    "lv": "local",
+    "k": "politics",
+    "st": "protest",
+    "ty": [
+      "siting"
+    ],
+    "t": "McCormick County asks court to dismiss residents' suit over Whitetown Road data center rezoning",
+    "b": "The county and council filed an answer seeking dismissal of a residents' suit, brought by the SC Environmental Law Project, that challenges the September rezoning of about 678 acres for a possible data center on notice and comprehensive-plan grounds.",
+    "s": [
+      [
+        "WRDW",
+        "https://www.wrdw.com/2026/12/28/mccormick-county-leaders-fire-back-court-over-data-center-suit/"
+      ]
+    ],
+    "im": 0,
+    "ef": "deny",
+    "fo": 0,
+    "rc": 1,
+    "du": "p",
+    "rl": "d",
+    "iw": "Residents' suit seeks to void one data center rezoning",
+    "pl": [
+      [
+        "McCormick County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2027-01-01T19:42:02.151Z"
   },
   {
     "d": "2026-12-17",
