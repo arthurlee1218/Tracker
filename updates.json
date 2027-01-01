@@ -446,6 +446,37 @@
     "added": "2026-12-31T19:44:41.298Z"
   },
   {
+    "d": "2026-12-31",
+    "j": "OH",
+    "w": "Gov. DeWine",
+    "lv": "state",
+    "k": "action",
+    "st": "in-force",
+    "ty": [
+      "tax",
+      "disclosure",
+      "siting"
+    ],
+    "t": "DeWine signs Ohio data center bill keeping sales tax break, banning local NDAs",
+    "b": "House Bill 176 makes a 50% sales tax break automatic for facilities that offset their power use or build on brownfields. It caps county abatements at 50%, bans local-official NDAs and voids existing ones. DeWine called it a work in progress.",
+    "s": [
+      [
+        "The Statehouse News Bureau",
+        "https://www.statenews.org/government-politics/2026-12-31/dewine-signs-huge-data-center-bill-but-calls-it-a-work-in-progress-issues-three-other-vetoes"
+      ]
+    ],
+    "im": 2,
+    "ef": "help",
+    "fo": 3,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Keeps a 50% tax break for qualifying sites, adds NDA ban and abatement cap.",
+    "pl": [],
+    "auto": true,
+    "added": "2027-01-01T06:00:08.056Z"
+  },
+  {
     "d": "2026-12-30",
     "j": "US",
     "w": "President Trump",
@@ -591,6 +622,35 @@
     ],
     "auto": true,
     "added": "2026-12-31T19:44:41.468Z"
+  },
+  {
+    "d": "2026-12-30",
+    "j": "US",
+    "w": "PJM",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "permitting"
+    ],
+    "t": "PJM asks FERC to approve governance overhaul giving states and independent board more power",
+    "b": "PJM filed reforms with FERC strengthening board independence, expanding the Organization of PJM States' role and dropping a stakeholder committee, as states' complaint is pending. Its board cites data center demand outpacing new generation. It seeks a March 31, 2027 effective date.",
+    "s": [
+      [
+        "T&D World",
+        "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control"
+      ]
+    ],
+    "im": 0,
+    "ef": "none",
+    "fo": 1,
+    "rc": 4,
+    "du": "p",
+    "rl": "i",
+    "iw": "Grid governance filing, tied to data center demand; no direct lean",
+    "pl": [],
+    "auto": true,
+    "added": "2027-01-01T06:00:01.792Z"
   },
   {
     "d": "2026-12-29",
@@ -1471,6 +1531,41 @@
     ],
     "auto": true,
     "added": "2026-12-31T05:40:17.205Z"
+  },
+  {
+    "d": "2026-12-28",
+    "j": "AL",
+    "w": "Helena City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Helena, Alabama, council adopts six-month data center moratorium, 4-1",
+    "b": "Helena's council paused acceptance and approval of data center applications and permits for six months while the city writes regulations. It also bars nondisclosure agreements and memorandums of understanding on data centers during the pause. The pause can end early if zoning updates pass.",
+    "s": [
+      [
+        "ABC 33/40",
+        "https://abc3340.com/newsletter-daily/helena-approves-six-month-data-center-moratorium-questions-remain-over-previous-research"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 2,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month city pause on data center applications, in force",
+    "pl": [
+      [
+        "Helena",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2027-01-01T06:00:08.813Z"
   },
   {
     "d": "2026-12-26",
