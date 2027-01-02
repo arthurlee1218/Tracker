@@ -383,6 +383,72 @@
     "added": "2026-12-23T18:57:08.987Z"
   },
   {
+    "d": "2027-01-01",
+    "j": "NM",
+    "w": "Gov. Haaland",
+    "lv": "state",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting",
+      "disclosure"
+    ],
+    "t": "New Mexico governor's first order pauses state approvals for data centers over 20 megawatts",
+    "b": "Gov. Deb Haaland's executive order halts new state permitting for large data centers until a law sets standards. Projects already underway and local moratoriums are unaffected. It also bars state NDAs with developers and creates a working group.",
+    "s": [
+      [
+        "Albuquerque Journal",
+        "https://www.abqjournal.com/news/in-first-official-action-as-governor-haaland-orders-moratorium-on-new-large-scale-data-centers/3192070"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "State permitting pause in force, open-ended, for new large projects",
+    "pl": [],
+    "auto": true,
+    "added": "2027-01-02T05:30:12.957Z"
+  },
+  {
+    "d": "2027-01-01",
+    "j": "NM",
+    "w": "Gov. Haaland",
+    "lv": "state",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "permitting",
+      "tax"
+    ],
+    "t": "Haaland's first order pauses new large state-approved data centers over 20 MW",
+    "b": "Executive order 2027-001, signed hours after inauguration, has state agencies pause approvals, permits and new incentives for data centers above 20 megawatts until standards become law. Existing permits, complete applications and awarded incentives are exempt; local moratoriums are untouched.",
+    "s": [
+      [
+        "Office of the Governor",
+        "https://www.governor.state.nm.us/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers"
+      ],
+      [
+        "KOB 4",
+        "https://www.kob.com/new-mexico/governor-issues-moratorium-on-new-large-scale-data-centers-current-projects-unaffected/"
+      ]
+    ],
+    "im": -2,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 5,
+    "du": "m",
+    "rl": "d",
+    "iw": "State agency pause on new 20 MW+ projects, open-ended until a law passes",
+    "pl": [],
+    "auto": true,
+    "added": "2027-01-02T05:30:14.244Z"
+  },
+  {
     "d": "2026-12-31",
     "j": "VA",
     "w": "Sen. Richard Stuart",
@@ -506,6 +572,36 @@
     "pl": [],
     "auto": true,
     "added": "2027-01-01T19:42:01.799Z"
+  },
+  {
+    "d": "2026-12-31",
+    "j": "MD",
+    "w": "Moore and House speaker",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "tax",
+      "cost"
+    ],
+    "t": "Moore and House speaker back ending Maryland's sales tax exemption for data center equipment",
+    "b": "Ahead of the January 2027 session, the governor and speaker support rolling back the 2020 exemption, which cost the state $121.5 million in fiscal 2026. Senators also plan a three-year pause on new facilities over 10 MW and a bring-your-own-power bill.",
+    "s": [
+      [
+        "Baltimore Sun / Maryland Matters",
+        "https://www.baltimoresun.com/2026/12/31/maryland-data-centers-moratorium-legislation-2027/"
+      ]
+    ],
+    "im": -1,
+    "ef": "cost",
+    "fo": 1,
+    "rc": 5,
+    "du": "p",
+    "rl": "d",
+    "iw": "Proposed repeal of tax break adds cost; not yet a bill",
+    "pl": [],
+    "auto": true,
+    "added": "2027-01-02T05:30:13.238Z"
   },
   {
     "d": "2026-12-30",
@@ -16832,6 +16928,41 @@
     "added": "2026-12-18T17:39:03.027Z"
   },
   {
+    "d": "2026-12-07",
+    "j": "GA",
+    "w": "Franklin County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Franklin County, Georgia, extends data center moratorium six months",
+    "b": "The Board of Commissioners extended the county's data center moratorium, first adopted in July, by six months. It is due to expire in June 2027 unless extended again.",
+    "s": [
+      [
+        "92.1 WLHR",
+        "https://921wlhr.com/year-in-review-data-center-dilemma-affects-hart-and-franklin-counties/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month county pause on data center building, in force",
+    "pl": [
+      [
+        "Franklin County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2027-01-02T05:30:13.928Z"
+  },
+  {
     "d": "2026-12-06",
     "j": "US",
     "w": "Trump administration",
@@ -33150,6 +33281,41 @@
     "pl": [],
     "auto": true,
     "added": "2026-11-23T06:39:51.080Z"
+  },
+  {
+    "d": "2026-11-10",
+    "j": "GA",
+    "w": "Hart County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Hart County, Georgia, extends data center building moratorium six months",
+    "b": "Commissioners voted unanimously to extend the county's data center construction moratorium by six months. It was first set in May for 180 days and runs to about May 2027 unless extended again.",
+    "s": [
+      [
+        "92.1 WLHR",
+        "https://921wlhr.com/year-in-review-data-center-dilemma-affects-hart-and-franklin-counties/"
+      ]
+    ],
+    "im": -1,
+    "ef": "pause",
+    "fo": 3,
+    "rc": 3,
+    "du": "s",
+    "rl": "d",
+    "iw": "Six-month county pause on data center building, in force",
+    "pl": [
+      [
+        "Hart County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2027-01-02T05:30:13.405Z"
   },
   {
     "d": "2026-11-09",
